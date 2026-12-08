@@ -33,7 +33,42 @@ export const EXCERPT = {
 	maxPerWork: 5,
 	maxVoices: 6,
 	maxSimultaneousNotes: 48,
-	maxMeasureOverlap: 0.25
+	maxMeasureOverlap: 0.25,
+	/** Notes of the opening line used to find fugue entries and theme returns. */
+	motifNotes: 8,
+	/** Interval mismatches allowed in a motif match (tonal answers change the head). */
+	motifIntervalSlack: 1,
+	/** A candidate end counts as a phrase end at this cadence score or higher (0 to 1). */
+	minCadence: 0.4
+} as const;
+
+/**
+ * Excerpt scoring weights (section 6.3). Each component is 0 to 1; the score is the weighted sum.
+ * Tuned on the prototype works; every change is explained in PIPELINE_REPORT.md.
+ */
+export const EXCERPT_WEIGHTS = {
+	/** Structural importance by role, below. */
+	structure: 3,
+	/** Interval and rhythm variety of the top line. */
+	distinctiveness: 1.5,
+	/** How clearly the excerpt ends on a phrase end. */
+	cadence: 1.5,
+	/** Penalty: similarity of the top line to an excerpt already kept for the work. */
+	similarity: 2.5,
+	/** Penalty: the movement already has a kept excerpt. */
+	sameMovement: 0.75,
+	/** Penalty: more voices or simultaneous notes than EXCERPT allows. */
+	clutter: 3
+} as const;
+
+/** Structural importance per role: opening > fugue entry > theme return > section start > other. */
+export const ROLE_WEIGHT = {
+	opening: 1,
+	'fugue-entry': 0.8,
+	theme: 0.6,
+	'section-start': 0.45,
+	climax: 0.4,
+	other: 0.2
 } as const;
 
 /** First-load budget in bytes, excluding samples (section 7). Checked in CI. */
