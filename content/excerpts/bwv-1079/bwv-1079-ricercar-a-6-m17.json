@@ -1,0 +1,231 @@
+{
+	"id": "bwv-1079-ricercar-a-6-m17",
+	"workId": "bwv-1079",
+	"movement": "Ricercar a 6",
+	"measures": [
+		17,
+		20
+	],
+	"role": "fugue-entry",
+	"difficulty": 3,
+	"tempoBpm": 120,
+	"timeSig": [
+		2,
+		2
+	],
+	"keyAtStart": "E-flat major",
+	"durationSec": 7,
+	"instrument": "harpsichord",
+	"voices": [
+		{
+			"name": "Part 1",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 67,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 0.5,
+					"midi": 68,
+					"v": 1
+				},
+				{
+					"t": 1.5,
+					"d": 0.25,
+					"midi": 67,
+					"v": 1
+				},
+				{
+					"t": 1.75,
+					"d": 0.25,
+					"midi": 65,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 1,
+					"midi": 67,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 1,
+					"midi": 72,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 1,
+					"midi": 70,
+					"v": 1
+				},
+				{
+					"t": 5,
+					"d": 1,
+					"midi": 75,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 1,
+					"midi": 72,
+					"v": 1
+				},
+				{
+					"t": 7,
+					"d": 2,
+					"midi": 77,
+					"v": 1
+				},
+				{
+					"t": 9,
+					"d": 0.5,
+					"midi": 75,
+					"v": 1
+				},
+				{
+					"t": 9.5,
+					"d": 0.5,
+					"midi": 74,
+					"v": 1
+				},
+				{
+					"t": 10,
+					"d": 3,
+					"midi": 75,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "Part 2",
+			"notes": [
+				{
+					"t": 0,
+					"d": 2,
+					"midi": 63,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 1,
+					"midi": 63,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 1,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 5,
+					"d": 1,
+					"midi": 67,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 1,
+					"midi": 63,
+					"v": 1
+				},
+				{
+					"t": 7,
+					"d": 1,
+					"midi": 68,
+					"v": 1
+				},
+				{
+					"t": 8,
+					"d": 1,
+					"midi": 67,
+					"v": 1
+				},
+				{
+					"t": 9,
+					"d": 1,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 10,
+					"d": 1,
+					"midi": 60,
+					"v": 1
+				},
+				{
+					"t": 11,
+					"d": 1,
+					"midi": 58,
+					"v": 1
+				},
+				{
+					"t": 12,
+					"d": 2,
+					"midi": 57,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "Part 4",
+			"notes": [
+				{
+					"t": 0,
+					"d": 2,
+					"midi": 48,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 2,
+					"midi": 51,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 2,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 2,
+					"midi": 56,
+					"v": 1
+				},
+				{
+					"t": 8,
+					"d": 2,
+					"midi": 47,
+					"v": 1
+				},
+				{
+					"t": 11,
+					"d": 1,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 12,
+					"d": 2,
+					"midi": 54,
+					"v": 1
+				}
+			]
+		}
+	],
+	"listenFor": "The subject enters in the lowest voice.",
+	"source": {
+		"file": "mutopia/BachJS/BWV1079/ricercare6/ricercare6.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=702",
+		"license": "Public Domain",
+		"editor": "Arnaud Gossart"
+	},
+	"score": 3.213
+}

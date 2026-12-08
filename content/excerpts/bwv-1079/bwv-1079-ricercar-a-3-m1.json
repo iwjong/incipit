@@ -1,0 +1,76 @@
+{
+	"id": "bwv-1079-ricercar-a-3-m1",
+	"workId": "bwv-1079",
+	"movement": "Ricercar a 3",
+	"measures": [
+		1,
+		4
+	],
+	"role": "opening",
+	"difficulty": 1,
+	"tempoBpm": 120,
+	"timeSig": [
+		2,
+		2
+	],
+	"keyAtStart": "C minor",
+	"durationSec": 7,
+	"instrument": "harpsichord",
+	"voices": [
+		{
+			"name": "upper 3",
+			"notes": [
+				{
+					"t": 0,
+					"d": 2,
+					"midi": 72,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 2,
+					"midi": 75,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 2,
+					"midi": 79,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 2,
+					"midi": 80,
+					"v": 1
+				},
+				{
+					"t": 8,
+					"d": 2,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 11,
+					"d": 1,
+					"midi": 79,
+					"v": 1
+				},
+				{
+					"t": 12,
+					"d": 2,
+					"midi": 78,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV1079/ricercare/ricercare.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=690",
+		"license": "Public Domain",
+		"editor": "Arnaud Gossart"
+	},
+	"score": 5.1
+}

@@ -1,0 +1,1183 @@
+{
+	"works": [
+		{
+			"workId": "bwv-0565",
+			"candidates": 5,
+			"kept": [
+				{
+					"id": "bwv-0565-toccata-and-fugue-m1",
+					"role": "opening",
+					"movement": "Toccata and Fugue",
+					"measures": [
+						1,
+						4
+					],
+					"durationSec": 11.06,
+					"score": 2.051,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 0.917,
+						"cadence": 0.45,
+						"similarity": 0,
+						"sameMovement": 0,
+						"clutter": 1
+					},
+					"why": "opening of the first movement",
+					"end": "phrase end at bar 4: arrives in bar 4 of the phrase, bass on the tonic of D minor (cadence 0.45)",
+					"cadence": 0.45,
+					"fallback": false
+				},
+				{
+					"id": "bwv-0565-toccata-and-fugue-m5",
+					"role": "section-start",
+					"movement": "Toccata and Fugue",
+					"measures": [
+						5,
+						9
+					],
+					"durationSec": 11.29,
+					"score": 1.142,
+					"parts": {
+						"structure": 0.45,
+						"distinctiveness": 0.708,
+						"cadence": 0,
+						"similarity": 0.208,
+						"sameMovement": 1,
+						"clutter": 0
+					},
+					"why": "after a general pause at beat 17.75",
+					"end": "no phrase end found in 6-20 s; cut at the bar line nearest 12 s (cadence 0.15)",
+					"cadence": 0.15,
+					"fallback": true
+				},
+				{
+					"id": "bwv-0565-toccata-and-fugue-m122",
+					"role": "climax",
+					"movement": "Toccata and Fugue",
+					"measures": [
+						122,
+						125
+					],
+					"durationSec": 11.36,
+					"score": 0.981,
+					"parts": {
+						"structure": 0.4,
+						"distinctiveness": 0.667,
+						"cadence": 0.45,
+						"similarity": 0.458,
+						"sameMovement": 1,
+						"clutter": 0
+					},
+					"why": "densest and highest bar in the last third (bar 122)",
+					"end": "phrase end at bar 125: arrives in bar 4 of the phrase, bass on the tonic of D minor (cadence 0.45)",
+					"cadence": 0.45,
+					"fallback": false
+				}
+			],
+			"rejected": [
+				{
+					"id": "bwv-0565-toccata-and-fugue-m7",
+					"role": "section-start",
+					"score": -0.376,
+					"why": "overlaps bwv-0565-toccata-and-fugue-m5"
+				},
+				{
+					"id": "bwv-0565-toccata-and-fugue-m3",
+					"role": "section-start",
+					"score": -1.15,
+					"why": "overlaps bwv-0565-toccata-and-fugue-m5"
+				}
+			]
+		},
+		{
+			"workId": "bwv-0772",
+			"candidates": 5,
+			"kept": [
+				{
+					"id": "bwv-0772-invention-1-m1",
+					"role": "opening",
+					"movement": "Invention 1",
+					"measures": [
+						1,
+						4
+					],
+					"durationSec": 9.38,
+					"score": 4.55,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 0.583,
+						"cadence": 0.45,
+						"similarity": 0,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the first movement",
+					"end": "phrase end at bar 4: arrives in bar 4 of the phrase, bass on the tonic of C major (cadence 0.45)",
+					"cadence": 0.45,
+					"fallback": false
+				},
+				{
+					"id": "bwv-0772-invention-1-m20",
+					"role": "theme",
+					"movement": "Invention 1",
+					"measures": [
+						20,
+						22
+					],
+					"durationSec": 9,
+					"score": 2.695,
+					"parts": {
+						"structure": 0.6,
+						"distinctiveness": 0.583,
+						"cadence": 1,
+						"similarity": 0.292,
+						"sameMovement": 1,
+						"clutter": 0
+					},
+					"why": "opening motif returns in voice \"one 1\"",
+					"end": "phrase end at bar 22: motion stops after the downbeat, bass on the tonic of C major, end of the movement (cadence 1)",
+					"cadence": 1,
+					"fallback": false
+				},
+				{
+					"id": "bwv-0772-invention-1-m5",
+					"role": "theme",
+					"movement": "Invention 1",
+					"measures": [
+						5,
+						9
+					],
+					"durationSec": 12.38,
+					"score": 1.03,
+					"parts": {
+						"structure": 0.6,
+						"distinctiveness": 0.75,
+						"cadence": 0,
+						"similarity": 0.458,
+						"sameMovement": 1,
+						"clutter": 0
+					},
+					"why": "opening motif returns in voice \"two 1\"",
+					"end": "no phrase end found in 6-20 s; cut at the bar line nearest 12 s (cadence 0.3)",
+					"cadence": 0.3,
+					"fallback": true
+				}
+			],
+			"rejected": [
+				{
+					"id": "bwv-0772-invention-1-m8",
+					"role": "theme",
+					"score": 0.569,
+					"why": "overlaps bwv-0772-invention-1-m5"
+				},
+				{
+					"id": "bwv-0772-invention-1-m7",
+					"role": "theme",
+					"score": 0.467,
+					"why": "overlaps bwv-0772-invention-1-m5"
+				}
+			]
+		},
+		{
+			"workId": "bwv-0846",
+			"candidates": 17,
+			"kept": [
+				{
+					"id": "bwv-0846-prelude-m1",
+					"role": "opening",
+					"movement": "Prelude",
+					"measures": [
+						1,
+						4
+					],
+					"durationSec": 14,
+					"score": 4.488,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 0.542,
+						"cadence": 0.45,
+						"similarity": 0,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the first movement",
+					"end": "phrase end at bar 4: arrives in bar 4 of the phrase, bass on the tonic of C major (cadence 0.45)",
+					"cadence": 0.45,
+					"fallback": false
+				},
+				{
+					"id": "bwv-0846-fugue-m1",
+					"role": "opening",
+					"movement": "Fugue",
+					"measures": [
+						1,
+						4
+					],
+					"durationSec": 11.14,
+					"score": 4.507,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 0.833,
+						"cadence": 0.45,
+						"similarity": 0.167,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the movement",
+					"end": "phrase end at bar 4: arrives in bar 4 of the phrase, bass on the tonic of G major (cadence 0.45)",
+					"cadence": 0.45,
+					"fallback": false
+				},
+				{
+					"id": "bwv-0846-fugue-m9",
+					"role": "fugue-entry",
+					"movement": "Fugue",
+					"measures": [
+						9,
+						12
+					],
+					"durationSec": 11.36,
+					"score": 3.033,
+					"parts": {
+						"structure": 0.8,
+						"distinctiveness": 0.75,
+						"cadence": 0.45,
+						"similarity": 0.167,
+						"sameMovement": 1,
+						"clutter": 0
+					},
+					"why": "subject entry in voice \"Part 0 3\"",
+					"end": "phrase end at bar 12: arrives in bar 4 of the phrase, bass on the tonic of A minor (cadence 0.45)",
+					"cadence": 0.45,
+					"fallback": false
+				},
+				{
+					"id": "bwv-0846-fugue-m24",
+					"role": "fugue-entry",
+					"movement": "Fugue",
+					"measures": [
+						24,
+						27
+					],
+					"durationSec": 12.27,
+					"score": 2.993,
+					"parts": {
+						"structure": 0.8,
+						"distinctiveness": 0.75,
+						"cadence": 0.7,
+						"similarity": 0.333,
+						"sameMovement": 1,
+						"clutter": 0
+					},
+					"why": "subject entry in voice \"Part 0 3\"",
+					"end": "phrase end at bar 27: bass on the tonic of C major, end of the movement (cadence 0.7)",
+					"cadence": 0.7,
+					"fallback": false
+				},
+				{
+					"id": "bwv-0846-fugue-m14",
+					"role": "fugue-entry",
+					"movement": "Fugue",
+					"measures": [
+						14,
+						17
+					],
+					"durationSec": 11.59,
+					"score": 2.2,
+					"parts": {
+						"structure": 0.8,
+						"distinctiveness": 0.75,
+						"cadence": 0.45,
+						"similarity": 0.5,
+						"sameMovement": 1,
+						"clutter": 0
+					},
+					"why": "subject entry in voice \"Part 1 1\"",
+					"end": "phrase end at bar 17: arrives in bar 4 of the phrase, bass on the tonic of A minor (cadence 0.45)",
+					"cadence": 0.45,
+					"fallback": false
+				}
+			],
+			"rejected": [
+				{
+					"id": "bwv-0846-fugue-m7",
+					"role": "fugue-entry",
+					"score": 2.72,
+					"why": "overlaps bwv-0846-fugue-m9"
+				},
+				{
+					"id": "bwv-0846-fugue-m20",
+					"role": "fugue-entry",
+					"score": 1.943,
+					"why": "lower score"
+				},
+				{
+					"id": "bwv-0846-fugue-m4",
+					"role": "fugue-entry",
+					"score": 1.838,
+					"why": "lower score"
+				},
+				{
+					"id": "bwv-0846-prelude-m34",
+					"role": "climax",
+					"score": 1.763,
+					"why": "lower score"
+				},
+				{
+					"id": "bwv-0846-prelude-m26",
+					"role": "theme",
+					"score": 1.745,
+					"why": "lower score"
+				}
+			]
+		},
+		{
+			"workId": "bwv-0988",
+			"candidates": 82,
+			"kept": [
+				{
+					"id": "bwv-0988-aria-m1",
+					"role": "opening",
+					"movement": "Aria",
+					"measures": [
+						1,
+						4
+					],
+					"durationSec": 11.5,
+					"score": 4.924,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 0.833,
+						"cadence": 0.45,
+						"similarity": 0,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the first movement",
+					"end": "phrase end at bar 4: arrives in bar 4 of the phrase, bass on the tonic of D major (cadence 0.45)",
+					"cadence": 0.45,
+					"fallback": false
+				},
+				{
+					"id": "bwv-0988-variation-4-m1",
+					"role": "opening",
+					"movement": "Variation 4",
+					"measures": [
+						1,
+						7
+					],
+					"durationSec": 7.88,
+					"score": 4.568,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 0.667,
+						"cadence": 0.6,
+						"similarity": 0.133,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the movement",
+					"end": "phrase end at bar 7: motion slows after the downbeat, bass on the tonic of G major (cadence 0.6)",
+					"cadence": 0.6,
+					"fallback": false
+				},
+				{
+					"id": "bwv-0988-variation-16-m1",
+					"role": "opening",
+					"movement": "Variation 16",
+					"measures": [
+						1,
+						4
+					],
+					"durationSec": 10.13,
+					"score": 4.508,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 1,
+						"cadence": 0.45,
+						"similarity": 0.267,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the movement",
+					"end": "phrase end at bar 4: arrives in bar 4 of the phrase, bass on the tonic of D major (cadence 0.45)",
+					"cadence": 0.45,
+					"fallback": false
+				},
+				{
+					"id": "bwv-0988-variation-7-m1",
+					"role": "opening",
+					"movement": "Variation 7",
+					"measures": [
+						1,
+						8
+					],
+					"durationSec": 17.44,
+					"score": 4.175,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 1,
+						"cadence": 0.45,
+						"similarity": 0.4,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the movement",
+					"end": "phrase end at bar 8: arrives in bar 8 of the phrase, bass on the tonic of G major (cadence 0.45)",
+					"cadence": 0.45,
+					"fallback": false
+				},
+				{
+					"id": "bwv-0988-variation-25-m1",
+					"role": "opening",
+					"movement": "Variation 25",
+					"measures": [
+						1,
+						4
+					],
+					"durationSec": 7.5,
+					"score": 4.051,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 0.917,
+						"cadence": 0.45,
+						"similarity": 0.4,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the movement",
+					"end": "phrase end at bar 4: arrives in bar 4 of the phrase, bass on the tonic of G minor (cadence 0.45)",
+					"cadence": 0.45,
+					"fallback": false
+				}
+			],
+			"rejected": [
+				{
+					"id": "bwv-0988-variation-24-m1",
+					"role": "opening",
+					"score": 3.883,
+					"why": "lower score"
+				},
+				{
+					"id": "bwv-0988-variation-20-m1",
+					"role": "opening",
+					"score": 3.882,
+					"why": "lower score"
+				},
+				{
+					"id": "bwv-0988-variation-3-m1",
+					"role": "opening",
+					"score": 3.843,
+					"why": "lower score"
+				},
+				{
+					"id": "bwv-0988-variation-29-m1",
+					"role": "opening",
+					"score": 3.77,
+					"why": "lower score"
+				},
+				{
+					"id": "bwv-0988-variation-13-m1",
+					"role": "opening",
+					"score": 3.757,
+					"why": "lower score"
+				}
+			]
+		},
+		{
+			"workId": "bwv-1006",
+			"candidates": 24,
+			"kept": [
+				{
+					"id": "bwv-1006-preludio-m1",
+					"role": "opening",
+					"movement": "Preludio",
+					"measures": [
+						1,
+						4
+					],
+					"durationSec": 7.3,
+					"score": 4.55,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 0.583,
+						"cadence": 0.45,
+						"similarity": 0,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the first movement",
+					"end": "phrase end at bar 4: arrives in bar 4 of the phrase, bass on the tonic of E major (cadence 0.45)",
+					"cadence": 0.45,
+					"fallback": false
+				},
+				{
+					"id": "bwv-1006-loure-m0",
+					"role": "opening",
+					"movement": "Loure",
+					"measures": [
+						0,
+						4
+					],
+					"durationSec": 17.08,
+					"score": 3.827,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 0.708,
+						"cadence": 0.45,
+						"similarity": 0.364,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the movement",
+					"end": "phrase end at bar 4: arrives in bar 4 of the phrase, bass on the tonic of E major (cadence 0.45)",
+					"cadence": 0.45,
+					"fallback": false
+				},
+				{
+					"id": "bwv-1006-gavotte-en-rondeau-m0",
+					"role": "opening",
+					"movement": "Gavotte en Rondeau",
+					"measures": [
+						0,
+						4
+					],
+					"durationSec": 7.25,
+					"score": 3.728,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 0.75,
+						"cadence": 0.45,
+						"similarity": 0.429,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the movement",
+					"end": "phrase end at bar 4: arrives in bar 4 of the phrase, bass on the tonic of E major (cadence 0.45)",
+					"cadence": 0.45,
+					"fallback": false
+				},
+				{
+					"id": "bwv-1006-menuet-ii-m1",
+					"role": "opening",
+					"movement": "Menuet II",
+					"measures": [
+						1,
+						8
+					],
+					"durationSec": 10.75,
+					"score": 3.543,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 0.917,
+						"cadence": 0,
+						"similarity": 0.333,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the movement",
+					"end": "no phrase end found in 6-20 s; cut at the bar line nearest 12 s (cadence 0.15)",
+					"cadence": 0.15,
+					"fallback": true
+				},
+				{
+					"id": "bwv-1006-menuet-i-m1",
+					"role": "opening",
+					"movement": "Menuet I",
+					"measures": [
+						1,
+						5
+					],
+					"durationSec": 6.5,
+					"score": 3.18,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 0.5,
+						"cadence": 0.6,
+						"similarity": 0.588,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the movement",
+					"end": "phrase end at bar 5: motion slows after the downbeat, bass on the tonic of E major (cadence 0.6)",
+					"cadence": 0.6,
+					"fallback": false
+				}
+			],
+			"rejected": [
+				{
+					"id": "bwv-1006-gigue-m0",
+					"role": "opening",
+					"score": 2.507,
+					"why": "lower score"
+				},
+				{
+					"id": "bwv-1006-bourree-m0",
+					"role": "opening",
+					"score": 2.383,
+					"why": "lower score"
+				},
+				{
+					"id": "bwv-1006-menuet-ii-m26",
+					"role": "climax",
+					"score": 2.033,
+					"why": "lower score"
+				},
+				{
+					"id": "bwv-1006-bourree-m30",
+					"role": "climax",
+					"score": 2.003,
+					"why": "lower score"
+				},
+				{
+					"id": "bwv-1006-gavotte-en-rondeau-m9",
+					"role": "section-start",
+					"score": 1.611,
+					"why": "lower score"
+				}
+			]
+		},
+		{
+			"workId": "bwv-1007",
+			"candidates": 17,
+			"kept": [
+				{
+					"id": "bwv-1007-prelude-m1",
+					"role": "opening",
+					"movement": "Prelude",
+					"measures": [
+						1,
+						4
+					],
+					"durationSec": 9.19,
+					"score": 4.55,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 0.583,
+						"cadence": 0.45,
+						"similarity": 0,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the first movement",
+					"end": "phrase end at bar 4: arrives in bar 4 of the phrase, bass on the tonic of G major (cadence 0.45)",
+					"cadence": 0.45,
+					"fallback": false
+				},
+				{
+					"id": "bwv-1007-courante-m0",
+					"role": "opening",
+					"movement": "Courante",
+					"measures": [
+						0,
+						8
+					],
+					"durationSec": 17.25,
+					"score": 4.801,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 0.667,
+						"cadence": 0.95,
+						"similarity": 0.25,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the movement",
+					"end": "phrase end at bar 8: motion stops after the downbeat, arrives in bar 8 of the phrase, bass on the tonic of G major (cadence 0.95)",
+					"cadence": 0.95,
+					"fallback": false
+				},
+				{
+					"id": "bwv-1007-menuet-i-m1",
+					"role": "opening",
+					"movement": "Menuet I",
+					"measures": [
+						1,
+						8
+					],
+					"durationSec": 11,
+					"score": 4.437,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 0.833,
+						"cadence": 0.75,
+						"similarity": 0.375,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the movement",
+					"end": "phrase end at bar 8: motion slows after the downbeat, arrives in bar 8 of the phrase, bass on the tonic of D major (cadence 0.75)",
+					"cadence": 0.75,
+					"fallback": false
+				},
+				{
+					"id": "bwv-1007-menuet-ii-m1",
+					"role": "opening",
+					"movement": "Menuet II",
+					"measures": [
+						1,
+						8
+					],
+					"durationSec": 10.75,
+					"score": 3.78,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 0.625,
+						"cadence": 0.45,
+						"similarity": 0.333,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the movement",
+					"end": "phrase end at bar 8: arrives in bar 8 of the phrase, bass on the tonic of D major (cadence 0.45)",
+					"cadence": 0.45,
+					"fallback": false
+				},
+				{
+					"id": "bwv-1007-sarabande-m1",
+					"role": "opening",
+					"movement": "Sarabande",
+					"measures": [
+						1,
+						5
+					],
+					"durationSec": 12.25,
+					"score": 3.458,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 1,
+						"cadence": 0,
+						"similarity": 0.417,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the movement",
+					"end": "no phrase end found in 6-20 s; cut at the bar line nearest 12 s (cadence 0)",
+					"cadence": 0,
+					"fallback": true
+				}
+			],
+			"rejected": [
+				{
+					"id": "bwv-1007-gigue-m0",
+					"role": "opening",
+					"score": 3.312,
+					"why": "lower score"
+				},
+				{
+					"id": "bwv-1007-allemande-m0",
+					"role": "opening",
+					"score": 2.792,
+					"why": "lower score"
+				},
+				{
+					"id": "bwv-1007-menuet-i-m17",
+					"role": "section-start",
+					"score": 2.393,
+					"why": "lower score"
+				},
+				{
+					"id": "bwv-1007-prelude-m39",
+					"role": "climax",
+					"score": 1.868,
+					"why": "lower score"
+				},
+				{
+					"id": "bwv-1007-allemande-m25",
+					"role": "climax",
+					"score": 1.283,
+					"why": "lower score"
+				}
+			]
+		},
+		{
+			"workId": "bwv-1079",
+			"candidates": 13,
+			"kept": [
+				{
+					"id": "bwv-1079-ricercar-a-3-m1",
+					"role": "opening",
+					"movement": "Ricercar a 3",
+					"measures": [
+						1,
+						4
+					],
+					"durationSec": 7,
+					"score": 5.1,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 0.75,
+						"cadence": 0.65,
+						"similarity": 0,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the first movement",
+					"end": "phrase end at bar 4: motion stops after the downbeat, arrives in bar 4 of the phrase (cadence 0.65)",
+					"cadence": 0.65,
+					"fallback": false
+				},
+				{
+					"id": "bwv-1079-ricercar-a-6-m17",
+					"role": "fugue-entry",
+					"movement": "Ricercar a 6",
+					"measures": [
+						17,
+						20
+					],
+					"durationSec": 7,
+					"score": 3.213,
+					"parts": {
+						"structure": 0.8,
+						"distinctiveness": 0.625,
+						"cadence": 0.75,
+						"similarity": 0.5,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "subject entry in voice \"Part 4\"",
+					"end": "phrase end at bar 20: motion slows after the downbeat, arrives in bar 4 of the phrase, bass on the tonic of E-flat major (cadence 0.75)",
+					"cadence": 0.75,
+					"fallback": false
+				},
+				{
+					"id": "bwv-1079-ricercar-a-6-m145",
+					"role": "fugue-entry",
+					"movement": "Ricercar a 6",
+					"measures": [
+						145,
+						152
+					],
+					"durationSec": 15,
+					"score": 2.2,
+					"parts": {
+						"structure": 0.8,
+						"distinctiveness": 0.583,
+						"cadence": 0.45,
+						"similarity": 0.4,
+						"sameMovement": 1,
+						"clutter": 0
+					},
+					"why": "subject entry in voice \"Part 3\"",
+					"end": "phrase end at bar 152: arrives in bar 8 of the phrase, bass on the tonic of B-flat major (cadence 0.45)",
+					"cadence": 0.45,
+					"fallback": false
+				},
+				{
+					"id": "bwv-1079-ricercar-a-6-m197",
+					"role": "fugue-entry",
+					"movement": "Ricercar a 6",
+					"measures": [
+						197,
+						200
+					],
+					"durationSec": 7.5,
+					"score": 1.95,
+					"parts": {
+						"structure": 0.8,
+						"distinctiveness": 0.583,
+						"cadence": 0.45,
+						"similarity": 0.5,
+						"sameMovement": 1,
+						"clutter": 0
+					},
+					"why": "subject entry in voice \"Part 5\"",
+					"end": "phrase end at bar 200: motion slows after the downbeat, arrives in bar 4 of the phrase (cadence 0.45)",
+					"cadence": 0.45,
+					"fallback": false
+				},
+				{
+					"id": "bwv-1079-ricercar-a-6-m1",
+					"role": "opening",
+					"movement": "Ricercar a 6",
+					"measures": [
+						1,
+						4
+					],
+					"durationSec": 7,
+					"score": 1.85,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 0.75,
+						"cadence": 0.65,
+						"similarity": 1,
+						"sameMovement": 1,
+						"clutter": 0
+					},
+					"why": "opening of the movement",
+					"end": "phrase end at bar 4: motion stops after the downbeat, arrives in bar 4 of the phrase (cadence 0.65)",
+					"cadence": 0.65,
+					"fallback": false
+				}
+			],
+			"rejected": [
+				{
+					"id": "bwv-1079-ricercar-a-6-m115",
+					"role": "fugue-entry",
+					"score": 1.758,
+					"why": "lower score"
+				},
+				{
+					"id": "bwv-1079-ricercar-a-6-m80",
+					"role": "section-start",
+					"score": 1.74,
+					"why": "lower score"
+				},
+				{
+					"id": "bwv-1079-ricercar-a-3-m72",
+					"role": "fugue-entry",
+					"score": 1.587,
+					"why": "lower score"
+				},
+				{
+					"id": "bwv-1079-ricercar-a-6-m37",
+					"role": "fugue-entry",
+					"score": 1.525,
+					"why": "lower score"
+				},
+				{
+					"id": "bwv-1079-ricercar-a-6-m3",
+					"role": "section-start",
+					"score": 1.257,
+					"why": "overlaps bwv-1079-ricercar-a-6-m1"
+				}
+			]
+		},
+		{
+			"workId": "bwv-1080",
+			"candidates": 123,
+			"kept": [
+				{
+					"id": "bwv-1080-contrapunctus-i-m1",
+					"role": "opening",
+					"movement": "Contrapunctus I",
+					"measures": [
+						1,
+						4
+					],
+					"durationSec": 7.25,
+					"score": 4.867,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 0.595,
+						"cadence": 0.65,
+						"similarity": 0,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the first movement",
+					"end": "phrase end at bar 4: motion stops after the downbeat, arrives in bar 4 of the phrase (cadence 0.65)",
+					"cadence": 0.65,
+					"fallback": false
+				},
+				{
+					"id": "bwv-1080-contrapunctus-iii-m1",
+					"role": "opening",
+					"movement": "Contrapunctus III",
+					"measures": [
+						1,
+						4
+					],
+					"durationSec": 7.57,
+					"score": 4.51,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 0.595,
+						"cadence": 0.65,
+						"similarity": 0.143,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the movement",
+					"end": "phrase end at bar 4: motion stops after the downbeat, arrives in bar 4 of the phrase (cadence 0.65)",
+					"cadence": 0.65,
+					"fallback": false
+				},
+				{
+					"id": "bwv-1080-contrapunctus-xix-m1",
+					"role": "opening",
+					"movement": "Contrapunctus XIX (Fuga a 3 Soggetti)",
+					"measures": [
+						1,
+						3
+					],
+					"durationSec": 6,
+					"score": 4.167,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 0.833,
+						"cadence": 0.5,
+						"similarity": 0.333,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the movement",
+					"end": "phrase end at bar 3: motion stops after the downbeat (cadence 0.5)",
+					"cadence": 0.5,
+					"fallback": false
+				},
+				{
+					"id": "bwv-1080-contrapunctus-xi-m22",
+					"role": "fugue-entry",
+					"movement": "Contrapunctus XI",
+					"measures": [
+						22,
+						29
+					],
+					"durationSec": 19.33,
+					"score": 3.578,
+					"parts": {
+						"structure": 0.8,
+						"distinctiveness": 0.75,
+						"cadence": 0.75,
+						"similarity": 0.429,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "subject entry in voice \"Part 0 2\"",
+					"end": "phrase end at bar 29: motion slows after the downbeat, arrives in bar 8 of the phrase, bass on the tonic of D minor (cadence 0.75)",
+					"cadence": 0.75,
+					"fallback": false
+				},
+				{
+					"id": "bwv-1080-contrapunctus-v-m1",
+					"role": "opening",
+					"movement": "Contrapunctus V",
+					"measures": [
+						1,
+						4
+					],
+					"durationSec": 7.25,
+					"score": 3.549,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 0.528,
+						"cadence": 0.95,
+						"similarity": 0.667,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the movement",
+					"end": "phrase end at bar 4: motion stops after the downbeat, arrives in bar 4 of the phrase, bass on the tonic of D minor (cadence 0.95)",
+					"cadence": 0.95,
+					"fallback": false
+				}
+			],
+			"rejected": [
+				{
+					"id": "bwv-1080-contrapunctus-xv-m105",
+					"role": "fugue-entry",
+					"score": 3.358,
+					"why": "lower score"
+				},
+				{
+					"id": "bwv-1080-contrapunctus-xv-m1",
+					"role": "opening",
+					"score": 3.257,
+					"why": "lower score"
+				},
+				{
+					"id": "bwv-1080-contrapunctus-viii-m11",
+					"role": "fugue-entry",
+					"score": 3.128,
+					"why": "lower score"
+				},
+				{
+					"id": "bwv-1080-contrapunctus-iv-m1",
+					"role": "opening",
+					"score": 3.082,
+					"why": "lower score"
+				},
+				{
+					"id": "bwv-1080-contrapunctus-x-m115",
+					"role": "fugue-entry",
+					"score": 3.008,
+					"why": "lower score"
+				}
+			]
+		},
+		{
+			"workId": "bwv-anh-0114",
+			"candidates": 4,
+			"kept": [
+				{
+					"id": "bwv-anh-0114-menuet-m1",
+					"role": "opening",
+					"movement": "Menuet",
+					"measures": [
+						1,
+						6
+					],
+					"durationSec": 7.71,
+					"score": 4.774,
+					"parts": {
+						"structure": 1,
+						"distinctiveness": 0.583,
+						"cadence": 0.6,
+						"similarity": 0,
+						"sameMovement": 0,
+						"clutter": 0
+					},
+					"why": "opening of the first movement",
+					"end": "phrase end at bar 6: motion slows after the downbeat, bass on the tonic of G major (cadence 0.6)",
+					"cadence": 0.6,
+					"fallback": false
+				},
+				{
+					"id": "bwv-anh-0114-menuet-m17",
+					"role": "section-start",
+					"movement": "Menuet",
+					"measures": [
+						17,
+						24
+					],
+					"durationSec": 10.29,
+					"score": 1.416,
+					"parts": {
+						"structure": 0.45,
+						"distinctiveness": 0.667,
+						"cadence": 0.75,
+						"similarity": 0.524,
+						"sameMovement": 1,
+						"clutter": 0
+					},
+					"why": "bar after the strongest middle cadence (motion stops after the downbeat, bass on the tonic of G major)",
+					"end": "phrase end at bar 24: motion slows after the downbeat, arrives in bar 8 of the phrase, bass on the tonic of D major (cadence 0.75)",
+					"cadence": 0.75,
+					"fallback": false
+				},
+				{
+					"id": "bwv-anh-0114-menuet-m9",
+					"role": "theme",
+					"movement": "Menuet",
+					"measures": [
+						9,
+						14
+					],
+					"durationSec": 7.29,
+					"score": 0.688,
+					"parts": {
+						"structure": 0.6,
+						"distinctiveness": 0.667,
+						"cadence": 0.6,
+						"similarity": 0.905,
+						"sameMovement": 1,
+						"clutter": 0
+					},
+					"why": "opening motif returns in voice \"one 1\"",
+					"end": "phrase end at bar 14: motion slows after the downbeat, bass on the tonic of G major (cadence 0.6)",
+					"cadence": 0.6,
+					"fallback": false
+				}
+			],
+			"rejected": [
+				{
+					"id": "bwv-anh-0114-menuet-m29",
+					"role": "climax",
+					"score": -0.799,
+					"why": "lower score"
+				}
+			]
+		}
+	]
+}

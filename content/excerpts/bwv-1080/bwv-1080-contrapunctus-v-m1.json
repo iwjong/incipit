@@ -1,0 +1,105 @@
+{
+	"id": "bwv-1080-contrapunctus-v-m1",
+	"workId": "bwv-1080",
+	"movement": "Contrapunctus V",
+	"measures": [
+		1,
+		4
+	],
+	"role": "opening",
+	"difficulty": 2,
+	"tempoBpm": 120,
+	"timeSig": [
+		2,
+		2
+	],
+	"keyAtStart": "D minor",
+	"durationSec": 7.25,
+	"instrument": "harpsichord",
+	"voices": [
+		{
+			"name": "Part 1 1",
+			"notes": [
+				{
+					"t": 0,
+					"d": 2,
+					"midi": 69,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 1.5,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 3.5,
+					"d": 0.5,
+					"midi": 64,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 1.5,
+					"midi": 65,
+					"v": 1
+				},
+				{
+					"t": 5.5,
+					"d": 0.5,
+					"midi": 67,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 2,
+					"midi": 69,
+					"v": 1
+				},
+				{
+					"t": 8,
+					"d": 2,
+					"midi": 70,
+					"v": 1
+				},
+				{
+					"t": 10,
+					"d": 1.5,
+					"midi": 69,
+					"v": 1
+				},
+				{
+					"t": 11.5,
+					"d": 0.5,
+					"midi": 67,
+					"v": 1
+				},
+				{
+					"t": 12,
+					"d": 2.5,
+					"midi": 65,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "Part 3 2",
+			"notes": [
+				{
+					"t": 12,
+					"d": 2,
+					"midi": 50,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV1080/contrapunctusV/contrapunctusV.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=722",
+		"license": "Public Domain",
+		"editor": "Arnaud Gossart"
+	},
+	"score": 3.549
+}
