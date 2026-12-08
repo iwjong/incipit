@@ -9,8 +9,10 @@ import { createServer } from 'node:http';
 import { readdir, readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { parseArgs } from 'node:util';
-import { IngestedMovement } from '#lib/content/schema.ts';
-import { CONTENT, INGESTED_DIR, readJson, writeText } from './lib/io.ts';
+import { existsSync } from 'node:fs';
+import { Excerpt, IngestedMovement } from '#lib/content/schema.ts';
+import { CONTENT, EXCERPTS_DIR, INGESTED_DIR, readJson, writeText } from './lib/io.ts';
+import type { SelectionReport } from './excerpt.ts';
 
 const { values } = parseArgs({
 	options: {
@@ -32,6 +34,39 @@ interface PreviewItem {
 }
 
 const items: PreviewItem[] = [];
+
+// Excerpts first: these are what the app will play. The reasons come from selection.json.
+const selectionPath = join(EXCERPTS_DIR, 'selection.json');
+const selection = existsSync(selectionPath)
+	? (JSON.parse(await readFile(selectionPath, 'utf8')) as SelectionReport)
+	: { works: [] };
+for (const work of selection.works)
+	for (const kept of work.kept) {
+		const e = await readJson(join(EXCERPTS_DIR, work.workId, `${kept.id}.json`), Excerpt);
+		const bar = (e.timeSig[0] * 4) / e.timeSig[1];
+		const end = Math.max(...e.voices.flatMap((v) => v.notes.map((n) => n.t + n.d)));
+		items.push({
+			id: e.id,
+			label: `★ ${e.id} · d${e.difficulty} · ${e.durationSec}s`,
+			bpm: e.tempoBpm,
+			tempoSource: `${e.role}, measures ${e.measures.join('-')}, key ${e.keyAtStart ?? '?'}`,
+			// Bar lines assume the time signature at the start; a pickup start is not shown.
+			measures: Array.from({ length: Math.ceil(end / bar) }, (_, i) => ({
+				number: e.measures[0] + i,
+				t: i * bar
+			})),
+			voices: e.voices.map((v) => ({
+				name: v.name,
+				notes: v.notes.map((n): [number, number, number] => [n.t, n.d, n.midi])
+			})),
+			warnings: [
+				`Why: ${kept.why}.`,
+				`End: ${kept.end}.`,
+				...(e.listenFor ? [`Listen for: ${e.listenFor}`] : [])
+			]
+		});
+	}
+
 for (const dir of (await readdir(INGESTED_DIR)).sort())
 	for (const file of (await readdir(join(INGESTED_DIR, dir))).sort((a, b) =>
 		a.localeCompare(b, 'en', { numeric: true })

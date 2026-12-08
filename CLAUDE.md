@@ -31,7 +31,8 @@ UI or routing. Do not report work as done if one of these fails.
 
 ## Content pipeline (M1)
 
-- `npm run content` = `fetch --offline` (hashes, licenses) → `ingest` → `validate`. CI runs it.
+- `npm run content` = `fetch --offline` (hashes, licenses) → `ingest` → `excerpt` → `validate`.
+  CI runs it, then fails if `content/excerpts/` or the report differ from the commit.
 - Sources: Mutopia Project LilyPond MIDI, parsed with `@tonejs/midi`. Register a movement with
   `scripts/add-source.ts`; never edit hashes by hand. `content/sources/mutopia/**` is `-text`
   in `.gitattributes` so git keeps the bytes the hashes cover.
@@ -44,6 +45,16 @@ UI or routing. Do not report work as done if one of these fails.
   (`DEFAULT_TEMPO` in config). The report lists every default.
 - `validate.ts` errors fail CI. A work that fails a content rule (notes, key check, excerpts)
   is excluded and listed in `content/PIPELINE_REPORT.md`. Do not tune a check to make a work pass.
+
+## Excerpts (M2)
+
+- `scripts/excerpt.ts` is deterministic. Weights and thresholds live in `EXCERPT`,
+  `EXCERPT_WEIGHTS` and `ROLE_WEIGHT` in `src/lib/config.ts`; explain every change in the report.
+- An excerpt ends on the downbeat of the first likely phrase end 6 to 20 s after its start and
+  keeps the notes that arrive there. Phrase cues: motion stops or slows, bass on the local tonic
+  or dominant, bar 4 or 8 of the phrase, a section change, the end of the movement.
+- The key check reads the difficulty-1 excerpt. Excerpt `listenFor` is generated only from
+  structure (which voice states the subject).
 
 ## UI conventions
 

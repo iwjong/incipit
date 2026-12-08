@@ -7,7 +7,7 @@ text and meaning of the piece. Cards that you miss come back sooner (spaced repe
 The app is a mobile-first PWA. It is free, has no accounts, ads or tracking, and works
 offline. Your progress stays in your browser (IndexedDB). You can export it to a JSON file.
 
-> Status: milestone M1 (content pipeline). Excerpts, audio and the game loop arrive in M2 to M4.
+> Status: milestone M2 (excerpts). Audio and the game loop arrive in M3 and M4.
 
 ## Run it
 
@@ -23,9 +23,9 @@ npm run dev          # http://localhost:5173
 | `npm run verify`          | Everything CI runs before a deploy (content, lint, types, unit tests, build, budget). |
 | `npm run test:unit`       | Unit tests (Vitest).                                                                  |
 | `npm run test:e2e`        | Smoke tests on a phone-sized viewport (Playwright).                                   |
-| `npm run content`         | Verify source hashes offline, ingest, then validate. The CI content gate.             |
+| `npm run content`         | Verify source hashes offline, ingest, select excerpts, validate. CI content gate.     |
 | `npm run fetch`           | Download missing source files; verify every hash and license.                         |
-| `npm run preview:content` | Listen to ingested movements with per-voice solo and mute (localhost:4174).           |
+| `npm run preview:content` | Listen to excerpts and movements with per-voice solo and mute (localhost:4174).       |
 | `npm run prototype-diff`  | Compare the prototype's hand-typed themes with the sources.                           |
 | `npm run budget`          | Checks the first-load size against the 300 KB budget.                                 |
 | `npm run icons`           | Renders the PWA PNG icons from `static/icons/*.svg`.                                  |
@@ -65,7 +65,8 @@ Note data comes only from licensed source files. Nobody types or completes notes
    ``- `bwv-0846` **year**: reason`` to `content/OPEN_QUESTIONS.md`.
 3. Run `npm run content` and read `content/PIPELINE_REPORT.md`. A work that fails a check is
    excluded and listed there. Never fix it by hand.
-4. Commit the source files, `sources.json`, the work file and the report.
+4. Commit the source files, `sources.json`, the work file, `content/excerpts/` and the report.
+   CI regenerates excerpts and fails if they differ from the committed ones.
    `content/ingested/` is rebuilt on every run and is not committed.
 
 ## License
