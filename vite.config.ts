@@ -1,17 +1,80 @@
+import process from 'node:process';
 import { defineConfig } from 'vitest/config';
 import adapter from '@sveltejs/adapter-static';
-import { sveltekit } from '@sveltejs/kit/vite';
+import { withPwa } from '@vite-pwa/sveltekit';
+import { APP_NAME, APP_DESCRIPTION, THEME } from './src/lib/config.ts';
+
+/**
+ * Base path. GitHub Pages serves a project site at https://<user>.github.io/<repo>/,
+ * so CI sets BASE_PATH=/<repo>. Locally and in dev it is empty (served at /).
+ * SvelteKit requires it to start with "/" and not end with one.
+ */
+function readBasePath(): '' | `/${string}` {
+	if (process.argv.includes('dev')) return '';
+	const raw = process.env.BASE_PATH ?? '';
+	if (raw === '') return '';
+	if (!raw.startsWith('/') || raw.endsWith('/')) {
+		throw new Error(`BASE_PATH must start with "/" and not end with one, got "${raw}"`);
+	}
+	return raw as `/${string}`;
+}
+const basePath = readBasePath();
+
+/** SPA fallback for routes that are not prerendered. GitHub Pages serves 404.html for unknown paths. */
+const FALLBACK = '404.html';
 
 export default defineConfig({
 	plugins: [
-		sveltekit({
-			compilerOptions: {
-				// Force runes mode for the project, except for libraries. Can be removed in svelte 6.
-				runes: ({ filename }) =>
-					filename.split(/[/\\]/).includes('node_modules') ? undefined : true
+		withPwa(
+			{
+				compilerOptions: {
+					// Force runes mode for the project, except for libraries. Can be removed in svelte 6.
+					runes: ({ filename }) =>
+						filename.split(/[/\\]/).includes('node_modules') ? undefined : true
+				},
+				adapter: adapter({ fallback: FALLBACK }),
+				paths: { base: basePath }
 			},
-			adapter: adapter()
-		})
+			{
+				strategies: 'generateSW',
+				// Absolute, so the SW URL and scope never resolve against a deep route.
+				base: `${basePath}/`,
+				scope: `${basePath}/`,
+				registerType: 'prompt',
+				injectRegister: false,
+				manifest: {
+					id: './',
+					name: APP_NAME,
+					short_name: APP_NAME,
+					description: APP_DESCRIPTION,
+					lang: 'en',
+					start_url: './',
+					scope: './',
+					display: 'standalone',
+					orientation: 'portrait',
+					theme_color: THEME.light,
+					background_color: THEME.light,
+					icons: [
+						{ src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },
+						{ src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' },
+						{
+							src: 'icons/maskable-512.png',
+							sizes: '512x512',
+							type: 'image/png',
+							purpose: 'maskable'
+						}
+					]
+				},
+				generateSW: {
+					cleanupOutdatedCaches: true
+				},
+				kit: {
+					adapterFallback: FALLBACK,
+					spa: true,
+					includeVersionFile: true
+				}
+			}
+		)
 	],
 	test: {
 		expect: { requireAssertions: true },
@@ -19,9 +82,9 @@ export default defineConfig({
 			{
 				extends: './vite.config.ts',
 				test: {
-					name: 'server',
+					name: 'unit',
 					environment: 'node',
-					include: ['src/**/*.{test,spec}.{js,ts}'],
+					include: ['src/**/*.{test,spec}.{js,ts}', 'scripts/**/*.{test,spec}.{js,ts}'],
 					exclude: ['src/**/*.svelte.{test,spec}.{js,ts}']
 				}
 			}
