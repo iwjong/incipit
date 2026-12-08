@@ -1,0 +1,78 @@
+# Build, verify and deploy Incipit to GitHub Pages on every push to main.
+# A failing check (content validation, lint, types, unit tests, budget) blocks the deploy.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deployment at a time; never cancel one that is in progress.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      # Project site: https://<user>.github.io/<repo>/
+      BASE_PATH: /${{ github.event.repository.name }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+
+      - name: Validate content
+        run: npm run validate
+
+      - name: Lint and type-check
+        run: npm run lint && npm run check
+
+      - name: Unit tests
+        run: npm run test:unit -- --run
+
+      - name: Build
+        run: npm run build
+
+      - name: First-load budget
+        run: npm run budget
+
+      # Smoke tests on a phone viewport, against the build served like GitHub Pages
+      # (base path, SPA fallback, offline). They rebuild with BASE_PATH=/incipit, so the
+      # deploy build runs again afterwards with the real repository name.
+      - name: E2E smoke tests
+        run: |
+          npx playwright install --with-deps chromium
+          npm run test:e2e
+
+      - name: Rebuild for deploy
+        run: npm run build
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: build
+          # Keep build/.nojekyll in the artifact.
+          include-hidden-files: true
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
