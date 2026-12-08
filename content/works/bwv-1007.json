@@ -1,0 +1,26 @@
+{
+	"id": "bwv-1007",
+	"catalog": "BWV",
+	"number": "1007",
+	"numberEdition": "BWV2a",
+	"title": "Cello Suite No. 1 in G major",
+	"collection": "Cello Suites",
+	"movements": ["Prelude", "Allemande", "Courante", "Sarabande", "Menuet I", "Menuet II", "Gigue"],
+	"key": "G major",
+	"scoring": "Solo cello",
+	"section": "Chamber music",
+	"whyItMatters": "",
+	"listenFor": "",
+	"factSources": [
+		{
+			"fields": ["title", "collection", "key"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 1007",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements", "scoring"],
+			"source": "Mutopia Project record Mutopia-2018/01/19-517 (movement headings in the source file, instrumentation field; edition: Schirmer, 1916)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=517"
+		}
+	]
+}

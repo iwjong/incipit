@@ -1,0 +1,24 @@
+{
+	"id": "bwv-1080",
+	"catalog": "BWV",
+	"number": "1080",
+	"numberEdition": "BWV2a",
+	"title": "The Art of Fugue",
+	"key": "D minor",
+	"scoring": "",
+	"section": "Musical Offering and Art of Fugue",
+	"whyItMatters": "",
+	"listenFor": "",
+	"factSources": [
+		{
+			"fields": ["title"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 1080",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["key"],
+			"source": "Key declaration in the source file of Contrapunctus I (Mutopia Project record Mutopia-2016/07/21-693, edition: Breitkopf & Härtel, 1885)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=693"
+		}
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"id": "bwv-0988",
+	"catalog": "BWV",
+	"number": "988",
+	"numberEdition": "BWV2a",
+	"title": "Goldberg Variations",
+	"collection": "Clavier-Übung IV",
+	"key": "G major",
+	"year": "1741",
+	"scoring": "Keyboard",
+	"section": "Keyboard",
+	"whyItMatters": "",
+	"listenFor": "",
+	"factSources": [
+		{
+			"fields": ["title", "collection"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 988 (published as the Fourth Clavier-Übung)",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["key"],
+			"source": "Key declaration in the source file of the Aria (Mutopia Project record Mutopia-2013/01/22-979, edition: Bach-Gesellschaft)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=979"
+		},
+		{
+			"fields": ["year"],
+			"source": "Mutopia Project record Mutopia-2013/01/22-979, date field",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=979"
+		},
+		{
+			"fields": ["scoring"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis: BWV 772-994 is the chapter Werke für Klavier (keyboard compositions)",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#History"
+		}
+	]
+}

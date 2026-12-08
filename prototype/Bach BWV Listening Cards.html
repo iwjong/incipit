@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bach BWV Listening Cards</title>
+<meta name="claude:search" content="Listening flashcards for learning Bach's BWV catalog numbers. Each card plays a short synthesized opening theme and draws its notes as a piano roll; flip to see the BWV number, the work's title, its catalog section and a memory hook. Works like a deck of ear-training cards with shuffle, number-first mode and a missed-cards review.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet, precise, like an engraved score page
+   IDEA: a deck of manuscript cards; the music is drawn as it sounds
+   PICTURE: a piano-roll staff that lights up note by note while the theme plays
+   COLOUR and TYPE: white paper, black ink, one vermilion accent; Cormorant Garamond + Inter
+   LAYOUT: one centred card, controls below, deck rail under it */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--card:light-dark(#fbfbf9,#1c1c1c);--ink:light-dark(#141414,#f1efe9);--mute:light-dark(#5f5f5f,#a6a39c);--line:light-dark(#e3e1dc,#2f2f2f);--acc:light-dark(#d23a1e,#ff6a4a);--accs:light-dark(#fbe3dd,#3a1d17)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,.num,.ttl{font-family:"Cormorant Garamond",Georgia,serif}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:760px;margin:0 auto;padding:clamp(20px,4vw,48px) max(4vw,16px) 48px}
+header{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 20px;margin-bottom:18px}
+h1{font-size:clamp(32px,6vw,46px);line-height:1.05;margin:0;text-wrap:balance}
+.sub{color:var(--mute);margin:6px 0 0;font-size:15px}
+.modes{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:none;border-radius:999px;padding:0 14px;min-height:40px;font-size:14px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+</style>
+<div class="wrap">
+<header>
+  <div>
+    <h1>Hear it, name the BWV</h1>
+    <p class="sub">Play the opening theme, guess the work and its number, then flip.</p>
+  </div>
+  <div class="modes" role="group" aria-label="Card front">
+    <button class="chip" id="mListen" aria-pressed="true">Listen first</button>
+    <button class="chip" id="mNum" aria-pressed="false">Number first</button>
+  </div>
+</header>
+
+<style>
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3.5vw,32px);box-shadow:0 1px 0 var(--line),0 18px 40px -28px rgba(0,0,0,.35)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--mute);font-size:14px}
+.tag{background:var(--accs);color:var(--acc);border-radius:999px;padding:3px 10px;font-weight:600;font-size:13px;white-space:nowrap}
+.fig{position:relative;height:clamp(150px,30vw,210px);margin:16px 0 8px;border-radius:12px;background:light-dark(#fff,#161616);border:1px solid var(--line)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig rect.n{fill:var(--mute);opacity:.45;transition:fill .08s,opacity .08s}
+.fig rect.n.on{fill:var(--acc);opacity:1}
+.fig line{stroke:var(--line)}
+.play{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.pbtn{width:64px;height:64px;border-radius:50%;border:0;background:var(--acc);color:#fff;display:grid;place-items:center;flex:none}
+.pbtn svg{width:26px;height:26px}
+.q{font-size:17px;margin:0}
+.q small{display:block;color:var(--mute);font-size:14px}
+.ans{border-top:1px solid var(--line);margin-top:18px;padding-top:16px}
+.num{font-size:clamp(48px,11vw,72px);line-height:1;font-weight:700;color:var(--acc);margin:0}
+.ttl{font-size:clamp(24px,4.5vw,30px);line-height:1.1;margin:4px 0 2px;font-weight:700;text-wrap:balance}
+.from{color:var(--mute);margin:0 0 10px;font-size:15px}
+.hook{margin:0;padding:10px 14px;border-left:3px solid var(--acc);background:var(--accs);border-radius:0 8px 8px 0;font-size:15px}
+.note{color:var(--mute);font-size:13px;margin:10px 0 0}
+.front-num .num{font-size:clamp(72px,18vw,120px);text-align:center;margin:18px 0 4px}
+.front-num .q{text-align:center}
+</style>
+<article class="card" id="card" aria-live="polite"></article>
+
+<style>
+.ctrl{display:grid;grid-template-columns:auto 1fr auto;gap:10px;margin-top:14px;align-items:center}
+.btn{min-height:48px;padding:0 18px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-weight:500}
+.btn.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grade{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.grade .ok{border-color:var(--ink)}
+.rail{display:flex;gap:6px;flex-wrap:wrap;margin-top:22px;align-items:center}
+.dot{width:30px;height:30px;border-radius:8px;border:1px solid var(--line);background:none;font-size:12px;padding:0;color:var(--mute)}
+.dot.cur{border-color:var(--ink);color:var(--ink);font-weight:600}
+.dot.k{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.dot.m{background:var(--accs);color:var(--acc);border-color:var(--acc)}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-left:auto}
+.foot{color:var(--mute);font-size:13px;margin-top:22px;line-height:1.5}
+.kbd{font-size:12px;border:1px solid var(--line);border-radius:4px;padding:0 5px}
+@media(max-width:600px){.ctrl{grid-template-columns:1fr 1fr}.ctrl .main{grid-column:1/-1;grid-row:1}.tools{margin-left:0}}
+</style>
+<div class="ctrl">
+  <button class="btn" id="prev">← Prev</button>
+  <button class="btn main" id="flip">Flip card</button>
+  <button class="btn" id="next">Next →</button>
+</div>
+<div class="grade" id="grade" hidden>
+  <button class="btn" id="again">Again</button>
+  <button class="btn ok" id="got">Got it</button>
+</div>
+<div class="rail">
+  <div id="dots" style="display:flex;gap:6px;flex-wrap:wrap"></div>
+  <div class="tools">
+    <button class="chip" id="shuf">Shuffle</button>
+    <button class="chip" id="miss" aria-pressed="false">Review missed</button>
+    <button class="chip" id="reset">Reset</button>
+  </div>
+</div>
+<p class="foot">The themes are synthesized in your browser from the opening notes of each score. They are not recordings, and some are simplified to a single line. Keys: <span class="kbd">Space</span> flip · <span class="kbd">P</span> play · <span class="kbd">←</span><span class="kbd">→</span> move.</p>
+</div>
+
+<script>
+{
+const P=(a,b,c,d,e)=>{const s=[a,b,c,d,e,c,d,e].map(n=>n+':.25').join(' ');return s+' '+s};
+const CARDS=[
+ {id:'147',bwv:'BWV 147',title:'Jesu, Joy of Man’s Desiring',from:'Chorale from Cantata “Herz und Mund und Tat und Leben”',sec:'1–231 · Cantatas & motets',hook:'The voice comes first: the cantatas fill the first two hundred numbers.',inst:'strings',tempo:80,notes:'G4:.333 A4:.333 B4:.333 D5:.333 C5:.333 C5:.333 E5:.333 D5:.333 D5:.333 G5:.333 F#5:.333 G5:.333 D5:.333 B4:.333 G4:1.2'},
+ {id:'565',bwv:'BWV 565',title:'Toccata and Fugue in D minor',from:'Organ',sec:'525–771 · Organ',hook:'The 500s and 600s are the organ loft. 565 sits near the start of it.',inst:'organ',tempo:60,notes:'A5:.12 G5:.12 A5:1.2 R:.3 G5:.15 F5:.15 E5:.15 D5:.15 C#5:.9 D5:1.4 R:.4 A4:.12 G4:.12 A4:1.2 R:.3 E4:.3 F4:.3 C#4:.6 D4:1.6',note:'Scholars still debate whether Bach wrote it, but the number is fixed.'},
+ {id:'772',bwv:'BWV 772',title:'Invention No. 1 in C major',from:'Two-Part Inventions, 772–786',sec:'772–994 · Keyboard',hook:'The keyboard section opens at 772 with the first Invention: 15 Inventions, then 15 Sinfonias.',inst:'keys',tempo:76,notes:'R:.25 C4:.25 D4:.25 E4:.25 F4:.25 D4:.25 E4:.25 C4:.25 G4:.5 C5:.5 B4:.5 C5:1.5'},
+ {id:'846',bwv:'BWV 846',title:'Prelude in C major',from:'The Well-Tempered Clavier, Book I',sec:'772–994 · Keyboard',hook:'Book I starts at 846. Add 24 and you get 870, the start of Book II.',inst:'keys',tempo:72,notes:[P('C4','E4','G4','C5','E5'),P('C4','D4','A4','D5','F5'),P('B3','D4','G4','D5','F5'),P('C4','E4','G4','C5','E5')].join(' ')},
+ {id:'988',bwv:'BWV 988',title:'Goldberg Variations',from:'The bass line under the Aria',sec:'772–994 · Keyboard',hook:'988 comes just before 1000, the last big landmark in the keyboard section.',inst:'keys',tempo:50,notes:'G3:1 F#3:1 E3:1 D3:1 B2:1 C3:1 D3:1 G2:2.5',note:'You hear the ground bass that all 30 variations are built on, not the Aria’s melody.'},
+ {id:'1006',bwv:'BWV 1006',title:'Partita No. 3 in E major, Preludio',from:'Sonatas and Partitas for solo violin, 1001–1006',sec:'995–1040 · Lute & chamber',hook:'Just past 1000 come the solo strings: violin is 1001–1006, a set of six.',inst:'strings',tempo:84,notes:'E5:.5 D#5:.25 E5:.25 B4:.5 G#4:.5 B4:.5 E4:1.5'},
+ {id:'1007',bwv:'BWV 1007',title:'Cello Suite No. 1 in G major, Prelude',from:'Cello Suites, 1007–1012',sec:'995–1040 · Lute & chamber',hook:'Cello follows violin: the next set of six, 1007–1012.',inst:'strings',tempo:72,notes:'G2:.25 D3:.25 B3:.25 A3:.25 B3:.25 D3:.25 B3:.25 D3:.25 G2:.25 D3:.25 B3:.25 A3:.25 B3:.25 D3:.25 B3:.25 D3:.25 G2:.25 E3:.25 C4:.25 B3:.25 C4:.25 E3:.25 C4:.25 E3:.25 G2:.25 E3:.25 C4:.25 B3:.25 C4:.25 E3:.25 C4:.25 E3:.25 G2:.25 F#3:.25 C4:.25 B3:.25 C4:.25 F#3:.25 C4:.25 F#3:.25 G2:.25 F#3:.25 C4:.25 B3:.25 C4:.25 F#3:.25 C4:.25 F#3:.25 G2:1.5'},
+ {id:'1067',bwv:'BWV 1067',title:'Orchestral Suite No. 2, Badinerie',from:'Orchestral Suites, 1066–1069',sec:'1041–1071 · Orchestral',hook:'The four orchestral suites close the orchestral section: 1066–1069.',inst:'flute',tempo:96,notes:'B5:.5 D6:.25 B5:.25 F#5:.5 B5:.25 F#5:.25 D5:.5 F#5:.25 D5:.25 B4:1.5'},
+ {id:'1079',bwv:'BWV 1079',title:'The Musical Offering',from:'The “Royal Theme” given to Bach by Frederick the Great',sec:'1072–1080 · Late counterpoint',hook:'The catalog ends with counterpoint: 1079 Musical Offering, then 1080.',inst:'keys',tempo:76,notes:'C4:2 Eb4:2 G4:2 Ab4:2 B3:2 R:1 G4:1 F#4:2 F4:2 E4:2 Eb4:2 D4:2 Db4:1 C4:1 B3:1 G3:.5 C4:.5 F4:1 Eb4:1 D4:2 C4:3'},
+ {id:'1080',bwv:'BWV 1080',title:'The Art of Fugue',from:'Main subject',sec:'1072–1080 · Late counterpoint',hook:'1080 is the last number of the main catalog: Bach’s final word in counterpoint.',inst:'organ',tempo:84,notes:'D4:2 A4:2 F4:2 D4:2 C#4:2 D4:1 E4:1 F4:1.5 G4:.5 F4:.5 E4:.5 D4:2.5'},
+ {id:'a114',bwv:'BWV Anh. 114',title:'Minuet in G major',from:'Notebook for Anna Magdalena Bach',sec:'Anh. · Appendix',hook:'“Anh.” means appendix: works once credited to Bach. This one is actually by Christian Petzold.',inst:'keys',tempo:132,notes:'D5:1 G4:.5 A4:.5 B4:.5 C5:.5 D5:1 G4:1 G4:1 E5:1 C5:.5 D5:.5 E5:.5 F#5:.5 G5:1 G4:1 G4:1.5'}
+];
+const PC={C:0,D:2,E:4,F:5,G:7,A:9,B:11};
+const parse=s=>{let t=0;return s.trim().split(/\s+/).map(tok=>{const [n,d]=tok.split(':');const dur=+d;const o={t,dur};t+=dur;if(n!=='R'){const m=n.match(/^([A-G])([#b]?)(\d)$/);o.midi=12*(+m[3]+1)+PC[m[1]]+(m[2]==='#'?1:m[2]==='b'?-1:0)}return o}).filter(o=>o.midi!=null).map(o=>Object.assign(o,{total:t}))};
+CARDS.forEach(c=>{c.seq=parse(c.notes);c.len=c.seq.length?c.seq[0].total:1});
+
+let store={};try{store=JSON.parse(localStorage.getItem('bwvcards')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('bwvcards',JSON.stringify(store))}catch(e){}};
+let order=CARDS.map((_,i)=>i),pos=0,flipped=false,mode=store.mode||'listen',missOnly=false;
+const $=id=>document.getElementById(id);
+const deck=()=>missOnly?order.filter(i=>store[CARDS[i].id]==='m'):order;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+let ctx,bus,timers=[],playing=null;
+function ensure(){if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)();const comp=ctx.createDynamicsCompressor();comp.connect(ctx.destination);ctx._comp=comp;ctx._waves={organ:wave([0,1,.7,.35,.3,.12,.08]),flute:wave([0,1,.25,.08,.03])}}if(ctx.state==='suspended')ctx.resume();return ctx}
+function wave(h){const r=new Float32Array(h.length),i=new Float32Array(h);return ctx.createPeriodicWave(r,i)}
+function stop(){timers.forEach(clearTimeout);timers=[];if(bus){const b=bus;b.gain.setTargetAtTime(0,ctx.currentTime,.03);setTimeout(()=>b.disconnect(),300);bus=null}document.querySelectorAll('rect.n.on').forEach(r=>r.classList.remove('on'));playing=null;setIcon(false)}
+function voice(midi,t,d,inst){
+ const f=440*Math.pow(2,(midi-69)/12),o=ctx.createOscillator(),g=ctx.createGain();let end;
+ g.gain.setValueAtTime(0,t);
+ if(inst==='keys'){o.type='sawtooth';const lp=ctx.createBiquadFilter();lp.type='lowpass';lp.frequency.value=2400+f;o.connect(lp);lp.connect(g);end=t+Math.max(d*2.2,1);g.gain.linearRampToValueAtTime(.32,t+.005);g.gain.exponentialRampToValueAtTime(.001,end)}
+ else if(inst==='strings'){o.type='sawtooth';const lp=ctx.createBiquadFilter();lp.type='lowpass';lp.frequency.value=1500+f*.8;o.connect(lp);lp.connect(g);const l=ctx.createOscillator(),lg=ctx.createGain();l.frequency.value=5.5;lg.gain.value=f*.006;l.connect(lg);lg.connect(o.frequency);l.start(t+.12);l.stop(t+d+.3);end=t+d+.15;g.gain.linearRampToValueAtTime(.3,t+.05);g.gain.setValueAtTime(.3,t+d*.92);g.gain.linearRampToValueAtTime(0,end)}
+ else{o.setPeriodicWave(ctx._waves[inst]);o.connect(g);end=t+d+.09;const a=inst==='organ'?.26:.34;g.gain.linearRampToValueAtTime(a,t+.025);g.gain.setValueAtTime(a,t+Math.max(d-.03,.03));g.gain.linearRampToValueAtTime(0,end)}
+ o.frequency.setValueAtTime(f,t);g.connect(bus);o.start(t);o.stop(end+.05);
+}
+function play(c){
+ try{ensure()}catch(e){return}
+ stop();bus=ctx.createGain();bus.gain.value=.5;bus.connect(ctx._comp);playing=c.id;setIcon(true);
+ const spb=60/c.tempo,t0=ctx.currentTime+.06;
+ c.seq.forEach((n,i)=>{voice(n.midi,t0+n.t*spb,n.dur*spb,c.inst);
+  timers.push(setTimeout(()=>{const r=document.getElementById('n'+i);if(r){r.classList.add('on');timers.push(setTimeout(()=>r.classList.remove('on'),Math.max(n.dur*spb*1000,120)))}},(n.t*spb+.06)*1000))});
+ timers.push(setTimeout(()=>{playing=null;setIcon(false)},(c.len*spb+.5)*1000));
+}
+function setIcon(on){const b=$('pbtn');if(!b)return;b.innerHTML=on?'<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg>':'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.4-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>';b.setAttribute('aria-label',on?'Stop':'Play theme')}
+
+let ro;
+function drawRoll(c){
+ const s=document.querySelector('.fig svg');if(!s)return;
+ const draw=()=>{const W=s.clientWidth,H=s.clientHeight,px=16,py=18,ms=c.seq.map(n=>n.midi),lo=Math.min(...ms)-2,hi=Math.max(...ms)+2,span=hi-lo,h=Math.max(4,Math.min(12,(H-2*py)/span));
+  let out='';for(let k=0;k<5;k++){const y=py+(H-2*py)*k/4;out+=`<line x1="0" x2="${W}" y1="${y}" y2="${y}"/>`}
+  out+=c.seq.map((n,i)=>{const x=px+n.t/c.len*(W-2*px),w=Math.max(3,n.dur/c.len*(W-2*px)-2),y=H-py-(n.midi-lo)/span*(H-2*py)-h/2;return `<rect class="n" id="n${i}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx="${Math.min(3,h/2)}"/>`}).join('');
+  s.innerHTML=out};
+ if(ro)ro.disconnect();ro=new ResizeObserver(draw);ro.observe(s);draw();
+}
+
+function render(){
+ const d=deck(),card=$('card');
+ if(!d.length){card.innerHTML='<p class="q">No missed cards right now. Turn off “Review missed” to see the full deck.</p>';$('grade').hidden=true;dots();return}
+ if(pos>=d.length)pos=0;
+ const c=CARDS[d[pos]],st=store[c.id];
+ const player=`<div class="fig"><svg role="img" aria-label="Notes of the theme"></svg></div><div class="play"><button class="pbtn" id="pbtn"></button><p class="q">${flipped||mode==='num'?'Play the theme':'Which work is this, and what is its BWV number?'}<small>${pos+1} of ${d.length}${st?' · '+(st==='k'?'known':'missed before'):''}</small></p></div>`;
+ const answer=`<div class="ans"><p class="num">${esc(c.bwv)}</p><p class="ttl">${esc(c.title)}</p><p class="from">${esc(c.from)}</p><p class="hook">${esc(c.hook)}</p>${c.note?`<p class="note">${esc(c.note)}</p>`:''}</div>`;
+ let html=`<div class="top"><span>Card ${pos+1}</span>${flipped?`<span class="tag">${esc(c.sec)}</span>`:''}</div>`;
+ if(mode==='listen')html+=player+(flipped?answer:'');
+ else html+=flipped?answer.replace('class="ans"','class="ans" style="border:0;margin:0;padding:0"')+player:`<div class="front-num"><p class="num">${esc(c.bwv)}</p><p class="q">Name the work, then flip to hear it.</p></div>`;
+ card.innerHTML=html;
+ if($('pbtn')){setIcon(playing===c.id);$('pbtn').onclick=()=>playing===c.id?stop():play(c);drawRoll(c)}
+ $('flip').textContent=flipped?'Show front':'Flip card';$('grade').hidden=!flipped;dots();
+}
+function dots(){const d=deck();$('dots').innerHTML=d.map((i,k)=>{const c=CARDS[i],s=store[c.id];return `<button class="dot${k===pos?' cur':''}${s==='k'?' k':s==='m'?' m':''}" data-k="${k}" aria-label="Card ${k+1}">${k+1}</button>`}).join('')}
+function go(k){stop();const n=deck().length||1;pos=(k+n)%n;flipped=false;render()}
+function grade(v){const d=deck();if(!d.length)return;store[CARDS[d[pos]].id]=v;save();if(missOnly&&v==='k'){stop();flipped=false;render()}else go(pos+1)}
+function setMode(m){mode=m;store.mode=m;save();$('mListen').setAttribute('aria-pressed',m==='listen');$('mNum').setAttribute('aria-pressed',m==='num');stop();flipped=false;render()}
+
+$('prev').onclick=()=>go(pos-1);$('next').onclick=()=>go(pos+1);
+$('flip').onclick=()=>{flipped=!flipped;render()};
+$('got').onclick=()=>grade('k');$('again').onclick=()=>grade('m');
+$('mListen').onclick=()=>setMode('listen');$('mNum').onclick=()=>setMode('num');
+$('shuf').onclick=()=>{for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]]}go(0)};
+$('miss').onclick=()=>{missOnly=!missOnly;$('miss').setAttribute('aria-pressed',missOnly);go(0)};
+$('reset').onclick=()=>{CARDS.forEach(c=>delete store[c.id]);save();order=CARDS.map((_,i)=>i);missOnly=false;$('miss').setAttribute('aria-pressed',false);go(0)};
+$('dots').onclick=e=>{const b=e.target.closest('.dot');if(b)go(+b.dataset.k)};
+document.addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;if(e.key==='ArrowRight')go(pos+1);else if(e.key==='ArrowLeft')go(pos-1);else if(e.key===' '&&!e.target.closest('button')){e.preventDefault();flipped=!flipped;render()}else if(e.key.toLowerCase()==='p'){const d=deck();if(d.length){const c=CARDS[d[pos]];playing===c.id?stop():play(c)}}});
+setMode(mode==='num'?'num':'listen');
+}
+</script>
+</body>
+</html>

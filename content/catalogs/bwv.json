@@ -1,0 +1,110 @@
+{
+	"id": "BWV",
+	"composer": "Johann Sebastian Bach",
+	"edition": "BWV2a",
+	"sections": [
+		{
+			"from": 1,
+			"to": 224,
+			"label": "Cantatas",
+			"hint": "The first 224 numbers are cantatas."
+		},
+		{
+			"from": 225,
+			"to": 231,
+			"label": "Motets",
+			"hint": "A short run of seven numbers right after the cantatas."
+		},
+		{
+			"from": 232,
+			"to": 243,
+			"label": "Masses and Magnificat",
+			"hint": "232 is the Mass in B minor, the start of the Latin church works."
+		},
+		{
+			"from": 244,
+			"to": 249,
+			"label": "Passions and oratorios",
+			"hint": "244 is the St Matthew Passion. Six numbers in all."
+		},
+		{
+			"from": 250,
+			"to": 438,
+			"label": "Four-part chorales",
+			"hint": "The long block of four-part chorale settings."
+		},
+		{
+			"from": 439,
+			"to": 524,
+			"label": "Songs and arias",
+			"hint": "Sacred songs, arias and a quodlibet, before the instrumental works begin."
+		},
+		{
+			"from": 525,
+			"to": 771,
+			"label": "Organ",
+			"hint": "Organ works run from 525 to 771."
+		},
+		{
+			"from": 772,
+			"to": 994,
+			"label": "Keyboard",
+			"hint": "772 is Invention No. 1, the first keyboard number."
+		},
+		{
+			"from": 995,
+			"to": 1000,
+			"label": "Lute",
+			"hint": "Six numbers for lute, ending at 1000."
+		},
+		{
+			"from": 1001,
+			"to": 1040,
+			"label": "Chamber music",
+			"hint": "Chamber music runs from 1001 to 1040."
+		},
+		{
+			"from": 1041,
+			"to": 1071,
+			"label": "Orchestral",
+			"hint": "Concertos first, then the overtures (orchestral suites)."
+		},
+		{
+			"from": 1072,
+			"to": 1078,
+			"label": "Canons",
+			"hint": "Seven short canons before the two late collections."
+		},
+		{
+			"from": 1079,
+			"to": 1080,
+			"label": "Musical Offering and Art of Fugue",
+			"hint": "The last two numbers of the original catalog: 1079 and 1080."
+		},
+		{
+			"from": 1081,
+			"to": 1126,
+			"label": "Later additions",
+			"hint": "Works added to the catalog after its first edition."
+		},
+		{
+			"series": "Anh.",
+			"from": 1,
+			"to": 213,
+			"label": "Appendix (Anhang)",
+			"hint": "Anh. numbers mark lost works, doubtful works and works once credited to Bach."
+		}
+	],
+	"factSources": [
+		{
+			"fields": ["sections"],
+			"source": "Wikipedia, \"Bach-Werke-Verzeichnis\", section History: chapter ranges of the first edition (Schmieder 1950, 1990), additions 1081-1126 and Anh. 190-213 to BWV2/BWV2a (Dürr and Kobayashi 1998)",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#History"
+		},
+		{
+			"fields": ["hints"],
+			"source": "Wikipedia, \"Bach-Werke-Verzeichnis\", section List of compositions by BWV number (BWV 232, 244, 772)",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		}
+	]
+}

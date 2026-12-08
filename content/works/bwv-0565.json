@@ -1,0 +1,24 @@
+{
+	"id": "bwv-0565",
+	"catalog": "BWV",
+	"number": "565",
+	"numberEdition": "BWV2a",
+	"title": "Toccata and Fugue in D minor",
+	"key": "D minor",
+	"scoring": "Organ",
+	"section": "Organ",
+	"whyItMatters": "",
+	"listenFor": "",
+	"factSources": [
+		{
+			"fields": ["title", "key"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 565",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["scoring"],
+			"source": "Mutopia Project record Mutopia-2011/09/11-1780 (instrumentation field; edition: Bach-Gesellschaft Ausgabe, 1867)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1780"
+		}
+	]
+}

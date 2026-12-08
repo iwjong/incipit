@@ -7,7 +7,7 @@ text and meaning of the piece. Cards that you miss come back sooner (spaced repe
 The app is a mobile-first PWA. It is free, has no accounts, ads or tracking, and works
 offline. Your progress stays in your browser (IndexedDB). You can export it to a JSON file.
 
-> Status: milestone M0 (scaffold). The content pipeline, audio and game loop arrive in M1 to M4.
+> Status: milestone M1 (content pipeline). Excerpts, audio and the game loop arrive in M2 to M4.
 
 ## Run it
 
@@ -18,14 +18,17 @@ npm install
 npm run dev          # http://localhost:5173
 ```
 
-| Command             | What it does                                                                           |
-| ------------------- | -------------------------------------------------------------------------------------- |
-| `npm run verify`    | Everything CI runs before a deploy (validate, lint, types, unit tests, build, budget). |
-| `npm run test:unit` | Unit tests (Vitest).                                                                   |
-| `npm run test:e2e`  | Smoke tests on a phone-sized viewport (Playwright).                                    |
-| `npm run validate`  | Content validation gate.                                                               |
-| `npm run budget`    | Checks the first-load size against the 300 KB budget.                                  |
-| `npm run icons`     | Renders the PWA PNG icons from `static/icons/*.svg`.                                   |
+| Command                   | What it does                                                                          |
+| ------------------------- | ------------------------------------------------------------------------------------- |
+| `npm run verify`          | Everything CI runs before a deploy (content, lint, types, unit tests, build, budget). |
+| `npm run test:unit`       | Unit tests (Vitest).                                                                  |
+| `npm run test:e2e`        | Smoke tests on a phone-sized viewport (Playwright).                                   |
+| `npm run content`         | Verify source hashes offline, ingest, then validate. The CI content gate.             |
+| `npm run fetch`           | Download missing source files; verify every hash and license.                         |
+| `npm run preview:content` | Listen to ingested movements with per-voice solo and mute (localhost:4174).           |
+| `npm run prototype-diff`  | Compare the prototype's hand-typed themes with the sources.                           |
+| `npm run budget`          | Checks the first-load size against the 300 KB budget.                                 |
+| `npm run icons`           | Renders the PWA PNG icons from `static/icons/*.svg`.                                  |
 
 To build for a sub-path the way GitHub Pages serves it:
 
@@ -45,16 +48,25 @@ workflow sets `BASE_PATH` from the repository name.
 
 ## Add a work
 
-The content pipeline arrives in M1. The planned steps are:
+Note data comes only from licensed source files. Nobody types or completes notes.
 
-1. Add the source file (MusicXML, or MIDI made from LilyPond) to
-   `content/sources/sources.json` with its URL, license, editor and hash. Only public domain,
-   CC0, CC BY and CC BY-SA are allowed.
-2. Write `content/works/bwv-NNNN.json` from named sources and record them in `factSources`.
-   If you cannot find a source for a fact, leave the fact empty and add it to
-   `content/OPEN_QUESTIONS.md`.
-3. Run the pipeline (`fetch`, `ingest`, `excerpt`, `validate`). Do not edit generated
-   excerpts by hand.
+1. Find the work in the [Mutopia Project](https://www.mutopiaproject.org/) archive and register
+   each movement. The script downloads the MIDI, LilyPond and `.rdf` files, records their
+   SHA-256, and reads the license, editor and edition from the record. It refuses any license
+   other than public domain, CC0, CC BY or CC BY-SA.
+
+   ```sh
+   node scripts/add-source.ts BachJS/BWV846/wtk1-prelude1 \
+     --work bwv-0846 --movement Prelude --order 1 --instrument harpsichord
+   ```
+
+2. Write `content/works/bwv-NNNN.json` from named sources and record each one in
+   `factSources`. If no source states a fact, leave it empty and add a line such as
+   ``- `bwv-0846` **year**: reason`` to `content/OPEN_QUESTIONS.md`.
+3. Run `npm run content` and read `content/PIPELINE_REPORT.md`. A work that fails a check is
+   excluded and listed there. Never fix it by hand.
+4. Commit the source files, `sources.json`, the work file and the report.
+   `content/ingested/` is rebuilt on every run and is not committed.
 
 ## License
 
