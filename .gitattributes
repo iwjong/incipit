@@ -5,3 +5,6 @@
 *.m4a binary
 *.mid binary
 *.mxl binary
+
+# Downloaded source files are verified by SHA-256: keep their bytes exactly as downloaded.
+content/sources/mutopia/** -text -diff
