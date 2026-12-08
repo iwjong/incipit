@@ -10,3 +10,12 @@ bun.lockb
 
 # Built site
 /build
+
+# Generated or downloaded content (written by scripts, verified by hash)
+/content/sources/
+/content/excerpts/
+/content/PIPELINE_REPORT.md
+/content/PROTOTYPE_DIFF.md
+
+# Visual reference supplied by the owner; kept byte for byte
+/prototype/

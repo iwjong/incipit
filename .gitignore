@@ -24,3 +24,7 @@ vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 # Playwright
 test-results
+
+# Content pipeline output that is rebuilt from committed sources
+/content/ingested
+/content/preview
