@@ -1,0 +1,42 @@
+{
+	"id": "bwv-1006",
+	"catalog": "BWV",
+	"number": "1006",
+	"numberEdition": "BWV2a",
+	"altNumbers": [
+		{
+			"edition": "BWV3",
+			"number": "1006.1",
+			"note": "BWV3 numbers this violin version 1006.1. The later version, formerly 1006a, is 1006.2."
+		}
+	],
+	"title": "Partita No. 3 in E major",
+	"collection": "Sonatas and Partitas for Solo Violin",
+	"movements": [
+		"Preludio",
+		"Loure",
+		"Gavotte en Rondeau",
+		"Menuet I",
+		"Menuet II",
+		"Bourrée",
+		"Gigue"
+	],
+	"key": "E major",
+	"year": "1720",
+	"scoring": "Solo violin",
+	"section": "Chamber music",
+	"whyItMatters": "",
+	"listenFor": "",
+	"factSources": [
+		{
+			"fields": ["title", "collection", "key", "altNumbers"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 1006 (BWV3 numbers per Bach Digital)",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements", "year", "scoring"],
+			"source": "Mutopia Project records for BWV 1006, Mutopia-2008/07/13-1469 and the six that follow (titles, date and instrumentation fields; edition: Bach-Gesellschaft Edition 1879 Band 27.1)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1469"
+		}
+	]
+}

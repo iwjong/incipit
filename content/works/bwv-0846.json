@@ -1,0 +1,31 @@
+{
+	"id": "bwv-0846",
+	"catalog": "BWV",
+	"number": "846",
+	"numberEdition": "BWV2a",
+	"title": "Prelude and Fugue No. 1 in C major",
+	"collection": "The Well-Tempered Clavier, Book 1",
+	"movements": ["Prelude", "Fugue"],
+	"key": "C major",
+	"scoring": "Keyboard",
+	"section": "Keyboard",
+	"whyItMatters": "",
+	"listenFor": "",
+	"factSources": [
+		{
+			"fields": ["title", "collection", "key"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 846",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements"],
+			"source": "Mutopia Project records Mutopia-2011/09/12-5 and Mutopia-2013/03/22-4 (titles Praeludium I and Fuga I)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=5"
+		},
+		{
+			"fields": ["scoring"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis: BWV 772-994 is the chapter Werke für Klavier (keyboard compositions)",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#History"
+		}
+	]
+}

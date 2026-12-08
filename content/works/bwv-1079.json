@@ -1,0 +1,30 @@
+{
+	"id": "bwv-1079",
+	"catalog": "BWV",
+	"number": "1079",
+	"numberEdition": "BWV2a",
+	"title": "The Musical Offering",
+	"key": "C minor",
+	"year": "1747",
+	"scoring": "",
+	"section": "Musical Offering and Art of Fugue",
+	"whyItMatters": "",
+	"listenFor": "",
+	"factSources": [
+		{
+			"fields": ["title"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 1079",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["key"],
+			"source": "Key declaration in the source file of the Ricercar a 3 (Mutopia Project record Mutopia-2006/03/02-690, edition: Breitkopf & Härtel, 1885)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=690"
+		},
+		{
+			"fields": ["year"],
+			"source": "Mutopia Project record Mutopia-2006/03/02-690, date field",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=690"
+		}
+	]
+}

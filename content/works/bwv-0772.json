@@ -1,0 +1,25 @@
+{
+	"id": "bwv-0772",
+	"catalog": "BWV",
+	"number": "772",
+	"numberEdition": "BWV2a",
+	"title": "Invention No. 1 in C major",
+	"collection": "Two-Part Inventions",
+	"key": "C major",
+	"scoring": "Keyboard",
+	"section": "Keyboard",
+	"whyItMatters": "",
+	"listenFor": "",
+	"factSources": [
+		{
+			"fields": ["title", "collection", "key"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 772",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["scoring"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis: BWV 772-994 is the chapter Werke für Klavier (keyboard compositions)",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#History"
+		}
+	]
+}

@@ -29,6 +29,22 @@ UI or routing. Do not report work as done if one of these fails.
 - Scripts in `scripts/` are TypeScript and run directly with `node` (type stripping).
 - Local Node may be newer than 24. Then use `npm install --engine-strict=false`. CI uses `.nvmrc`.
 
+## Content pipeline (M1)
+
+- `npm run content` = `fetch --offline` (hashes, licenses) → `ingest` → `validate`. CI runs it.
+- Sources: Mutopia Project LilyPond MIDI, parsed with `@tonejs/midi`. Register a movement with
+  `scripts/add-source.ts`; never edit hashes by hand. `content/sources/mutopia/**` is `-text`
+  in `.gitattributes` so git keeps the bytes the hashes cover.
+- `@tonejs/midi` names a minor key signature by its relative major (D minor arrives as
+  `{ key: "F", scale: "minor" }`). Use `midiKeyToName` in `scripts/ingest.ts`.
+- LilyPond merges the voices of one staff into one MIDI track. Ingest splits overlapping notes
+  into voices by pitch proximity (`splitOverlaps`). It never changes or drops a note.
+- Time is in quarter-note beats. Measure 0 is a pickup, read from `\partial` in the `.ly` file.
+- Tempo source: `score` (printed mark), `editor` (MIDI-only `\tempo`), or `default`
+  (`DEFAULT_TEMPO` in config). The report lists every default.
+- `validate.ts` errors fail CI. A work that fails a content rule (notes, key check, excerpts)
+  is excluded and listed in `content/PIPELINE_REPORT.md`. Do not tune a check to make a work pass.
+
 ## UI conventions
 
 - All visible strings go through `t()` in `src/lib/i18n`. A unit test fails on unused keys
