@@ -1,0 +1,196 @@
+{
+	"id": "bwv-1006-preludio-m1",
+	"workId": "bwv-1006",
+	"movement": "Preludio",
+	"measures": [
+		1,
+		4
+	],
+	"role": "opening",
+	"difficulty": 1,
+	"tempoBpm": 76,
+	"timeSig": [
+		3,
+		4
+	],
+	"keyAtStart": "E major",
+	"durationSec": 7.3,
+	"instrument": "violin",
+	"voices": [
+		{
+			"name": "Part 0 2",
+			"notes": [
+				{
+					"t": 0.5,
+					"d": 0.25,
+					"midi": 88,
+					"v": 1
+				},
+				{
+					"t": 0.75,
+					"d": 0.25,
+					"midi": 87,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 0.5,
+					"midi": 88,
+					"v": 1
+				},
+				{
+					"t": 1.5,
+					"d": 0.5,
+					"midi": 83,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 0.5,
+					"midi": 80,
+					"v": 1
+				},
+				{
+					"t": 2.5,
+					"d": 0.5,
+					"midi": 83,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 0.25,
+					"midi": 76,
+					"v": 1
+				},
+				{
+					"t": 3.25,
+					"d": 0.25,
+					"midi": 78,
+					"v": 1
+				},
+				{
+					"t": 3.5,
+					"d": 0.25,
+					"midi": 76,
+					"v": 1
+				},
+				{
+					"t": 3.75,
+					"d": 0.25,
+					"midi": 75,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 0.5,
+					"midi": 76,
+					"v": 1
+				},
+				{
+					"t": 4.5,
+					"d": 0.5,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 5,
+					"d": 0.5,
+					"midi": 68,
+					"v": 1
+				},
+				{
+					"t": 5.5,
+					"d": 0.5,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 0.25,
+					"midi": 64,
+					"v": 1
+				},
+				{
+					"t": 6.25,
+					"d": 0.25,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 6.5,
+					"d": 0.25,
+					"midi": 66,
+					"v": 1
+				},
+				{
+					"t": 6.75,
+					"d": 0.25,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 7,
+					"d": 0.25,
+					"midi": 68,
+					"v": 1
+				},
+				{
+					"t": 7.25,
+					"d": 0.25,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 7.5,
+					"d": 0.25,
+					"midi": 69,
+					"v": 1
+				},
+				{
+					"t": 7.75,
+					"d": 0.25,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 8,
+					"d": 0.25,
+					"midi": 68,
+					"v": 1
+				},
+				{
+					"t": 8.25,
+					"d": 0.25,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 8.5,
+					"d": 0.25,
+					"midi": 66,
+					"v": 1
+				},
+				{
+					"t": 8.75,
+					"d": 0.25,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 9,
+					"d": 0.25,
+					"midi": 64,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV1006/bwv-1006_1/bwv-1006_1.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1469",
+		"license": "Creative Commons Attribution-ShareAlike 3.0",
+		"editor": "Hajo Dezelski"
+	},
+	"score": 4.55
+}

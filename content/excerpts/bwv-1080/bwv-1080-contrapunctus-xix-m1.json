@@ -1,0 +1,58 @@
+{
+	"id": "bwv-1080-contrapunctus-xix-m1",
+	"workId": "bwv-1080",
+	"movement": "Contrapunctus XIX (Fuga a 3 Soggetti)",
+	"measures": [
+		1,
+		3
+	],
+	"role": "opening",
+	"difficulty": 2,
+	"tempoBpm": 120,
+	"timeSig": [
+		4,
+		4
+	],
+	"keyAtStart": "D minor",
+	"durationSec": 6,
+	"instrument": "harpsichord",
+	"voices": [
+		{
+			"name": "Part 3",
+			"notes": [
+				{
+					"t": 2,
+					"d": 2,
+					"midi": 50,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 3,
+					"midi": 57,
+					"v": 1
+				},
+				{
+					"t": 7,
+					"d": 1,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 8,
+					"d": 4,
+					"midi": 53,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV1080/contrapunctusXIX/contrapunctusXIX.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=766",
+		"license": "Public Domain",
+		"editor": "Arnaud Gossart"
+	},
+	"score": 4.167
+}
