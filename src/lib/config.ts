@@ -28,6 +28,8 @@ export const SRS = {
 	/** SM-2 quality per answer: work and number (typed or chosen), work only, wrong. */
 	quality: { typed: 5, full: 4, work: 3, wrong: 1 },
 	difficultyBonus: { 1: 1, 2: 1.2, 3: 1.4 },
+	/** Catalog map: a work counts as "learned" after this many right answers in a row. */
+	learnedRepetitions: 2,
 	/** A work is "well known" once its interval reaches this many days. */
 	knownDays: 21,
 	/** Options per answer step: the right one plus distractors. */

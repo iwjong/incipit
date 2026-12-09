@@ -247,3 +247,15 @@ describe('streak', () => {
 		expect(streak(['2026-12-30', '2026-12-31', '2027-01-01'], jan1)).toBe(3);
 	});
 });
+
+describe('map levels', () => {
+	it('fills heard, learned and mastered', async () => {
+		const { mapLevel, countLevels } = await import('./levels.ts');
+		expect(mapLevel(undefined)).toBe(0);
+		expect(mapLevel(progress('w', { repetitions: 1 }))).toBe(1);
+		expect(mapLevel(progress('w', { repetitions: 2 }))).toBe(2);
+		expect(mapLevel(progress('w', { repetitions: 3, lastGrade: 'wrong' }))).toBe(1);
+		expect(mapLevel({ ...progress('w', { repetitions: 0, lastGrade: 'wrong' }), best: 3 })).toBe(3);
+		expect(countLevels([0, 1, 2, 3, 3])).toEqual({ total: 5, heard: 4, learned: 3, mastered: 2 });
+	});
+});
