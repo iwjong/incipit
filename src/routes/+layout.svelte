@@ -57,7 +57,9 @@
 	<!-- The system suspended audio (call, other app). Resuming needs a tap. -->
 	<div class="banner" role="status">
 		<span>{t('audio.paused')}</span>
-		<button type="button" onclick={() => void engine.unlock()}>{t('audio.resume')}</button>
+		<button type="button" class="btn" onclick={() => void engine.unlock()}>
+			{t('audio.resume')}
+		</button>
 	</div>
 {/if}
 
@@ -93,20 +95,9 @@
 		justify-content: space-between;
 		gap: var(--space-3);
 		padding: calc(var(--safe-top) + var(--space-2)) var(--space-4) var(--space-2);
-		background: var(--accent-soft);
-		color: var(--text);
+		border-bottom: 1px solid var(--text);
+		background: var(--bg);
 		font-size: var(--text-sm);
-	}
-
-	.banner button {
-		min-height: var(--tap);
-		padding: 0 var(--space-4);
-		border: 0;
-		border-radius: var(--radius-pill);
-		background: var(--accent);
-		color: var(--on-accent);
-		font-weight: 600;
-		cursor: pointer;
 	}
 
 	.toast-region {
@@ -123,28 +114,28 @@
 		inset: calc(var(--safe-top) + var(--space-3)) var(--space-4) auto;
 	}
 
+	/* Inverted ink block: the one floating element, set apart by colour instead of a shadow. */
 	.toast {
 		display: flex;
 		align-items: center;
 		gap: var(--space-4);
 		min-height: var(--tap);
 		padding: var(--space-2) var(--space-2) var(--space-2) var(--space-4);
-		border-radius: var(--radius-surface);
+		border-radius: var(--radius);
 		background: var(--text);
 		color: var(--bg);
 		font-size: var(--text-sm);
-		box-shadow: var(--shadow-2);
 		pointer-events: auto;
 	}
 
 	.toast button {
 		min-height: var(--tap);
 		padding: 0 var(--space-4);
-		border: 0;
+		border: 1px solid var(--bg);
 		border-radius: var(--radius-pill);
-		background: var(--bg);
-		color: var(--text);
-		font-weight: 600;
+		background: transparent;
+		color: var(--bg);
+		font-weight: var(--weight-medium);
 		cursor: pointer;
 	}
 </style>

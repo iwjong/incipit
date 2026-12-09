@@ -21,15 +21,14 @@
 </svelte:head>
 
 <main class="page stack">
-	<h1 class="page-title">{t('map.title')}</h1>
-	<p class="muted">{t('map.intro')}</p>
+	<h1 class="display">{t('map.title')}</h1>
+	<p class="muted intro">{t('map.intro')}</p>
 	<CatalogMap {progress} />
 </main>
 
 <style>
-	.stack {
-		display: grid;
-		gap: var(--space-3);
-		align-content: start;
+	.intro {
+		max-width: 60ch;
+		margin-bottom: var(--space-3);
 	}
 </style>

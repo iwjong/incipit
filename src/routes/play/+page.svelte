@@ -8,7 +8,13 @@
 	import type { Excerpt, InstrumentId } from '#lib/content/types.ts';
 	import { openingOf, sections, sessionWorks, workById } from '#lib/content/works.ts';
 	import { t } from '#lib/i18n/index.ts';
-	import { buildSession, type AnswerResult, type Card as SessionCard } from '#lib/srs/session.ts';
+	import {
+		buildSession,
+		workByNumber,
+		type AnswerResult,
+		type Card as SessionCard,
+		type Chosen
+	} from '#lib/srs/session.ts';
 	import { currentStreak, loadProgress, recordAnswer, recordSession } from '#lib/store/progress.ts';
 	import { loadSettings } from '#lib/store/settings.ts';
 	import AnswerSheet from '#lib/ui/AnswerSheet.svelte';
@@ -40,6 +46,23 @@
 		card && card.excerpt.difficulty !== 1 ? openingOf(card.workId) : undefined
 	);
 	const last = $derived(index === cards.length - 1);
+
+	/** What the user picked, for the card back: the wrong work, or the work a wrong number names. */
+	const chosen = $derived.by((): Chosen | null => {
+		if (!result) return null;
+		if (result.grade === 'wrong') {
+			const w = workById.get(result.chosenWorkId);
+			return w ? { number: `BWV ${w.number}`, title: w.title, key: w.key } : null;
+		}
+		if (result.grade !== 'work' || result.chosenNumber === null) return null;
+		const match = workByNumber(sessionWorks, result.chosenNumber);
+		if (match) return { number: `BWV ${match.number}`, title: match.title };
+		// A typed answer may be no number at all: show it as typed.
+		return {
+			number: result.typed ? result.chosenNumber : `BWV ${result.chosenNumber}`,
+			title: ''
+		};
+	});
 
 	const reduceMotion =
 		typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -115,7 +138,7 @@
 			await recordAnswer(card.workId, card.excerpt.id, {
 				grade: r.grade,
 				difficulty: card.excerpt.difficulty,
-				typed: r.typed
+				typed: r.typed && r.grade === 'full'
 			});
 		} catch (error) {
 			console.error(error);
@@ -186,11 +209,11 @@
 
 <main class="session">
 	<header class="top">
-		<a class="close" href={resolve('/')} aria-label={t('play.close')}>
+		<a class="btn-icon close" href={resolve('/')} aria-label={t('play.close')}>
 			<Icon name="x" />
 		</a>
 		{#if status === 'ready'}
-			<p class="count num">{t('play.progress', { n: index + 1, total: cards.length })}</p>
+			<p class="count label num">{t('play.progress', { n: index + 1, total: cards.length })}</p>
 			<div
 				class="meter"
 				role="progressbar"
@@ -210,8 +233,8 @@
 		<p class="muted center">{t('play.empty')}</p>
 	{:else if status === 'done'}
 		<section class="summary" aria-labelledby="summary-title">
-			<h1 id="summary-title" class="page-title">{t('summary.title')}</h1>
-			<p class="big num">{t('summary.score', { correct, total: cards.length })}</p>
+			<h1 id="summary-title" class="label">{t('summary.title')}</h1>
+			<p class="display num">{t('summary.score', { correct, total: cards.length })}</p>
 			{#if streakDays > 0}
 				<p class="muted">
 					{streakDays === 1 ? t('summary.streakOne') : t('summary.streak', { days: streakDays })}
@@ -234,13 +257,7 @@
 				onpointercancel={cancel}
 				in:fly={{ x: reduceMotion ? 0 : 48, duration: reduceMotion ? 0 : 260 }}
 			>
-				<Card
-					{work}
-					{excerpt}
-					{result}
-					chosenTitle={result ? (workById.get(result.chosenWorkId)?.title ?? '') : ''}
-					onopening={opening ? hearOpening : undefined}
-				/>
+				<Card {work} {excerpt} {result} {chosen} onopening={opening ? hearOpening : undefined} />
 			</div>
 		{/key}
 
@@ -251,7 +268,7 @@
 			{#if audioError}
 				<p role="alert" class="small">
 					{t('audio.error')}
-					<button type="button" class="link" onclick={() => excerpt && play(excerpt)}>
+					<button type="button" class="retry link" onclick={() => excerpt && play(excerpt)}>
 						{t('audio.retry')}
 					</button>
 				</p>
@@ -303,32 +320,23 @@
 
 	.close {
 		grid-row: 1 / 3;
-		display: grid;
-		place-items: center;
-		width: var(--tap);
-		height: var(--tap);
 		margin-left: calc(var(--space-2) * -1);
-		border-radius: var(--radius-pill);
-		color: var(--text-muted);
 	}
 
 	.count {
-		margin: 0;
-		color: var(--text-muted);
-		font-size: var(--text-sm);
+		margin: 0 0 var(--space-1);
 	}
 
+	/* A hairline that fills with the accent as the session goes on. */
 	.meter {
-		height: 4px;
-		border-radius: var(--radius-pill);
-		background: var(--surface-sunken);
+		height: 2px;
+		background: var(--line);
 		overflow: hidden;
 	}
 
 	.meter span {
 		display: block;
 		height: 100%;
-		border-radius: inherit;
 		background: var(--accent);
 		transition: width var(--dur-base) var(--ease-out);
 	}
@@ -359,18 +367,12 @@
 		text-align: center;
 	}
 
-	.small {
-		font-size: var(--text-sm);
-	}
-
-	.link {
+	.retry {
 		min-height: var(--tap);
 		padding: 0 var(--space-2);
 		border: 0;
 		background: none;
-		color: var(--accent);
-		font: inherit;
-		font-weight: 600;
+		font-weight: var(--weight-medium);
 		text-decoration: underline;
 		cursor: pointer;
 	}
@@ -386,10 +388,8 @@
 		gap: var(--space-2);
 		padding: var(--space-6);
 		border: 0;
-		background: color-mix(in srgb, var(--bg) 88%, transparent);
-		backdrop-filter: blur(6px);
+		background: var(--bg);
 		color: var(--text);
-		font: inherit;
 		text-align: center;
 		cursor: pointer;
 	}
@@ -399,15 +399,17 @@
 		place-items: center;
 		width: 72px;
 		height: 72px;
-		margin-bottom: var(--space-2);
+		margin-bottom: var(--space-3);
 		border-radius: var(--radius-pill);
-		background: var(--accent);
-		color: var(--on-accent);
+		background: var(--text);
+		color: var(--bg);
 	}
 
 	.tap-title {
-		font-family: var(--font-serif);
-		font-size: var(--text-xl);
+		font-size: var(--text-2xl);
+		font-weight: var(--weight-medium);
+		line-height: var(--leading-tight);
+		letter-spacing: var(--tracking-heading);
 	}
 
 	.summary {
@@ -417,10 +419,9 @@
 		flex: 1;
 	}
 
-	.big {
+	.summary .display {
 		margin: 0;
-		font-family: var(--font-serif);
-		font-size: var(--text-xl);
+		text-wrap: balance;
 	}
 
 	.done {

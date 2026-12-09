@@ -8,8 +8,8 @@ export const APP_DESCRIPTION = "Learn Bach's works by ear, with their BWV number
 
 /** Theme colours used by the web manifest and <meta name="theme-color">. Keep in step with tokens.css. */
 export const THEME = {
-	light: '#f6f6f4',
-	dark: '#141413'
+	light: '#ffffff',
+	dark: '#0a0a0a'
 } as const;
 
 /** Session defaults (section 8). The user can change these in Settings. */

@@ -26,25 +26,44 @@
 
 	const uid = $props.id();
 
+	let chosenNumber = $state<string | null>(null);
+
 	function chooseWork(id: string) {
 		if (id !== card.workId) {
-			onanswer({ grade: 'wrong', typed: false, chosenWorkId: id, movementRight: null });
+			onanswer({
+				grade: 'wrong',
+				typed: false,
+				chosenWorkId: id,
+				chosenNumber: null,
+				movementRight: null,
+				chosenMovement: null
+			});
 			return;
 		}
 		step = 'number';
 	}
 
-	function finishNumber(right: boolean, byTyping: boolean) {
+	function finishNumber(value: string, byTyping: boolean) {
+		const right = numberMatches(sessionWork, value);
 		grade = right ? 'full' : 'work';
-		typed = right && byTyping;
+		typed = byTyping;
+		chosenNumber = value.trim();
 		if (card.movementOptions) step = 'movement';
-		else onanswer({ grade, typed, chosenWorkId: card.workId, movementRight: null });
+		else
+			onanswer({
+				grade,
+				typed,
+				chosenWorkId: card.workId,
+				chosenNumber,
+				movementRight: null,
+				chosenMovement: null
+			});
 	}
 
 	function submitTyped(event: SubmitEvent) {
 		event.preventDefault();
 		if (typedValue.trim() === '') return;
-		finishNumber(numberMatches(sessionWork, typedValue), true);
+		finishNumber(typedValue, true);
 	}
 
 	function chooseMovement(name: string) {
@@ -52,7 +71,9 @@
 			grade,
 			typed,
 			chosenWorkId: card.workId,
-			movementRight: name === card.excerpt.movement
+			chosenNumber,
+			movementRight: name === card.excerpt.movement,
+			chosenMovement: name
 		});
 	}
 </script>
@@ -76,21 +97,18 @@
 		<ul class="options grid" role="list">
 			{#each card.numberOptions as n (n)}
 				<li>
-					<button
-						type="button"
-						class="option num-option"
-						onclick={() => finishNumber(numberMatches(sessionWork, n), false)}
-					>
-						<span class="bwv">BWV</span>
+					<button type="button" class="option num-option" onclick={() => finishNumber(n, false)}>
+						<span class="label">BWV</span>
 						<span class="num">{n}</span>
 					</button>
 				</li>
 			{/each}
 		</ul>
 		<form class="type" onsubmit={submitTyped}>
-			<label for="{uid}-typed" class="type-label">{t('answer.typeNumber')}</label>
+			<label for="{uid}-typed" class="label">{t('answer.typeNumber')}</label>
 			<div class="type-row">
 				<input
+					class="field"
 					id="{uid}-typed"
 					bind:value={typedValue}
 					placeholder={t('answer.typeLabel')}
@@ -99,7 +117,7 @@
 					spellcheck="false"
 					enterkeyhint="done"
 				/>
-				<button type="submit" class="check" disabled={typedValue.trim() === ''}>
+				<button type="submit" class="btn check" disabled={typedValue.trim() === ''}>
 					{t('answer.check')}
 				</button>
 			</div>
@@ -125,19 +143,24 @@
 	}
 
 	.question {
-		font-size: var(--text-lg);
+		font-size: var(--text-xl);
 	}
 
+	/* Options are rows of one bordered block, not separate cards. */
 	.options {
 		display: grid;
-		gap: var(--space-2);
 		margin: 0;
 		padding: 0;
 		list-style: none;
+		border-top: 1px solid var(--text);
 	}
 
 	.options.grid {
 		grid-template-columns: 1fr 1fr;
+	}
+
+	.options.grid li:nth-child(odd) {
+		border-right: 1px solid var(--line);
 	}
 
 	.option {
@@ -145,32 +168,32 @@
 		align-content: center;
 		width: 100%;
 		min-height: 52px;
-		padding: var(--space-2) var(--space-4);
-		border: 1px solid var(--line);
-		border-radius: var(--radius-control);
-		background: var(--surface);
+		padding: var(--space-2) 0;
+		border: 0;
+		border-bottom: 1px solid var(--line);
+		background: transparent;
 		color: var(--text);
-		font: inherit;
 		text-align: left;
 		cursor: pointer;
-		transition:
-			border-color var(--dur-fast) linear,
-			background-color var(--dur-fast) linear;
+		transition: background-color var(--dur-fast) linear;
 	}
 
 	.option:active {
-		background: var(--accent-soft);
-		border-color: var(--accent);
+		background: var(--surface-sunken);
 	}
 
 	@media (hover: hover) {
 		.option:hover {
-			border-color: var(--line-control);
+			background: var(--surface-sunken);
 		}
 	}
 
+	.option:focus-visible {
+		outline-offset: -2px;
+	}
+
 	.title {
-		font-weight: 600;
+		font-weight: var(--weight-medium);
 		line-height: var(--leading-tight);
 	}
 
@@ -185,19 +208,14 @@
 		justify-content: center;
 		align-items: baseline;
 		gap: var(--space-2);
+		min-height: 64px;
 		text-align: center;
 	}
 
-	.bwv {
-		color: var(--text-muted);
-		font-size: var(--text-xs);
-		letter-spacing: 0.06em;
-	}
-
 	.num-option .num {
-		font-family: var(--font-serif);
-		font-size: var(--text-lg);
-		font-variant-numeric: tabular-nums;
+		font-size: var(--text-xl);
+		font-weight: var(--weight-medium);
+		letter-spacing: var(--tracking-heading);
 	}
 
 	.type {
@@ -205,44 +223,17 @@
 		gap: var(--space-1);
 	}
 
-	.type-label {
-		color: var(--text-muted);
-		font-size: var(--text-sm);
-	}
-
 	.type-row {
 		display: flex;
 		gap: var(--space-2);
 	}
 
-	input {
+	.type-row .field {
 		flex: 1;
 		min-width: 0;
-		min-height: var(--tap);
-		padding: 0 var(--space-3);
-		border: 1px solid var(--line-control);
-		border-radius: var(--radius-control);
-		background: var(--surface);
-		color: var(--text);
-		/* 16 px or more stops iOS from zooming into the field. */
-		font: inherit;
-		font-size: max(16px, var(--text-base));
 	}
 
 	.check {
-		min-height: var(--tap);
-		padding: 0 var(--space-5);
-		border: 0;
-		border-radius: var(--radius-pill);
-		background: var(--text);
-		color: var(--bg);
-		font: inherit;
-		font-weight: 600;
-		cursor: pointer;
-	}
-
-	.check:disabled {
-		opacity: 0.4;
-		cursor: default;
+		flex: none;
 	}
 </style>
