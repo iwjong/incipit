@@ -18,6 +18,25 @@ export const SESSION = {
 	maxNewPerSession: 3
 } as const;
 
+/**
+ * Spaced repetition (section 8). SM-2 with three grades; see src/lib/srs/scheduler.ts.
+ * A correct answer on a harder excerpt grows the interval more (`difficultyBonus`).
+ */
+export const SRS = {
+	initialEase: 2.5,
+	minEase: 1.3,
+	/** SM-2 quality per answer: work and number (typed or chosen), work only, wrong. */
+	quality: { typed: 5, full: 4, work: 3, wrong: 1 },
+	difficultyBonus: { 1: 1, 2: 1.2, 3: 1.4 },
+	/** A work is "well known" once its interval reaches this many days. */
+	knownDays: 21,
+	/** Options per answer step: the right one plus distractors. */
+	options: 4
+} as const;
+
+/** Swipe distance in CSS pixels that counts as "next card". */
+export const SWIPE_THRESHOLD_PX = 72;
+
 /** Audio limits (section 7). */
 export const AUDIO = {
 	maxSoundingNotes: 48,
