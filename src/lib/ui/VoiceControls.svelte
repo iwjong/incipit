@@ -26,9 +26,9 @@
 </script>
 
 <fieldset class="voices">
-	<legend class="legend">{t('voice.group')}</legend>
+	<legend class="legend label">{t('voice.group')}</legend>
 	{#each { length: count }, v (v)}
-		<div class="row" role="radiogroup" aria-labelledby="{uid}-v{v}">
+		<div class="voice" role="radiogroup" aria-labelledby="{uid}-v{v}">
 			<span id="{uid}-v{v}" class="name">{t('voice.name', { n: v + 1 })}</span>
 			<span class="segmented">
 				{#each options as mode (mode)}
@@ -59,12 +59,10 @@
 
 	.legend {
 		margin-bottom: var(--space-2);
-		color: var(--text-muted);
-		font-size: var(--text-sm);
-		font-weight: 600;
+		padding: 0;
 	}
 
-	.row {
+	.voice {
 		display: flex;
 		align-items: center;
 		justify-content: space-between;
@@ -78,7 +76,7 @@
 	.segmented {
 		display: inline-flex;
 		padding: 2px;
-		border: 1px solid var(--line-control);
+		border: 1px solid var(--text);
 		border-radius: var(--radius-pill);
 	}
 
@@ -97,6 +95,7 @@
 	label.checked {
 		background: var(--text);
 		color: var(--bg);
+		font-weight: var(--weight-medium);
 	}
 
 	input {
@@ -108,7 +107,7 @@
 	}
 
 	label:has(input:focus-visible) {
-		outline: 3px solid var(--focus);
+		outline: 2px solid var(--focus);
 		outline-offset: 2px;
 	}
 </style>

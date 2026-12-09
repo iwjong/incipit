@@ -61,7 +61,7 @@
 						y={(hi - n.midi) * UY}
 						width={Math.max(2, n.d * UX - 2)}
 						height={UY}
-						rx="2"
+						rx="0"
 						class:lit={active.has(noteKey(v, i))}
 					/>
 				{/each}
@@ -74,10 +74,8 @@
 	.roll {
 		margin: 0;
 		height: clamp(150px, 34vh, 240px);
-		padding: var(--space-3);
-		border: 1px solid var(--line);
-		border-radius: var(--radius-surface);
-		background: var(--surface);
+		padding: var(--space-3) 0;
+		border-block: 1px solid var(--line);
 	}
 
 	svg {
@@ -94,7 +92,7 @@
 
 	rect {
 		fill: var(--text);
-		opacity: 0.3;
+		opacity: 0.28;
 		transition:
 			fill var(--dur-fast) linear,
 			opacity var(--dur-fast) linear;

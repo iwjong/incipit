@@ -41,18 +41,8 @@
 		inset: auto 0 0 0;
 		z-index: var(--z-sticky);
 		padding-bottom: var(--safe-bottom);
-		background: color-mix(in srgb, var(--bg) 88%, transparent);
-		backdrop-filter: saturate(160%) blur(16px);
-		-webkit-backdrop-filter: saturate(160%) blur(16px);
-		border-top: 1px solid var(--line);
-	}
-
-	@media (prefers-reduced-transparency: reduce) {
-		.tabbar {
-			background: var(--bg);
-			backdrop-filter: none;
-			-webkit-backdrop-filter: none;
-		}
+		background: var(--bg);
+		border-top: 1px solid var(--text);
 	}
 
 	ul {
@@ -73,13 +63,15 @@
 		min-height: var(--tabbar-h);
 		color: var(--text-muted);
 		font-size: var(--text-xs);
-		font-weight: 500;
+		line-height: var(--leading-tight);
 		text-decoration: none;
 		transition: color var(--dur-fast) var(--ease-out);
 	}
 
+	/* The current tab: ink, a filled icon and a heavier label. Not colour alone. */
 	a[aria-current='page'] {
-		color: var(--accent);
+		color: var(--text);
+		font-weight: var(--weight-medium);
 	}
 
 	a:focus-visible {

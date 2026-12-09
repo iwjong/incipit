@@ -98,6 +98,13 @@ UI or routing. Do not report work as done if one of these fails.
 
 - All visible strings go through `t()` in `src/lib/i18n`. A unit test fails on unused keys
   and on em or en dashes.
-- Design tokens live in `src/lib/ui/tokens.css`. Use one accent (`--accent`). Tap targets
-  are at least 44 px. The primary action sits in the lower half of the screen.
-- Icons: add Phosphor path data to `src/lib/ui/icons.ts`. Do not draw icons by hand.
+- Design tokens and the shared components live in `src/lib/ui/tokens.css`: one family
+  (Schibsted Grotesk, self-hosted in `src/lib/ui/fonts/`, no italic), ink on white, one accent
+  (`--accent`), 2 px corners, pill buttons, hairlines and no shadows. Use the shared classes
+  (`.btn`, `.btn-primary`, `.btn-icon`, `.field`, `.section`, `.rows`/`.row`, `.label`,
+  `.display`, `.surface`, `.level-0..3`) before you write local styles, and do not reuse their
+  names for scoped classes: global rules still apply. Tap targets are at least 44 px. The primary
+  action sits in the lower half of the screen.
+- Icons: add Phosphor path data to `src/lib/ui/icons.ts`. Do not draw icons by hand. Phosphor
+  has no instrument glyphs: those are in `instrumentIcons`, copied from IconOven and UIX Icons
+  (both MIT) and listed in Credits.

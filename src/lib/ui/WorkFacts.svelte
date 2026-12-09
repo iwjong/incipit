@@ -16,7 +16,7 @@
 </script>
 
 <div class="facts-root">
-	<p class="number">BWV {work.number}</p>
+	<p class="number display-num"><span class="label">BWV</span> {work.number}</p>
 	<svelte:element this={titleTag} class="title">{work.title}</svelte:element>
 	{#if work.collection}<p class="muted">{work.collection}</p>{/if}
 	{#each work.altNumbers ?? [] as alt (alt.number)}
@@ -29,37 +29,37 @@
 	<dl class="facts">
 		{#if excerpt?.movement}
 			<div>
-				<dt>{t('back.movement')}</dt>
+				<dt class="label">{t('back.movement')}</dt>
 				<dd>{excerpt.movement}</dd>
 			</div>
 		{/if}
 		{#if excerpt}
 			<div>
-				<dt>{t('back.excerpt')}</dt>
+				<dt class="label">{t('back.excerpt')}</dt>
 				<dd>{t('back.measures', { from: excerpt.measures[0], to: excerpt.measures[1] })}</dd>
 			</div>
 		{/if}
 		{#if work.key}<div>
-				<dt>{t('back.key')}</dt>
+				<dt class="label">{t('back.key')}</dt>
 				<dd>{work.key}</dd>
 			</div>{/if}
 		{#if work.year}<div>
-				<dt>{t('back.year')}</dt>
+				<dt class="label">{t('back.year')}</dt>
 				<dd>{work.year}</dd>
 			</div>{/if}
 		{#if work.period}<div>
-				<dt>{t('back.period')}</dt>
+				<dt class="label">{t('back.period')}</dt>
 				<dd>{work.period}</dd>
 			</div>{/if}
 		{#if work.scoring}<div>
-				<dt>{t('back.scoring')}</dt>
+				<dt class="label">{t('back.scoring')}</dt>
 				<dd>{work.scoring}</dd>
 			</div>{/if}
 	</dl>
 
 	{#if work.text}
 		<section>
-			<h3>{t('back.text')}</h3>
+			<h3 class="label">{t('back.text')}</h3>
 			<p lang={work.text.language} class="incipit">{work.text.incipit}</p>
 			<p>{work.text.translation}</p>
 			<p class="muted small">{t('back.translationBy')}</p>
@@ -67,13 +67,13 @@
 	{/if}
 	{#if work.whyItMatters}
 		<section>
-			<h3>{t('back.whyItMatters')}</h3>
+			<h3 class="label">{t('back.whyItMatters')}</h3>
 			<p>{work.whyItMatters}</p>
 		</section>
 	{/if}
 	{#if work.listenFor || excerpt?.listenFor}
 		<section>
-			<h3>{t('back.listenFor')}</h3>
+			<h3 class="label">{t('back.listenFor')}</h3>
 			{#if excerpt?.listenFor}<p>{excerpt.listenFor}</p>{/if}
 			{#if work.listenFor}<p>{work.listenFor}</p>{/if}
 		</section>
@@ -81,7 +81,7 @@
 
 	{#if section}
 		<section class="section-hint">
-			<h3>{t('back.section')}</h3>
+			<h3 class="label">{t('back.section')}</h3>
 			<p><strong>{section.label}</strong>. {section.hint}</p>
 		</section>
 	{/if}
@@ -94,17 +94,16 @@
 		gap: var(--space-2);
 	}
 
-	.small {
-		font-size: var(--text-sm);
+	.number {
+		display: flex;
+		align-items: baseline;
+		gap: var(--space-2);
+		margin: 0;
 	}
 
-	.number {
-		margin: 0;
-		color: var(--accent);
-		font-family: var(--font-serif);
-		font-size: var(--text-2xl);
-		line-height: 1;
-		font-variant-numeric: tabular-nums;
+	.number .label {
+		font-size: var(--text-sm);
+		letter-spacing: 0;
 	}
 
 	.title {
@@ -126,33 +125,26 @@
 		border-block: 1px solid var(--line);
 	}
 
-	dt {
-		color: var(--text-muted);
-		font-size: var(--text-xs);
-	}
-
 	dd {
-		margin: 0;
+		margin: 2px 0 0;
+		line-height: var(--leading-tight);
 	}
 
 	section {
 		display: grid;
 		gap: var(--space-1);
-	}
-
-	h3 {
-		font-family: var(--font-sans);
-		font-size: var(--text-sm);
-		font-weight: 600;
-		color: var(--text-muted);
+		margin-top: var(--space-2);
 	}
 
 	section p {
 		margin: 0;
+		max-width: 65ch;
 	}
 
+	/* The sung text in its own language: heavier, not slanted. */
 	.incipit {
-		font-family: var(--font-serif);
-		font-style: italic;
+		font-size: var(--text-lg);
+		font-weight: var(--weight-medium);
+		line-height: var(--leading-tight);
 	}
 </style>
