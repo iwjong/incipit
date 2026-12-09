@@ -1,0 +1,640 @@
+{
+	"note": "Every sample set below is CC0 1.0 (public domain dedication). Credit is given on the Credits page.",
+	"instruments": {
+		"harpsichord": {
+			"label": "French harpsichord, normal register",
+			"library": "Versilian Community Sample Library (VCSL)",
+			"repository": "https://github.com/sgossner/VCSL",
+			"commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+			"license": "CC0-1.0",
+			"licenseUrl": "https://github.com/sgossner/VCSL/blob/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/LICENSE",
+			"processing": "Trimmed leading silence, cut to 3 s with a fade, mono MP3 96 kbit/s (ffmpeg). File names in the library are one octave below the sounding pitch (checked with a pitch detector); files here are named by sounding MIDI note.",
+			"bytes": 550800,
+			"files": [
+				{
+					"midi": 26,
+					"file": "harpsichord/26.mp3",
+					"source": "Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_D0_rr1_Main.wav",
+					"sha256": "52ac687aeeb7593c2ea75162c98a7569b715864d5c3579911c54fa40f3a250a9"
+				},
+				{
+					"midi": 32,
+					"file": "harpsichord/32.mp3",
+					"source": "Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_G#0_rr1_Main.wav",
+					"sha256": "04e28982682db2a83c56de810a045bb2cd58a04b4b57495c4232ad7c97053791"
+				},
+				{
+					"midi": 36,
+					"file": "harpsichord/36.mp3",
+					"source": "Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_C1_rr1_Main.wav",
+					"sha256": "251bdc793c94771f99a736b5c7946da6278535f9e614c3b9fe58a965dfd0d774"
+				},
+				{
+					"midi": 40,
+					"file": "harpsichord/40.mp3",
+					"source": "Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_E1_rr1_Main.wav",
+					"sha256": "3db62e70032fc17b1e7a80f17e1e0eb43be5869aa218baa31343f289c0321ece"
+				},
+				{
+					"midi": 44,
+					"file": "harpsichord/44.mp3",
+					"source": "Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_G#1_rr1_Main.wav",
+					"sha256": "8044c0c77d48e1f2181e1e8b3c560d056ab466a73cb418e12d6a05a08ca6d237"
+				},
+				{
+					"midi": 48,
+					"file": "harpsichord/48.mp3",
+					"source": "Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_C2_rr1_Main.wav",
+					"sha256": "9859e034d9e59dd7f3878e4bd52f05263b2780f5b697c7d87881ad8f880be98f"
+				},
+				{
+					"midi": 52,
+					"file": "harpsichord/52.mp3",
+					"source": "Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_E2_rr1_Main.wav",
+					"sha256": "e816d65c210a5e398cfda257357f5bef49d6db70587046a6b5b39fa5f73d3ad5"
+				},
+				{
+					"midi": 56,
+					"file": "harpsichord/56.mp3",
+					"source": "Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_G#2_rr1_Main.wav",
+					"sha256": "0c03a83cf5eb659f89cd1ef7f61da198ce0c111c68ca3c38ca39cf10b0df2a26"
+				},
+				{
+					"midi": 60,
+					"file": "harpsichord/60.mp3",
+					"source": "Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_C3_rr1_Main.wav",
+					"sha256": "cda5d21cdf4581517933859b8557e32745b5115ba243f63fef757fee025390de"
+				},
+				{
+					"midi": 64,
+					"file": "harpsichord/64.mp3",
+					"source": "Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_E3_rr1_Main.wav",
+					"sha256": "36671c9d8b548eccdd01ec7a795df3e4be3951cd3b80fa973851cb027c96c8f7"
+				},
+				{
+					"midi": 68,
+					"file": "harpsichord/68.mp3",
+					"source": "Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_G#3_rr1_Main.wav",
+					"sha256": "d065001d0ef782931cd18b2b38b5081654002bb43f8f7c15138cdd5bab5a6aa8"
+				},
+				{
+					"midi": 72,
+					"file": "harpsichord/72.mp3",
+					"source": "Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_C4_rr1_Main.wav",
+					"sha256": "57b13d0ce01a8ad50c09ad1d7ecda3df1298c73ab9dc49988fbdf9dc2ce277a5"
+				},
+				{
+					"midi": 76,
+					"file": "harpsichord/76.mp3",
+					"source": "Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_E4_rr1_Main.wav",
+					"sha256": "ba938d908943ff8f77434a07298a11f53257a3c02dc8e5dd50d1095c235bf5af"
+				},
+				{
+					"midi": 80,
+					"file": "harpsichord/80.mp3",
+					"source": "Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_G#4_rr1_Main.wav",
+					"sha256": "f5869e65847aa9eaa9b352a1ae4579fb0403e0b0c72193c5509dac4b9a1ab55e"
+				},
+				{
+					"midi": 84,
+					"file": "harpsichord/84.mp3",
+					"source": "Chordophones/Zithers/Harpsichord, French/Sustains/Harpsi2_Normal_C5_rr1_Main.wav",
+					"sha256": "63132dd11bb1a0b9ca09b89183e86c8020afadc7d48812432448450b354fe3cd"
+				}
+			]
+		},
+		"organ": {
+			"label": "Pipe organ, quiet manual and pedal stops",
+			"library": "Versilian Community Sample Library (VCSL)",
+			"repository": "https://github.com/sgossner/VCSL",
+			"commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+			"license": "CC0-1.0",
+			"licenseUrl": "https://github.com/sgossner/VCSL/blob/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/LICENSE",
+			"notes": [
+				"Organ sampled by Simon Dalzell of Ivy Audio; redistribution granted by Versilian Studios (Info.txt)."
+			],
+			"processing": "Trimmed leading silence, cut to 4 s with a fade, mono MP3 96 kbit/s (ffmpeg). File names in the library are one octave below the sounding pitch (checked with a pitch detector); files here are named by sounding MIDI note.",
+			"bytes": 1027866,
+			"files": [
+				{
+					"midi": 36,
+					"file": "organ/36.mp3",
+					"source": "Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C1_rr1.wav",
+					"sha256": "daad4df8c2cd9444a6ff04269149ea92dace2326c481cc6a07da67d7a2e5e76d"
+				},
+				{
+					"midi": 39,
+					"file": "organ/39.mp3",
+					"source": "Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_D#1_rr1.wav",
+					"sha256": "f92037a1ad643c330b22257484e591a3712532e577ce10d0eb9dda2b45a63d41"
+				},
+				{
+					"midi": 42,
+					"file": "organ/42.mp3",
+					"source": "Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_F#1_rr1.wav",
+					"sha256": "0a85d53636f262c91730a808ef2c38ae0a8d2bd9fe1b39795526a77e062de29e"
+				},
+				{
+					"midi": 45,
+					"file": "organ/45.mp3",
+					"source": "Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_A1_rr1.wav",
+					"sha256": "f19bf401923e49178fd88a0bc3076de35a5ef5af3ca1afb75f721ae9fd6214cc"
+				},
+				{
+					"midi": 48,
+					"file": "organ/48.mp3",
+					"source": "Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C2_rr1.wav",
+					"sha256": "5906348057006cfa5451a2cb3f02b8cd639d89f9ddf3cc98df3102f5c942cd5a"
+				},
+				{
+					"midi": 51,
+					"file": "organ/51.mp3",
+					"source": "Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_D#2_rr1.wav",
+					"sha256": "eb92c50999e9a117939de73e74b263730b66eadbdb868f67b9bd89681ed8f113"
+				},
+				{
+					"midi": 54,
+					"file": "organ/54.mp3",
+					"source": "Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_F#2_rr1.wav",
+					"sha256": "3afa6caad64d5ef3c527b8bc4c22b7a0c55bc5dfaa6701c8b2b98c53de5876ae"
+				},
+				{
+					"midi": 57,
+					"file": "organ/57.mp3",
+					"source": "Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_A2_rr1.wav",
+					"sha256": "c39ec6c7e26dee6a3661e54a96c4a2a04bce08130864244458a7db1b627b3c93"
+				},
+				{
+					"midi": 60,
+					"file": "organ/60.mp3",
+					"source": "Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C3_rr1.wav",
+					"sha256": "55b246625c8a2fe71c271d2335ba6cc5f12d3cd48cc691aa047197b7f825084f"
+				},
+				{
+					"midi": 63,
+					"file": "organ/63.mp3",
+					"source": "Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_D#3_rr1.wav",
+					"sha256": "fa2784dca7e6ef639be46a2d9f129f480755b678c9cce145d257bb59839a77a9"
+				},
+				{
+					"midi": 66,
+					"file": "organ/66.mp3",
+					"source": "Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_F#3_rr1.wav",
+					"sha256": "7ad4206bebfaffe36d3c506e55670abf4a5bed9c72d52a8eea44fe5a20c62b9a"
+				},
+				{
+					"midi": 69,
+					"file": "organ/69.mp3",
+					"source": "Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_A3_rr1.wav",
+					"sha256": "97df359ea6827d9b751cf85de91fb460d8c95871cb98dff0441494bc35ca1cb1"
+				},
+				{
+					"midi": 72,
+					"file": "organ/72.mp3",
+					"source": "Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C4_rr1.wav",
+					"sha256": "14f3a97253046b883e9689d9fb5420b9eb69e7b65564e2396b5098f245b0cd10"
+				},
+				{
+					"midi": 75,
+					"file": "organ/75.mp3",
+					"source": "Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_D#4_rr1.wav",
+					"sha256": "f7547dc90d06e1329420f3e9db4b11d0cb616878357949884dd411ce693fc508"
+				},
+				{
+					"midi": 78,
+					"file": "organ/78.mp3",
+					"source": "Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_F#4_rr1.wav",
+					"sha256": "e7e1996aaf564294f3c0476592b3055fc00e6e6d19348172ea604170a1b07076"
+				},
+				{
+					"midi": 81,
+					"file": "organ/81.mp3",
+					"source": "Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_A4_rr1.wav",
+					"sha256": "9b23b50db700b4b881ddac02ca8d99922d745c3cd9fcc31022b0fa48a2eec31c"
+				},
+				{
+					"midi": 84,
+					"file": "organ/84.mp3",
+					"source": "Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C5_rr1.wav",
+					"sha256": "16c3916dbf17c878d4430fd4c5fe7b15aeb4fd0c568f651d05149b22e72c8bc8"
+				},
+				{
+					"midi": 87,
+					"file": "organ/87.mp3",
+					"source": "Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_D#5_rr1.wav",
+					"sha256": "ce6f6f9e7bfde82ce2feaa5fc3f76137b917934f54835fb43e2ca4fd62bde9c9"
+				},
+				{
+					"midi": 90,
+					"file": "organ/90.mp3",
+					"source": "Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_F#5_rr1.wav",
+					"sha256": "7dc91dd5dfec81db6e17bea27ef6da160fe46b250353e96754157fcb7bc805b0"
+				},
+				{
+					"midi": 93,
+					"file": "organ/93.mp3",
+					"source": "Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_A5_rr1.wav",
+					"sha256": "105b97482af93c91e29cef8e1816091b0542ffa52997327f47c8097a05fa5a2b"
+				},
+				{
+					"midi": 96,
+					"file": "organ/96.mp3",
+					"source": "Aerophones/Edge-blown Aerophones/Pipe Organ/Quiet/NT5_Man3Quiet_C6_rr1.wav",
+					"sha256": "178b87af471722aec4fbb7c22408e9509727d2dccd7ec927ebdec9b0d5d537ec"
+				}
+			]
+		},
+		"piano": {
+			"label": "Steinway B grand piano, middle velocity",
+			"library": "Versilian Community Sample Library (VCSL)",
+			"repository": "https://github.com/sgossner/VCSL",
+			"commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+			"license": "CC0-1.0",
+			"licenseUrl": "https://github.com/sgossner/VCSL/blob/c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e/LICENSE",
+			"processing": "Trimmed leading silence, cut to 3.5 s with a fade, mono MP3 96 kbit/s (ffmpeg).",
+			"bytes": 896196,
+			"files": [
+				{
+					"midi": 22,
+					"file": "piano/22.mp3",
+					"source": "Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_A#0_vl3_rr1.wav",
+					"sha256": "ee105d9ae493f9846fba63ff8d84a4e30a519a486b13050924d45471fe05c545"
+				},
+				{
+					"midi": 26,
+					"file": "piano/26.mp3",
+					"source": "Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_D1_vl3_rr1.wav",
+					"sha256": "81a84bec036c3f4ca35ebba758b7d5b6df056fafe3847ce674b5d467959e81a5"
+				},
+				{
+					"midi": 30,
+					"file": "piano/30.mp3",
+					"source": "Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#1_vl3_rr1.wav",
+					"sha256": "60b25026c98093a493991735cd2e1182a955545abd708e262a9a50de02bf93b0"
+				},
+				{
+					"midi": 34,
+					"file": "piano/34.mp3",
+					"source": "Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_A#1_vl3_rr1.wav",
+					"sha256": "c036c0d949de9aae39c6c6324943dd6544d688fe59841943396ec8e99b86d3b8"
+				},
+				{
+					"midi": 38,
+					"file": "piano/38.mp3",
+					"source": "Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_D2_vl3_rr1.wav",
+					"sha256": "ae914ab03432ea13372bd3a75a88fd43edc972abf5794a3f56c36366ad45b3bc"
+				},
+				{
+					"midi": 42,
+					"file": "piano/42.mp3",
+					"source": "Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#2_vl3_rr1.wav",
+					"sha256": "e78ad53a15654ad2ded47d07a756fac600fa4c243aaac1ea6a5523a6a5ad12f7"
+				},
+				{
+					"midi": 46,
+					"file": "piano/46.mp3",
+					"source": "Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_A#2_vl3_rr1.wav",
+					"sha256": "2edb66a0d4c5fe0cbc9091486caef1f408c0dd94a80775623017fcea67f67d99"
+				},
+				{
+					"midi": 50,
+					"file": "piano/50.mp3",
+					"source": "Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_D3_vl3_rr1.wav",
+					"sha256": "7a57dcc62f221fb4888629c9484173b26ad51041e78689eeccec70013ad51768"
+				},
+				{
+					"midi": 54,
+					"file": "piano/54.mp3",
+					"source": "Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#3_vl3_rr1.wav",
+					"sha256": "f818d885b914206b932aff898d3c5eeedc2d53515b266fb44041c8ea0d441cd5"
+				},
+				{
+					"midi": 58,
+					"file": "piano/58.mp3",
+					"source": "Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_A#3_vl3_rr1.wav",
+					"sha256": "d9d738af699d5cdda769918e60e55e739b2a661d8714d18f88932f17645660ee"
+				},
+				{
+					"midi": 62,
+					"file": "piano/62.mp3",
+					"source": "Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_D4_vl3_rr1.wav",
+					"sha256": "62f07ca9027742ac07e7caa4c08f325585b5de6c9c485780281bd39d14a08b10"
+				},
+				{
+					"midi": 66,
+					"file": "piano/66.mp3",
+					"source": "Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#4_vl3_rr1.wav",
+					"sha256": "f1e94953958c04dd9768977581e94e1c55a4898cf68d5af09f9bc6f3b8dd9432"
+				},
+				{
+					"midi": 70,
+					"file": "piano/70.mp3",
+					"source": "Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_A#4_vl3_rr1.wav",
+					"sha256": "da064ffab82a822ba6743f08af9277aafc999d71e29b87adda7e8fe56dd93f3a"
+				},
+				{
+					"midi": 74,
+					"file": "piano/74.mp3",
+					"source": "Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_D5_vl3_rr1.wav",
+					"sha256": "ef6aa60760ae682b4948085ff013b8836177eb1dfd08486199c97b1f073e0048"
+				},
+				{
+					"midi": 78,
+					"file": "piano/78.mp3",
+					"source": "Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#5_vl3_rr1.wav",
+					"sha256": "30ae5b3b74fe543e3f4dcf8f6df9cc1228285bf9f34810d5c511de1da5249f98"
+				},
+				{
+					"midi": 82,
+					"file": "piano/82.mp3",
+					"source": "Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_A#5_vl3_rr1.wav",
+					"sha256": "34634f370b67ec4ea5bb79fa580e84c67a101ea74667415a9ae2c03e931d9d32"
+				},
+				{
+					"midi": 86,
+					"file": "piano/86.mp3",
+					"source": "Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_D6_vl3_rr1.wav",
+					"sha256": "ff1e2ab98bbf970616c6a0544325357b18e85ef3701cae56838d3d0a42eb205d"
+				},
+				{
+					"midi": 90,
+					"file": "piano/90.mp3",
+					"source": "Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#6_vl3_rr1.wav",
+					"sha256": "2395079aa5e0f63ae6000329d46fa655dd6a85fec32612b9abe972ffd53618c9"
+				},
+				{
+					"midi": 94,
+					"file": "piano/94.mp3",
+					"source": "Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_A#6_vl3_rr1.wav",
+					"sha256": "efa47a1720547d0513bf2a33a0a1508f19ea79e741ed269d004b186e97cb2e86"
+				},
+				{
+					"midi": 98,
+					"file": "piano/98.mp3",
+					"source": "Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_D7_vl3_rr1.wav",
+					"sha256": "3bd02535ea0d154d10f8f038e1a833ff44bafe5cf3772b9ac7538d1eab84a149"
+				},
+				{
+					"midi": 102,
+					"file": "piano/102.mp3",
+					"source": "Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#7_vl3_rr1.wav",
+					"sha256": "21d81247189d418e88556055f54ff5013aad7a5339806d1cc6777d58febcbe53"
+				}
+			]
+		},
+		"violin": {
+			"label": "Solo violin, arco with vibrato",
+			"library": "VSCO 2: Community Edition",
+			"repository": "https://github.com/sgossner/VSCO-2-CE",
+			"commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+			"license": "CC0-1.0",
+			"licenseUrl": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/LICENSE",
+			"notes": [
+				"The readme asks users not to sell the samples directly and to credit Versilian Studios."
+			],
+			"processing": "Trimmed leading silence, cut to 4 s with a fade, mono MP3 96 kbit/s (ffmpeg).",
+			"bytes": 538406,
+			"files": [
+				{
+					"midi": 55,
+					"file": "violin/55.mp3",
+					"source": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G3_f.wav",
+					"sha256": "80bae3776b0ccd3d4774f47429e829c7764f5fe6061ff844a8affc6ac68b7899"
+				},
+				{
+					"midi": 60,
+					"file": "violin/60.mp3",
+					"source": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C4_f.wav",
+					"sha256": "4169605b51a72454f11bc2c34efc66c1d9993fd2b7d5f097a025ef9d3a2dbdfa"
+				},
+				{
+					"midi": 64,
+					"file": "violin/64.mp3",
+					"source": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E4_f.wav",
+					"sha256": "418512905f3294a23cf999f0587bf8e04d60192fe317ea8c80c150a85670eda2"
+				},
+				{
+					"midi": 67,
+					"file": "violin/67.mp3",
+					"source": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G4_f.wav",
+					"sha256": "14e3ea3d5172722d4d2686bae5da3d603800a7a474fa295d98275a9410913822"
+				},
+				{
+					"midi": 72,
+					"file": "violin/72.mp3",
+					"source": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C5_f.wav",
+					"sha256": "af72f852ef2892233699851dacf5f8d97d446822d8eb4ce9e0ec27d5a721b118"
+				},
+				{
+					"midi": 76,
+					"file": "violin/76.mp3",
+					"source": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E5_f.wav",
+					"sha256": "5c278e263fd59650190fc58294945cd291906eb1abd8293f728a96a878d1d478"
+				},
+				{
+					"midi": 79,
+					"file": "violin/79.mp3",
+					"source": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G5_f.wav",
+					"sha256": "b5bb27541d6187e6eeb20baf50625ca35fc9d44c7f113936a9369bc7ce490a68"
+				},
+				{
+					"midi": 84,
+					"file": "violin/84.mp3",
+					"source": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C6_f.wav",
+					"sha256": "7ec8e0c2dde75282a4aaacccc713c84faa3e84daa9cf43df45ffc0e209964d46"
+				},
+				{
+					"midi": 88,
+					"file": "violin/88.mp3",
+					"source": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_E6_f.wav",
+					"sha256": "8d1712f5659274a83aa90807132084559633e4817027c8a5b5f40826b3d9bc84"
+				},
+				{
+					"midi": 91,
+					"file": "violin/91.mp3",
+					"source": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_G6_f.wav",
+					"sha256": "68c49e55565810ea822866e3d39e51c1a5ad53cfa1a67bc25836ca7feac3fe0c"
+				},
+				{
+					"midi": 96,
+					"file": "violin/96.mp3",
+					"source": "Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C7_f.wav",
+					"sha256": "f8223aed62911ef3f6937111bf3cdcc36fc25a636d4f99480b97029c4d28f393"
+				}
+			]
+		},
+		"cello": {
+			"label": "Cello section, sustained with vibrato",
+			"library": "VSCO 2: Community Edition",
+			"repository": "https://github.com/sgossner/VSCO-2-CE",
+			"commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+			"license": "CC0-1.0",
+			"licenseUrl": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/LICENSE",
+			"notes": [
+				"The readme asks users not to sell the samples directly and to credit Versilian Studios.",
+				"A cello section, not a solo cello: no CC0 solo cello set was found."
+			],
+			"processing": "Trimmed leading silence, cut to 4 s with a fade, mono MP3 96 kbit/s (ffmpeg). File names in the library are one octave below the sounding pitch (checked with a pitch detector); files here are named by sounding MIDI note.",
+			"bytes": 636298,
+			"files": [
+				{
+					"midi": 36,
+					"file": "cello/36.mp3",
+					"source": "Strings/Cello Section/susvib/susvib_C1_v1_1.wav",
+					"sha256": "abdcea431f384e135c469b0f3e4ac2a437f282f521dc5bcbe22abc221536e8de"
+				},
+				{
+					"midi": 40,
+					"file": "cello/40.mp3",
+					"source": "Strings/Cello Section/susvib/susvib_E1_v1_1.wav",
+					"sha256": "de31a61b02d4e1d5a79b8bc432b0f35fe2e434290ad34402cc0f2dd7dc278cde"
+				},
+				{
+					"midi": 43,
+					"file": "cello/43.mp3",
+					"source": "Strings/Cello Section/susvib/susvib_G1_v1_1.wav",
+					"sha256": "9e5d24e8e28d6c7f650f9bb2b33d43c13e341a8bd33124c64e23881378b181ba"
+				},
+				{
+					"midi": 47,
+					"file": "cello/47.mp3",
+					"source": "Strings/Cello Section/susvib/susvib_B1_v1_1.wav",
+					"sha256": "4f95c087c4b8d87ee591e9d39c3c9caf085c6f1b9125eac3ca9e4e637da628ee"
+				},
+				{
+					"midi": 50,
+					"file": "cello/50.mp3",
+					"source": "Strings/Cello Section/susvib/susvib_D2_v1_1.wav",
+					"sha256": "e8640dec9febc6e39fcf06b19d2c95a85d5ff8c38f13c9879e69f551eaf38ab8"
+				},
+				{
+					"midi": 53,
+					"file": "cello/53.mp3",
+					"source": "Strings/Cello Section/susvib/susvib_F2_v1_1.wav",
+					"sha256": "162054eab4ba118924f8f8986cf1b17ccfd65211d1945743ffbae30b4953f901"
+				},
+				{
+					"midi": 57,
+					"file": "cello/57.mp3",
+					"source": "Strings/Cello Section/susvib/susvib_A2_v1_1.wav",
+					"sha256": "c97a003184fdcb153d6b6c0bae8d82a90592a1b04b06bd7caaeda8b9776d5284"
+				},
+				{
+					"midi": 60,
+					"file": "cello/60.mp3",
+					"source": "Strings/Cello Section/susvib/susvib_C3_v1_1.wav",
+					"sha256": "a614ee7ca821b44660236e47b89620cf914ec6ad27a99bc0d9764f47dbe512e1"
+				},
+				{
+					"midi": 64,
+					"file": "cello/64.mp3",
+					"source": "Strings/Cello Section/susvib/susvib_E3_v1_1.wav",
+					"sha256": "d2f961e30bf64021cf4acbd88e0e7a1fd1840943ae78c62a711bcce3d109216e"
+				},
+				{
+					"midi": 67,
+					"file": "cello/67.mp3",
+					"source": "Strings/Cello Section/susvib/susvib_G3_v1_1.wav",
+					"sha256": "8d658346b8d2054fd534b3222b5d7a23196d22a83a68c3a04ffb76b21853a3db"
+				},
+				{
+					"midi": 71,
+					"file": "cello/71.mp3",
+					"source": "Strings/Cello Section/susvib/susvib_B3_v1_1.wav",
+					"sha256": "bd25d66c1c4e73f5827bf3b931244e51ec8388594d8004529a762be81258097f"
+				},
+				{
+					"midi": 74,
+					"file": "cello/74.mp3",
+					"source": "Strings/Cello Section/susvib/susvib_D4_v1_1.wav",
+					"sha256": "b4aa3a7fec1f0e783fa560f493868c17045feb271738e3d6834d1b00594b1c38"
+				},
+				{
+					"midi": 77,
+					"file": "cello/77.mp3",
+					"source": "Strings/Cello Section/susvib/susvib_F4_v1_1.wav",
+					"sha256": "a9888547b4b684c7649a882e693d61964848f18401a18e4646a8449b40c08bad"
+				}
+			]
+		},
+		"flute": {
+			"label": "Flute, sustained with vibrato",
+			"library": "VSCO 2: Community Edition",
+			"repository": "https://github.com/sgossner/VSCO-2-CE",
+			"commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+			"license": "CC0-1.0",
+			"licenseUrl": "https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/LICENSE",
+			"notes": [
+				"The readme asks users not to sell the samples directly and to credit Versilian Studios."
+			],
+			"processing": "Trimmed leading silence, cut to 4 s with a fade, mono MP3 96 kbit/s (ffmpeg). File names in the library are one octave below the sounding pitch (checked with a pitch detector); files here are named by sounding MIDI note.",
+			"bytes": 491140,
+			"files": [
+				{
+					"midi": 60,
+					"file": "flute/60.mp3",
+					"source": "Woodwinds/Flute/susvib/LDFlute_susvib_C3_v1_1.wav",
+					"sha256": "073631c8442b275d803e608e840c2ce6cad3b08320018e08510cf3cb57373154"
+				},
+				{
+					"midi": 64,
+					"file": "flute/64.mp3",
+					"source": "Woodwinds/Flute/susvib/LDFlute_susvib_E3_v1_1.wav",
+					"sha256": "831386b21a704a5fccf204b18a536d638ea191f1b56662200192241215e21abd"
+				},
+				{
+					"midi": 69,
+					"file": "flute/69.mp3",
+					"source": "Woodwinds/Flute/susvib/LDFlute_susvib_A3_v1_1.wav",
+					"sha256": "4ea04a7a2ba152752e1b475798619a62f2546f54972caa6ddcd88f29a2046c81"
+				},
+				{
+					"midi": 72,
+					"file": "flute/72.mp3",
+					"source": "Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_1.wav",
+					"sha256": "e88a0ff35e6b8c29fd88bc778a4c817d955b2c3a2934def97a7d093b72e2ae97"
+				},
+				{
+					"midi": 76,
+					"file": "flute/76.mp3",
+					"source": "Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav",
+					"sha256": "83d4eed0c54ebfe25fe9dfb0475fb90a88a43d11777bc2afac879b8b695e494c"
+				},
+				{
+					"midi": 81,
+					"file": "flute/81.mp3",
+					"source": "Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav",
+					"sha256": "cf3c1c30943b8b8ef8b5b9ced89430c014987a037204098d002f86e424391ba9"
+				},
+				{
+					"midi": 84,
+					"file": "flute/84.mp3",
+					"source": "Woodwinds/Flute/susvib/LDFlute_susvib_C5_v1_1.wav",
+					"sha256": "ecb78c59069866ea7c3327594851827cd2f50c5d411aad422269a88e53614fbe"
+				},
+				{
+					"midi": 88,
+					"file": "flute/88.mp3",
+					"source": "Woodwinds/Flute/susvib/LDFlute_susvib_E5_v1_1.wav",
+					"sha256": "6eab0a4827c43b49415cb0c846affd40e9555c884c74683422554923faf17681"
+				},
+				{
+					"midi": 93,
+					"file": "flute/93.mp3",
+					"source": "Woodwinds/Flute/susvib/LDFlute_susvib_A5_v1_1.wav",
+					"sha256": "067a42df19ec1864389c28235a6794033471c0ffa3d7e16637396a505ca7d7fd"
+				},
+				{
+					"midi": 96,
+					"file": "flute/96.mp3",
+					"source": "Woodwinds/Flute/susvib/LDFlute_susvib_C6_v1_1.wav",
+					"sha256": "0ead172a529daad09ecbab66027027b92189afe79f50f71dc20ee58ca66c9135"
+				}
+			]
+		},
+		"voice": {
+			"label": "Substitute for vocal lines: the organ samples, played softly",
+			"sameFilesAs": "organ"
+		}
+	}
+}
