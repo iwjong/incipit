@@ -31,18 +31,18 @@
 >
 	{#each segments as s (s.label)}
 		<span class="segment" title={s.label}>
-			{#each s.levels as level, i (i)}<i class="level-{level}"></i>{/each}
+			{#each s.levels as level, i (i)}<i class="mark-{level}"></i>{/each}
 		</span>
 	{/each}
 </div>
-<p class="caption muted">
+<p class="caption muted small">
 	{t('map.counts', { learned: counts.learned, total: counts.total })}
 </p>
 
 <style>
 	.strip {
 		display: flex;
-		gap: 3px;
+		gap: 2px;
 		height: 32px;
 	}
 
@@ -53,34 +53,32 @@
 		justify-content: center;
 		gap: 2px;
 		padding: 3px;
-		border-radius: 4px;
+		border-radius: var(--radius);
 		background: var(--surface-sunken);
 	}
 
 	i {
 		width: 4px;
-		border-radius: 2px;
 	}
 
-	.level-0 {
+	.mark-0 {
 		background: var(--line-control);
 		opacity: 0.5;
 	}
 
-	.level-1 {
+	.mark-1 {
 		background: color-mix(in srgb, var(--accent) 35%, transparent);
 	}
 
-	.level-2 {
+	.mark-2 {
 		background: color-mix(in srgb, var(--accent) 65%, transparent);
 	}
 
-	.level-3 {
+	.mark-3 {
 		background: var(--accent);
 	}
 
 	.caption {
-		margin: var(--space-2) 0 0;
-		font-size: var(--text-sm);
+		margin: var(--space-1) 0 0;
 	}
 </style>

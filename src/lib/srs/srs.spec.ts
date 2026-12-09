@@ -9,6 +9,7 @@ import {
 	numberDistractors,
 	numberMatches,
 	pickExcerpt,
+	workByNumber,
 	workDistractors,
 	type SessionExcerpt,
 	type SessionWork,
@@ -178,6 +179,13 @@ describe('answer options', () => {
 		expect(numberMatches(WORKS[3], '1006.1')).toBe(true);
 		expect(numberMatches(WORKS[3], '10061')).toBe(false);
 		expect(numberMatches(WORKS[3], '')).toBe(false);
+	});
+
+	it('finds the work a chosen number belongs to, for feedback on a wrong number', () => {
+		expect(workByNumber(WORKS, 'Anh. 114')).toBe(WORKS[5]);
+		expect(workByNumber(WORKS, 'bwv 1006.1')).toBe(WORKS[3]);
+		expect(workByNumber(WORKS, '9999')).toBeUndefined();
+		expect(workByNumber(WORKS, '')).toBeUndefined();
 	});
 
 	it('asks for the movement only for deep excerpts of multi-movement works', () => {

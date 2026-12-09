@@ -36,13 +36,13 @@
 
 <ol class="map" role="list">
 	{#each rows as { section, works, counts } (section.label)}
-		<li class="section" class:empty={!works.length}>
+		<li class="group" class:empty={!works.length}>
 			<div class="head">
 				<h2>{section.label}</h2>
-				<span class="range num">{range(section)}</span>
+				<span class="range label num">{range(section)}</span>
 			</div>
 			{#if works.length}
-				<p class="counts muted">
+				<p class="counts muted small">
 					{t('map.counts', { learned: counts.learned, total: counts.total })}
 				</p>
 				<ul class="cells" role="list">
@@ -81,10 +81,10 @@
 		margin: 0;
 		padding: 0;
 		list-style: none;
-		border-top: 1px solid var(--line);
+		border-top: 1px solid var(--text);
 	}
 
-	.section {
+	.group {
 		display: grid;
 		gap: var(--space-2);
 		padding: var(--space-4) 0;
@@ -100,30 +100,26 @@
 
 	h2 {
 		font-size: var(--text-lg);
-		line-height: var(--leading-tight);
 	}
 
 	/* Sections without works stay in the strip, as one quiet line, so the catalog reads whole. */
-	.section.empty {
+	.group.empty {
 		padding: var(--space-2) 0;
 	}
 
 	.empty h2 {
-		font-family: var(--font-sans);
 		font-size: var(--text-sm);
-		font-weight: 400;
+		font-weight: var(--weight-regular);
+		letter-spacing: 0;
 		color: var(--text-muted);
 	}
 
 	.range {
 		flex: none;
-		color: var(--text-muted);
-		font-size: var(--text-xs);
 	}
 
 	.counts {
 		margin: 0;
-		font-size: var(--text-sm);
 	}
 
 	.cells {
@@ -141,31 +137,10 @@
 		min-width: 56px;
 		height: var(--tap);
 		padding: 0 var(--space-2);
-		border-radius: var(--radius-control);
-		color: var(--text);
+		border-radius: var(--radius);
 		font-size: var(--text-sm);
+		font-weight: var(--weight-medium);
 		text-decoration: none;
-	}
-
-	/* Fill levels: one accent at three strengths; the label carries the meaning too. */
-	.level-0 {
-		background: var(--surface-sunken);
-		box-shadow: inset 0 0 0 1px var(--line);
-		color: var(--text-muted);
-	}
-
-	.level-1 {
-		background: var(--accent-soft);
-		box-shadow: inset 0 0 0 1px var(--accent);
-	}
-
-	.level-2 {
-		background: color-mix(in srgb, var(--accent) 35%, var(--surface));
-	}
-
-	.level-3 {
-		background: var(--accent);
-		color: var(--on-accent);
 	}
 
 	.legend {
@@ -176,7 +151,7 @@
 		padding: 0;
 		list-style: none;
 		color: var(--text-muted);
-		font-size: var(--text-sm);
+		font-size: var(--text-xs);
 	}
 
 	.legend li {
@@ -188,6 +163,6 @@
 	.swatch {
 		width: 16px;
 		height: 16px;
-		border-radius: 4px;
+		border-radius: var(--radius);
 	}
 </style>

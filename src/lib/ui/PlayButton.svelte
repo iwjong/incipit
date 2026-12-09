@@ -30,15 +30,13 @@
 		display: grid;
 		place-items: center;
 		flex: none;
-		width: 64px;
-		height: 64px;
-		border: 0;
+		width: var(--tap-primary);
+		height: var(--tap-primary);
+		border: 1px solid var(--text);
 		border-radius: var(--radius-pill);
-		background: var(--accent);
-		color: var(--on-accent);
-		box-shadow: var(--shadow-2);
+		background: var(--text);
+		color: var(--bg);
 		cursor: pointer;
-		font-size: 28px;
 		transition: transform var(--dur-fast) var(--ease-out);
 	}
 
@@ -46,9 +44,14 @@
 		transform: scale(0.96);
 	}
 
+	.play[aria-pressed='true'] {
+		background: var(--bg);
+		color: var(--text);
+	}
+
 	.play:focus-visible {
-		outline: 3px solid var(--focus);
 		outline-offset: 3px;
+		border-radius: var(--radius-pill);
 	}
 
 	/* A ring that turns while samples load. Static under reduced motion. */
@@ -65,7 +68,7 @@
 	@media (prefers-reduced-motion: reduce) {
 		.loading::after {
 			animation: none;
-			border-color: var(--accent-soft);
+			border-color: var(--accent);
 		}
 	}
 

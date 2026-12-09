@@ -29,7 +29,18 @@
 		{ name: 'Tone.js', license: 'MIT', url: 'https://github.com/Tonejs/Tone.js' },
 		{ name: 'Dexie.js', license: 'Apache-2.0', url: 'https://github.com/dexie/Dexie.js' },
 		{ name: 'Svelte and SvelteKit', license: 'MIT', url: 'https://github.com/sveltejs/kit' },
-		{ name: 'Phosphor Icons', license: 'MIT', url: 'https://github.com/phosphor-icons/core' }
+		{ name: 'Phosphor Icons', license: 'MIT', url: 'https://github.com/phosphor-icons/core' },
+		{ name: 'IconOven (instrument icons)', license: 'MIT', url: 'https://iconoven.com/icons' },
+		{
+			name: 'UIX Icons (harpsichord icon)',
+			license: 'MIT',
+			url: 'https://github.com/mdrakibshekh/uix-icons'
+		},
+		{
+			name: 'Schibsted Grotesk (typeface)',
+			license: 'SIL Open Font License 1.1',
+			url: 'https://github.com/schibsted/schibsted-grotesk'
+		}
 	];
 </script>
 
@@ -38,13 +49,13 @@
 </svelte:head>
 
 <main class="page stack">
-	<a class="back" href={resolve('/settings')}>
+	<a class="back-link" href={resolve('/settings')}>
 		<Icon name="arrow-left" size={20} />
 		{t('nav.settings')}
 	</a>
-	<h1 class="page-title">{t('credits.title')}</h1>
+	<h1 class="display">{t('credits.title')}</h1>
 
-	<section class="stack" aria-labelledby="licenses-title">
+	<section class="section" aria-labelledby="licenses-title">
 		<h2 id="licenses-title">{t('credits.licenses')}</h2>
 		<ul class="list" role="list">
 			<li>{t('credits.code')}</li>
@@ -54,7 +65,7 @@
 		</ul>
 	</section>
 
-	<section class="stack" aria-labelledby="scores-title">
+	<section class="section" aria-labelledby="scores-title">
 		<h2 id="scores-title">{t('credits.scores')}</h2>
 		<p class="muted small">{t('credits.scoresBody')}</p>
 		{#each workList as work (work.id)}
@@ -70,7 +81,9 @@
 								license: c.license
 							})}
 							{#if c.edition}{t('library.edition', { edition: c.edition })}{/if}
-							<a href={c.page} rel="external noopener" target="_blank">{c.pieceId || c.page}</a>
+							<a href={c.page} rel="external noopener" target="_blank" class="link">
+								{c.pieceId || c.page}
+							</a>
 						</li>
 					{/each}
 				</ul>
@@ -78,14 +91,19 @@
 		{/each}
 	</section>
 
-	<section class="stack" aria-labelledby="samples-title">
+	<section class="section" aria-labelledby="samples-title">
 		<h2 id="samples-title">{t('credits.samples')}</h2>
 		<ul class="list" role="list">
 			{#each instruments as { id, def, set } (id)}
 				<li>
 					<strong>{t(def.label)}</strong>:
 					{set.label}, {set.library}, {set.license}.
-					<a href="{set.repository}/tree/{set.commit}" rel="external noopener" target="_blank">
+					<a
+						href="{set.repository}/tree/{set.commit}"
+						rel="external noopener"
+						target="_blank"
+						class="link"
+					>
 						{t('credits.commit', { commit: set.commit.slice(0, 7) })}
 					</a>
 				</li>
@@ -93,12 +111,12 @@
 		</ul>
 	</section>
 
-	<section class="stack" aria-labelledby="software-title">
+	<section class="section" aria-labelledby="software-title">
 		<h2 id="software-title">{t('credits.software')}</h2>
 		<ul class="list" role="list">
 			{#each SOFTWARE as s (s.name)}
 				<li>
-					<a href={s.url} rel="external noopener" target="_blank">{s.name}</a>, {s.license}
+					<a href={s.url} rel="external noopener" target="_blank" class="link">{s.name}</a>, {s.license}
 				</li>
 			{/each}
 		</ul>
@@ -106,24 +124,9 @@
 </main>
 
 <style>
-	.stack {
-		display: grid;
-		gap: var(--space-3);
-		align-content: start;
-	}
-
-	main > section {
-		margin-top: var(--space-6);
-	}
-
-	h2 {
-		font-size: var(--text-lg);
-	}
-
 	h3 {
-		font-family: var(--font-sans);
 		font-size: var(--text-base);
-		font-weight: 600;
+		letter-spacing: 0;
 	}
 
 	.group {
@@ -131,36 +134,5 @@
 		gap: var(--space-2);
 		padding-top: var(--space-3);
 		border-top: 1px solid var(--line);
-	}
-
-	.list {
-		display: grid;
-		gap: var(--space-2);
-		margin: 0;
-		padding: 0;
-		list-style: none;
-		font-size: var(--text-sm);
-		overflow-wrap: anywhere;
-	}
-
-	.small {
-		margin: 0;
-		font-size: var(--text-sm);
-	}
-
-	a[target] {
-		color: var(--accent);
-	}
-
-	.back {
-		display: inline-flex;
-		align-items: center;
-		gap: var(--space-2);
-		justify-self: start;
-		min-height: var(--tap);
-		margin-left: calc(var(--space-2) * -1);
-		padding: 0 var(--space-2);
-		color: var(--text-muted);
-		text-decoration: none;
 	}
 </style>

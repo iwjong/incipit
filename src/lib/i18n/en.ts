@@ -3,7 +3,7 @@
  * Placeholders use {name} and are filled by t().
  */
 export const en = {
-	'app.tagline': "Learn Bach's works by ear, with their BWV numbers.",
+	'app.tagline': 'Learn Bach’s works by ear, with their BWV numbers.',
 
 	'nav.label': 'Main',
 	'nav.today': 'Today',
@@ -44,12 +44,20 @@ export const en = {
 	'answer.check': 'Check',
 	'answer.whichMovement': 'Which movement?',
 
-	'verdict.full': 'Right: work and number.',
-	'verdict.fullTyped': 'Right: work and number, typed from memory.',
-	'verdict.work': 'Right work. The number is BWV {number}.',
-	'verdict.wrong': 'Not this time. You chose {chosen}.',
-	'verdict.movementRight': 'Movement: right.',
-	'verdict.movementWrong': 'Movement: this was {movement}.',
+	'verdict.fullTitle': 'Correct',
+	'verdict.full': 'You named the work and its number.',
+	'verdict.fullTyped': 'You named the work and typed its number from memory.',
+	'verdict.numberTitle': 'Wrong number',
+	'verdict.number': 'The work is right, but the number is not.',
+	'verdict.wrongTitle': 'Wrong work',
+	'verdict.wrong': 'This excerpt is from a different work.',
+	'verdict.youChose': 'You chose',
+	'verdict.youTyped': 'You typed',
+	'verdict.answer': 'Right answer',
+	'verdict.notInApp': 'No work in the app has this number yet.',
+	'verdict.keys': 'Your choice is in {chosen}. This work is in {right}.',
+	'verdict.movementRight': 'You named the movement too.',
+	'verdict.movementWrong': 'Wrong movement: you chose {chosen}. This was {movement}.',
 
 	'back.movement': 'Movement',
 	'back.key': 'Key',
@@ -134,9 +142,9 @@ export const en = {
 	'settings.sound': 'Sound check',
 	'settings.soundBody':
 		'Play a test tone on each instrument. The first tap loads its samples, so it can take a moment.',
-	'settings.test': 'Test',
 	'settings.testInstrument': 'Test {instrument}',
-	'settings.playing': 'Playing',
+	'settings.playing': 'Playing {instrument}',
+	'settings.loading': 'Loading {instrument}',
 	'settings.session': 'Sessions',
 	'settings.cardsPerSession': 'Cards per session',
 	'settings.newPerSession': 'New works per session',
@@ -155,6 +163,9 @@ export const en = {
 	'settings.imported': 'Progress imported.',
 	'settings.importError': 'This file is not an Incipit progress file ({detail}).',
 	'settings.about': 'About',
+	'settings.maker': 'Made by iwjong',
+	'settings.makerBody':
+		'I am an interaction designer, and classical music is my hobby. Bach is the composer I come back to most. I built Incipit as a quiz that makes his BWV numbers easier to remember.',
 	'settings.aboutBody':
 		'Excerpts are played by computer from public-domain and openly licensed editions. The content has not yet been reviewed by a musician.',
 

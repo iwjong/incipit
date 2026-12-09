@@ -79,14 +79,14 @@
 </svelte:head>
 
 <main class="page stack">
-	<a class="back" href={resolve('/library')}>
+	<a class="back-link" href={resolve('/library')}>
 		<Icon name="arrow-left" size={20} />
 		{t('nav.library')}
 	</a>
 
 	<WorkFacts {work} titleTag="h1" />
 
-	<section class="stack" aria-labelledby="excerpts-title">
+	<section class="section" aria-labelledby="excerpts-title">
 		<h2 id="excerpts-title">{t('library.excerpts')}</h2>
 		{#if failed}<p role="alert">{t('play.loadError')}</p>{/if}
 		{#if audioError}<p role="alert">{t('audio.error')}</p>{/if}
@@ -98,7 +98,7 @@
 						<div>
 							<h3>{entry.movement}</h3>
 							{#if e}
-								<p class="muted small">
+								<p class="label">
 									{t('back.measures', { from: e.measures[0], to: e.measures[1] })} · {t(
 										ROLE[e.role]
 									)} · {t('library.difficulty', { n: e.difficulty })} · {t(
@@ -131,7 +131,7 @@
 		</ol>
 	</section>
 
-	<section class="stack" aria-labelledby="sources-title">
+	<section class="section" aria-labelledby="sources-title">
 		<h2 id="sources-title">{t('library.sources')}</h2>
 		<ul class="list" role="list">
 			{#each credits as c (c.pieceId + c.movement)}
@@ -143,16 +143,18 @@
 						license: c.license
 					})}
 					{#if c.edition}{t('library.edition', { edition: c.edition })}{/if}
-					<a href={c.page} rel="external noopener" target="_blank">{c.pieceId || c.page}</a>
+					<a href={c.page} rel="external noopener" target="_blank" class="link">
+						{c.pieceId || c.page}
+					</a>
 				</li>
 			{/each}
 		</ul>
-		<h3>{t('library.facts')}</h3>
+		<h3 class="label">{t('library.facts')}</h3>
 		<ul class="list" role="list">
 			{#each work.factSources as f, i (i)}
 				<li>
 					<span class="muted">{f.fields.join(', ')}:</span>
-					{#if f.url}<a href={f.url} rel="external noopener" target="_blank">
+					{#if f.url}<a href={f.url} rel="external noopener" target="_blank" class="link">
 							{f.source}
 						</a>{:else}{f.source}{/if}
 				</li>
@@ -162,41 +164,8 @@
 </main>
 
 <style>
-	.stack {
-		display: grid;
-		gap: var(--space-3);
-		align-content: start;
-	}
-
-	main > section {
-		margin-top: var(--space-6);
-	}
-
-	h2 {
-		font-size: var(--text-lg);
-	}
-
-	h3 {
-		font-family: var(--font-sans);
-		font-size: var(--text-base);
-		font-weight: 600;
-	}
-
-	.back {
-		display: inline-flex;
-		align-items: center;
-		gap: var(--space-2);
-		justify-self: start;
-		min-height: var(--tap);
-		margin-left: calc(var(--space-2) * -1);
-		padding: 0 var(--space-2);
-		color: var(--text-muted);
-		text-decoration: none;
-	}
-
 	.excerpts {
 		display: grid;
-		gap: var(--space-4);
 		margin: 0;
 		padding: 0;
 		list-style: none;
@@ -205,10 +174,12 @@
 	.excerpt {
 		display: grid;
 		gap: var(--space-3);
-		padding: var(--space-4);
-		border-radius: var(--radius-surface);
-		background: var(--surface);
-		box-shadow: var(--shadow-1);
+		padding: var(--space-4) 0;
+		border-bottom: 1px solid var(--line);
+	}
+
+	.excerpt:first-child {
+		padding-top: var(--space-1);
 	}
 
 	.excerpt-head {
@@ -218,29 +189,19 @@
 		gap: var(--space-3);
 	}
 
+	.excerpt-head h3 {
+		font-size: var(--text-lg);
+	}
+
 	.excerpt-head p {
-		margin: 2px 0 0;
+		margin: var(--space-1) 0 0;
 	}
 
 	.excerpt :global(.roll) {
 		height: 140px;
 	}
 
-	.small {
-		font-size: var(--text-sm);
-	}
-
-	.list {
-		display: grid;
-		gap: var(--space-2);
-		margin: 0;
-		padding: 0;
-		list-style: none;
-		font-size: var(--text-sm);
-		overflow-wrap: anywhere;
-	}
-
-	a[target] {
-		color: var(--accent);
+	h3.label {
+		margin-top: var(--space-3);
 	}
 </style>

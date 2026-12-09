@@ -97,6 +97,11 @@ export default defineConfig({
 				},
 				generateSW: {
 					cleanupOutdatedCaches: true,
+					// The plugin's default patterns, plus woff2 so the typeface works offline.
+					globPatterns: [
+						'client/**/*.{js,css,ico,png,svg,webp,webmanifest,woff2}',
+						'prerendered/**/*.{html,json}'
+					],
 					runtimeCaching: RUNTIME_CACHING
 				},
 				kit: {

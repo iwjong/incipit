@@ -40,6 +40,14 @@
 	let checking = $state<InstrumentId | null>(null);
 	let soundError = $state(false);
 
+	const checkStatus = $derived.by(() => {
+		if (!checking) return '';
+		const instrument = t(INSTRUMENTS[checking].label);
+		if (engine.state === 'loading') return t('settings.loading', { instrument });
+		if (engine.state === 'playing') return t('settings.playing', { instrument });
+		return '';
+	});
+
 	async function check(id: InstrumentId) {
 		checking = id;
 		soundError = false;
@@ -96,43 +104,52 @@
 </svelte:head>
 
 <main class="page stack">
-	<a class="back" href={resolve('/')}>
+	<a class="back-link" href={resolve('/')}>
 		<Icon name="arrow-left" size={20} />
 		{t('nav.today')}
 	</a>
-	<h1 class="page-title">{t('settings.title')}</h1>
+	<h1 class="display">{t('settings.title')}</h1>
 
-	<section class="stack" aria-labelledby="sound-title">
+	<section class="section" aria-labelledby="sound-title">
 		<h2 id="sound-title">{t('settings.sound')}</h2>
 		<p class="muted">{t('settings.soundBody')}</p>
 		<ul class="rows" role="list">
 			{#each instrumentIds as id (id)}
+				{@const state = checking === id ? engine.state : 'idle'}
 				<li class="row">
-					<span>{t(INSTRUMENTS[id].label)}</span>
+					<span class="instrument">
+						<Icon instrument={id} />
+						<span>{t(INSTRUMENTS[id].label)}</span>
+					</span>
+					<!-- One fixed size in every state: only the icon changes. -->
 					<button
 						type="button"
-						class="btn"
+						class="btn-icon outlined test"
+						class:playing={state === 'playing'}
 						aria-label={t('settings.testInstrument', { instrument: t(INSTRUMENTS[id].label) })}
+						aria-busy={state === 'loading'}
 						onclick={() => check(id)}
 					>
-						{checking === id && engine.state === 'loading'
-							? t('play.loading')
-							: checking === id && engine.state === 'playing'
-								? t('settings.playing')
-								: t('settings.test')}
+						{#if state === 'loading'}
+							<span class="spin"><Icon name="circle-notch" size={20} /></span>
+						{:else}
+							<Icon name={state === 'playing' ? 'speaker-high-fill' : 'speaker-high'} size={20} />
+						{/if}
 					</button>
 				</li>
 			{/each}
 		</ul>
+		<p class="visually-hidden" role="status">{checkStatus}</p>
 		{#if soundError}<p role="alert" class="small">{t('audio.error')}</p>{/if}
 	</section>
 
-	<section class="stack" aria-labelledby="session-title">
+	<section class="section" aria-labelledby="session-title">
 		<h2 id="session-title">{t('settings.session')}</h2>
 		<ul class="rows" role="list">
 			<li class="row">
 				<label for="cards">{t('settings.cardsPerSession')}</label>
 				<select
+					class="field"
 					id="cards"
 					bind:value={cardsPerSession}
 					onchange={() => saveSetting('cardsPerSession', cardsPerSession)}
@@ -145,6 +162,7 @@
 			<li class="row">
 				<label for="new">{t('settings.newPerSession')}</label>
 				<select
+					class="field"
 					id="new"
 					bind:value={maxNewPerSession}
 					onchange={() => saveSetting('maxNewPerSession', maxNewPerSession)}
@@ -157,7 +175,7 @@
 		</ul>
 	</section>
 
-	<section class="stack" aria-labelledby="progress-title">
+	<section class="section" aria-labelledby="progress-title">
 		<h2 id="progress-title">{t('settings.progress')}</h2>
 		<p class="muted">{t('settings.progressBody')}</p>
 		<div class="actions">
@@ -176,7 +194,7 @@
 			/>
 		</div>
 		{#if pending}
-			<div class="confirm" role="alertdialog" aria-labelledby="confirm-text">
+			<div class="confirm surface" role="alertdialog" aria-labelledby="confirm-text">
 				<p id="confirm-text">
 					{t('settings.importConfirm', {
 						date: pending.exportedAt.slice(0, 10),
@@ -184,7 +202,7 @@
 					})}
 				</p>
 				<div class="actions">
-					<button type="button" class="btn danger" onclick={replace}>
+					<button type="button" class="btn btn-danger" onclick={replace}>
 						{t('settings.importReplace')}
 					</button>
 					<button type="button" class="btn" onclick={() => (pending = null)}>
@@ -196,11 +214,15 @@
 		<p role="status" class="small">{message}</p>
 	</section>
 
-	<section class="stack" aria-labelledby="about-title">
+	<section class="section" aria-labelledby="about-title">
 		<h2 id="about-title">{t('settings.about')}</h2>
-		<p>{t('settings.aboutBody')}</p>
-		<p class="muted">{t('settings.aboutPrivacy')}</p>
-		<a class="link-row" href={resolve('/settings/credits')}>
+		<div class="maker">
+			<p class="maker-name">{t('settings.maker')}</p>
+			<p>{t('settings.makerBody')}</p>
+		</div>
+		<p class="muted small">{t('settings.aboutBody')}</p>
+		<p class="muted small">{t('settings.aboutPrivacy')}</p>
+		<a class="row link-row" href={resolve('/settings/credits')}>
 			{t('settings.credits')}
 			<Icon name="caret-right" size={16} />
 		</a>
@@ -208,57 +230,40 @@
 </main>
 
 <style>
-	.stack {
+	.instrument {
+		display: flex;
+		align-items: center;
+		gap: var(--space-3);
+		min-width: 0;
+		padding: var(--space-2) 0;
+		line-height: var(--leading-tight);
+	}
+
+	.test.playing {
+		background: var(--text);
+		color: var(--bg);
+	}
+
+	.spin {
 		display: grid;
-		gap: var(--space-3);
-		align-content: start;
+		animation: spin 0.9s linear infinite;
 	}
 
-	section {
-		margin-top: var(--space-6);
+	@media (prefers-reduced-motion: reduce) {
+		.spin {
+			animation: none;
+		}
 	}
 
-	h2 {
-		font-size: var(--text-lg);
+	@keyframes spin {
+		to {
+			transform: rotate(1turn);
+		}
 	}
 
-	.rows {
-		margin: 0;
-		padding: 0;
-		list-style: none;
-		border-top: 1px solid var(--line);
-	}
-
-	.row {
-		display: flex;
-		align-items: center;
-		justify-content: space-between;
-		gap: var(--space-3);
-		min-height: 56px;
-		border-bottom: 1px solid var(--line);
-	}
-
-	select {
-		min-height: var(--tap);
+	select.field {
+		width: auto;
 		min-width: 5rem;
-		padding: 0 var(--space-3);
-		border: 1px solid var(--line-control);
-		border-radius: var(--radius-control);
-		background: var(--surface);
-		color: var(--text);
-		font: inherit;
-		font-size: max(16px, var(--text-base));
-	}
-
-	.link-row {
-		display: flex;
-		align-items: center;
-		justify-content: space-between;
-		min-height: 56px;
-		border-block: 1px solid var(--line);
-		color: var(--text);
-		font-weight: 600;
-		text-decoration: none;
 	}
 
 	.actions {
@@ -267,50 +272,28 @@
 		gap: var(--space-2);
 	}
 
-	.btn {
-		min-height: var(--tap);
-		padding: 0 var(--space-5);
-		border: 1px solid var(--line-control);
-		border-radius: var(--radius-pill);
-		background: none;
-		color: var(--text);
-		font: inherit;
-		font-weight: 600;
-		cursor: pointer;
-	}
-
-	.btn.danger {
-		border-color: var(--accent);
-		background: var(--accent);
-		color: var(--on-accent);
-	}
-
 	.confirm {
 		display: grid;
 		gap: var(--space-3);
 		padding: var(--space-4);
-		border-radius: var(--radius-surface);
-		background: var(--surface);
-		box-shadow: var(--shadow-1);
 	}
 
-	.confirm p {
-		margin: 0;
-	}
-
-	.small {
-		font-size: var(--text-sm);
-	}
-
-	.back {
-		display: inline-flex;
-		align-items: center;
+	.maker {
+		display: grid;
 		gap: var(--space-2);
-		justify-self: start;
-		min-height: var(--tap);
-		margin-left: calc(var(--space-2) * -1);
-		padding: 0 var(--space-2);
-		color: var(--text-muted);
-		text-decoration: none;
+		max-width: 60ch;
+		margin-bottom: var(--space-2);
+	}
+
+	.maker-name {
+		font-size: var(--text-xl);
+		font-weight: var(--weight-medium);
+		line-height: var(--leading-tight);
+		letter-spacing: var(--tracking-heading);
+	}
+
+	.link-row {
+		border-top: 1px solid var(--line);
+		font-weight: var(--weight-medium);
 	}
 </style>

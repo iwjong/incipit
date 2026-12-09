@@ -69,9 +69,10 @@ test('a work page plays each excerpt with solo and mute, and lists its sources',
 test('settings: sound check, session size, and credits', async ({ page }) => {
 	await page.goto('settings');
 	await page.getByRole('button', { name: 'Test Harpsichord' }).click();
-	await expect(page.getByRole('button', { name: 'Test Harpsichord' })).toHaveText(
-		/Playing|Loading/
-	);
+	// The button keeps one size; its state is announced in a status line.
+	await expect(
+		page.getByRole('status').filter({ hasText: /Playing Harpsichord|Loading Harpsichord/ })
+	).toBeVisible();
 
 	await page.getByLabel('Cards per session').selectOption('5');
 	await page.getByLabel('New works per session').selectOption('1');

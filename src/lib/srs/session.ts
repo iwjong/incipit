@@ -66,8 +66,21 @@ export interface AnswerResult {
 	/** The number was typed, not chosen. */
 	typed: boolean;
 	chosenWorkId: string;
+	/** The number the user chose or typed, as entered; null when the number step was not reached. */
+	chosenNumber: string | null;
 	/** Null when the movement step was not asked. */
 	movementRight: boolean | null;
+	/** The movement the user chose; null when the movement step was not asked. */
+	chosenMovement: string | null;
+}
+
+/** What the user picked, shown beside the right answer when the two differ. */
+export interface Chosen {
+	/** As shown: "BWV 847", or the raw text the user typed when it is no catalog number. */
+	number: string;
+	/** Title of the work that number belongs to; empty when the app has no such work. */
+	title: string;
+	key?: string;
 }
 
 export interface SessionSettings {
@@ -106,6 +119,14 @@ export function numberMatches(work: SessionWork, typed: string): boolean {
 	return (
 		answer !== '' && [work.number, ...work.altNumbers].some((n) => normalizeNumber(n) === answer)
 	);
+}
+
+/** The work a catalog number belongs to, if the app has it. For feedback on a wrong number. */
+export function workByNumber<W extends SessionWork>(
+	all: readonly W[],
+	value: string
+): W | undefined {
+	return all.find((w) => numberMatches(w, value));
 }
 
 /**
