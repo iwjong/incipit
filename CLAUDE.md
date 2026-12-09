@@ -56,6 +56,18 @@ UI or routing. Do not report work as done if one of these fails.
 - The key check reads the difficulty-1 excerpt. Excerpt `listenFor` is generated only from
   structure (which voice states the subject).
 
+## Audio (M3)
+
+- `src/lib/audio/engine.svelte.ts` is the only place that touches Tone.js. It imports `tone`
+  dynamically, so Tone stays out of the first-load bundle (`npm run budget`).
+- Schedule notes on the Transport and drive visuals with `Tone.getDraw()`, never `setTimeout`.
+  Pure timing logic lives in `schedule.ts` (unit-tested).
+- Inside a Svelte `$effect`, wrap `engine.stop()` in `untrack`: it reads `engine.state`.
+- Samples: `npm run samples` (ffmpeg). VCSL and VSCO-2-CE name some octaves one lower than they
+  sound; `octaveShift` corrects it and a YIN pitch check fails the build if a set is off.
+  Every instrument range in config stays within 6 semitones of a sample (unit-tested).
+- Workbox `runtimeCaching` patterns must be RegExps: functions lose their closures in the SW.
+
 ## UI conventions
 
 - All visible strings go through `t()` in `src/lib/i18n`. A unit test fails on unused keys
