@@ -1,12 +1,43 @@
 <script lang="ts">
+	import { onMount } from 'svelte';
 	import { resolve } from '$app/paths';
+	import { engine } from '#lib/audio/engine.svelte.ts';
 	import { APP_NAME, SESSION } from '#lib/config.ts';
+	import { sessionWorks } from '#lib/content/works.ts';
 	import { t } from '#lib/i18n/index.ts';
+	import { chooseWorks, dueWorks } from '#lib/srs/session.ts';
+	import { currentStreak, loadProgress } from '#lib/store/progress.ts';
+	import { loadSettings } from '#lib/store/settings.ts';
 	import Icon from '#lib/ui/Icon.svelte';
 
-	// M4 replaces these with values from the scheduler and IndexedDB.
-	const due = 0;
-	const streak = 0;
+	let due = $state(0);
+	let fresh = $state(0);
+	let streak = $state(0);
+	let size = $state<number>(SESSION.cardsPerSession);
+
+	onMount(() => {
+		void (async () => {
+			const now = Date.now();
+			const [settings, progress, days] = await Promise.all([
+				loadSettings(),
+				loadProgress(),
+				currentStreak(now)
+			]);
+			due = dueWorks(sessionWorks, progress, now).length;
+			fresh = sessionWorks.filter((w) => !progress.has(w.id)).length;
+			streak = days;
+			size = chooseWorks(sessionWorks, progress, settings, now, Math.random).length;
+		})();
+		// Fetch the audio library while the user reads this screen, so the tap on "Start" can
+		// unlock sound at once.
+		const idle = setTimeout(() => void engine.prepare().catch(() => undefined), 600);
+		return () => clearTimeout(idle);
+	});
+
+	/** The tap on Start is the gesture that lets the session play sound without asking again. */
+	function start() {
+		void engine.unlock().catch(() => undefined);
+	}
 </script>
 
 <svelte:head>
@@ -36,13 +67,14 @@
 
 	<section class="map-preview" aria-labelledby="map-preview-title">
 		<h2 id="map-preview-title">{t('today.mapPreview')}</h2>
-		<p class="muted">{t('today.empty')}</p>
+		{#if fresh > 0}<p>{t('today.newLabel', { count: fresh })}</p>{/if}
+		<p class="muted">{t('today.mapSoon')}</p>
 	</section>
 
 	<div class="cta">
-		<a class="btn-primary" href={resolve('/play')}>
+		<a class="btn-primary" href={resolve('/play')} onclick={start}>
 			<Icon name="play" size={20} />
-			{t('today.start', { count: SESSION.cardsPerSession })}
+			{t('today.start', { count: size })}
 		</a>
 	</div>
 </main>
