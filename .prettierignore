@@ -19,3 +19,6 @@ bun.lockb
 
 # Visual reference supplied by the owner; kept byte for byte
 /prototype/
+/content/manifest.json
+/src/lib/audio/samples.generated.ts
+/static/samples/

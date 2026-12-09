@@ -76,14 +76,16 @@ export const FIRST_LOAD_BUDGET_BYTES = 300 * 1024;
 
 /**
  * Playback ranges per instrument as MIDI numbers (inclusive). Validation rejects notes outside
- * them. These are the nominal ranges of each instrument; M3 narrows them to the sampled ranges.
+ * them. Each is the nominal range of the instrument, narrowed so no note lies more than 6
+ * semitones from a sample (brief section 7: pitches inside the sampled range; unit-tested).
  */
 export const INSTRUMENT_RANGES = {
 	harpsichord: [29, 89],
-	organ: [24, 96],
+	// Written pitch: the lowest pedal and manual key is C2 (MIDI 36).
+	organ: [36, 96],
 	piano: [21, 108],
-	violin: [55, 103],
-	cello: [36, 84],
+	violin: [55, 102],
+	cello: [36, 83],
 	flute: [59, 98],
 	voice: [36, 84]
 } as const satisfies Record<string, readonly [number, number]>;

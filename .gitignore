@@ -28,3 +28,6 @@ test-results
 # Content pipeline output that is rebuilt from committed sources
 /content/ingested
 /content/preview
+
+# Downloaded raw samples (scripts/samples.ts)
+/.cache
