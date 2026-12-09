@@ -29,22 +29,3 @@ export function isIOS(): boolean {
 		(navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)
 	);
 }
-
-const IOS_TIP_KEY = 'incipit.iosSoundTipSeen';
-
-/** The one-time "No sound? Turn off silent mode." tip. Moves to settings storage in M4. */
-export function shouldShowIOSTip(): boolean {
-	try {
-		return isIOS() && localStorage.getItem(IOS_TIP_KEY) !== '1';
-	} catch {
-		return false;
-	}
-}
-
-export function markIOSTipSeen(): void {
-	try {
-		localStorage.setItem(IOS_TIP_KEY, '1');
-	} catch {
-		// Private mode: the tip may show again next time, which is harmless.
-	}
-}

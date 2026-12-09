@@ -7,7 +7,8 @@
 	import { t } from '#lib/i18n/index.ts';
 	import { pwa, registerServiceWorker, applyUpdate, dismissOfflineReady } from '#lib/pwa.svelte.ts';
 	import { engine } from '#lib/audio/engine.svelte.ts';
-	import { markIOSTipSeen, shouldShowIOSTip } from '#lib/audio/unlock.ts';
+	import { isIOS } from '#lib/audio/unlock.ts';
+	import { loadSettings, saveSetting } from '#lib/store/settings.ts';
 	import TabBar from '#lib/ui/TabBar.svelte';
 	import type { LayoutProps } from './$types';
 
@@ -22,12 +23,18 @@
 
 	// One-time iOS tip, shown the first time sound plays (the ringer switch can silence Web Audio).
 	let iosTip = $state(false);
+	let iosTipChecked = false;
 	$effect(() => {
-		if (engine.state === 'playing' && shouldShowIOSTip()) iosTip = true;
+		if (engine.state !== 'playing' || iosTipChecked || !isIOS()) return;
+		iosTipChecked = true;
+		loadSettings().then(
+			(s) => (iosTip = !s.iosTipSeen),
+			() => (iosTip = true)
+		);
 	});
 	function dismissTip() {
 		iosTip = false;
-		markIOSTipSeen();
+		void saveSetting('iosTipSeen', true).catch(() => undefined);
 	}
 
 	$effect(() => {
