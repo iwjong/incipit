@@ -82,6 +82,18 @@ UI or routing. Do not report work as done if one of these fails.
 - e2e tests emulate the phone autoplay rule (context suspended until a tap); test Chromium
   would otherwise play without one.
 
+## Map, Library, Settings (M5)
+
+- Map fill levels come from `src/lib/srs/levels.ts`: heard (any answer), learned
+  (`SRS.learnedRepetitions` right in a row), mastered (right on a difficulty-3 excerpt).
+- `/library/[workId]` is prerendered from `entries()` in its `+page.ts`; link to it with
+  `resolve('/library/[workId]', { workId })`. Work facts render through `WorkFacts.svelte`,
+  shared with the card back.
+- Credits read `content/sources/sources.json` (`src/lib/content/sources.ts`) and
+  `static/samples/LICENSE.json`. Only shipped works are listed.
+- Label form controls with `for`/`id`: a wrapping `<label>` adds the selected option to the
+  accessible name.
+
 ## UI conventions
 
 - All visible strings go through `t()` in `src/lib/i18n`. A unit test fails on unused keys
