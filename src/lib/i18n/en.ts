@@ -20,7 +20,37 @@ export const en = {
 	'today.empty': 'No works yet. Content arrives with the pipeline milestone.',
 
 	'play.title': 'Session',
-	'play.placeholder': 'The listening session arrives in milestone M4.',
+	'play.placeholder':
+		'The listening session arrives in milestone M4. Until then this screen previews the audio engine on every excerpt.',
+	'play.position': 'Excerpt {n} of {total}',
+	'play.previous': 'Previous excerpt',
+	'play.next': 'Next excerpt',
+	'play.play': 'Play excerpt',
+	'play.stop': 'Stop',
+	'play.loading': 'Loading sound',
+	'play.roll': 'Notes of the excerpt, drawn as a piano roll',
+	'play.playedOn': 'Played on {instrument}',
+	'play.loadError': 'This excerpt could not be loaded.',
+
+	'voice.group': 'Voices',
+	'voice.name': 'Voice {n}',
+	'voice.on': 'On',
+	'voice.solo': 'Solo',
+	'voice.mute': 'Mute',
+
+	'instrument.harpsichord': 'Harpsichord',
+	'instrument.organ': 'Organ',
+	'instrument.piano': 'Piano',
+	'instrument.violin': 'Violin',
+	'instrument.cello': 'Cello',
+	'instrument.flute': 'Flute',
+	'instrument.voice': 'Voice part, played on organ as a substitute',
+
+	'audio.paused': 'Sound is paused.',
+	'audio.resume': 'Resume',
+	'audio.iosTip': 'No sound? Turn off silent mode.',
+	'audio.dismiss': 'Got it',
+	'audio.error': 'Sound could not start. Tap play to try again.',
 
 	'map.title': 'Catalog map',
 	'map.placeholder': 'The BWV map fills in as you learn. It arrives in milestone M5.',

@@ -6,6 +6,8 @@
 	import { APP_DESCRIPTION, THEME } from '#lib/config.ts';
 	import { t } from '#lib/i18n/index.ts';
 	import { pwa, registerServiceWorker, applyUpdate, dismissOfflineReady } from '#lib/pwa.svelte.ts';
+	import { engine } from '#lib/audio/engine.svelte.ts';
+	import { markIOSTipSeen, shouldShowIOSTip } from '#lib/audio/unlock.ts';
 	import TabBar from '#lib/ui/TabBar.svelte';
 	import type { LayoutProps } from './$types';
 
@@ -17,6 +19,16 @@
 	onMount(() => {
 		void registerServiceWorker();
 	});
+
+	// One-time iOS tip, shown the first time sound plays (the ringer switch can silence Web Audio).
+	let iosTip = $state(false);
+	$effect(() => {
+		if (engine.state === 'playing' && shouldShowIOSTip()) iosTip = true;
+	});
+	function dismissTip() {
+		iosTip = false;
+		markIOSTipSeen();
+	}
 
 	$effect(() => {
 		if (!pwa.offlineReady) return;
@@ -34,7 +46,13 @@
 	<meta name="theme-color" content={THEME.dark} media="(prefers-color-scheme: dark)" />
 </svelte:head>
 
-<!-- M3: the audio unlock banner and the one-time iOS silent-mode tip mount here. -->
+{#if engine.suspended}
+	<!-- The system suspended audio (call, other app). Resuming needs a tap. -->
+	<div class="banner" role="status">
+		<span>{t('audio.paused')}</span>
+		<button type="button" onclick={() => void engine.unlock()}>{t('audio.resume')}</button>
+	</div>
+{/if}
 
 {@render children()}
 
@@ -42,8 +60,13 @@
 	<TabBar />
 {/if}
 
-<div class="toast-region" role="status" aria-live="polite">
-	{#if pwa.needRefresh}
+<div class="toast-region" class:top={!showTabs} role="status" aria-live="polite">
+	{#if iosTip}
+		<div class="toast">
+			<span>{t('audio.iosTip')}</span>
+			<button type="button" onclick={dismissTip}>{t('audio.dismiss')}</button>
+		</div>
+	{:else if pwa.needRefresh}
 		<div class="toast">
 			<span>{t('update.ready')}</span>
 			<button type="button" onclick={applyUpdate}>{t('update.reload')}</button>
@@ -54,6 +77,31 @@
 </div>
 
 <style>
+	.banner {
+		position: sticky;
+		top: 0;
+		z-index: var(--z-sticky);
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: var(--space-3);
+		padding: calc(var(--safe-top) + var(--space-2)) var(--space-4) var(--space-2);
+		background: var(--accent-soft);
+		color: var(--text);
+		font-size: var(--text-sm);
+	}
+
+	.banner button {
+		min-height: var(--tap);
+		padding: 0 var(--space-4);
+		border: 0;
+		border-radius: var(--radius-pill);
+		background: var(--accent);
+		color: var(--on-accent);
+		font-weight: 600;
+		cursor: pointer;
+	}
+
 	.toast-region {
 		position: fixed;
 		inset: auto var(--space-4) calc(var(--tabbar-h) + var(--safe-bottom) + var(--space-3));
@@ -61,6 +109,11 @@
 		display: flex;
 		justify-content: center;
 		pointer-events: none;
+	}
+
+	/* Without the tab bar (the session), the bottom belongs to the play button: use the top. */
+	.toast-region.top {
+		inset: calc(var(--safe-top) + var(--space-3)) var(--space-4) auto;
 	}
 
 	.toast {
