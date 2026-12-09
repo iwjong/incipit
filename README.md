@@ -7,7 +7,8 @@ text and meaning of the piece. Cards that you miss come back sooner (spaced repe
 The app is a mobile-first PWA. It is free, has no accounts, ads or tracking, and works
 offline. Your progress stays in your browser (IndexedDB). You can export it to a JSON file.
 
-> Status: milestone M2 (excerpts). Audio and the game loop arrive in M3 and M4.
+> Status: milestone M3 (audio). The game loop arrives in M4. Until then the Session screen
+> previews the audio engine on every excerpt.
 
 ## Run it
 
@@ -28,6 +29,7 @@ npm run dev          # http://localhost:5173
 | `npm run preview:content` | Listen to excerpts and movements with per-voice solo and mute (localhost:4174).       |
 | `npm run prototype-diff`  | Compare the prototype's hand-typed themes with the sources.                           |
 | `npm run budget`          | Checks the first-load size against the 300 KB budget.                                 |
+| `npm run samples`         | Rebuilds `static/samples/` from the CC0 libraries (needs ffmpeg).                     |
 | `npm run icons`           | Renders the PWA PNG icons from `static/icons/*.svg`.                                  |
 
 To build for a sub-path the way GitHub Pages serves it:
