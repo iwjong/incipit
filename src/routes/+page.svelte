@@ -8,12 +8,15 @@
 	import { chooseWorks, dueWorks } from '#lib/srs/session.ts';
 	import { currentStreak, loadProgress } from '#lib/store/progress.ts';
 	import { loadSettings } from '#lib/store/settings.ts';
+	import type { WorkProgress } from '#lib/srs/session.ts';
+	import CatalogStrip from '#lib/ui/CatalogStrip.svelte';
 	import Icon from '#lib/ui/Icon.svelte';
 
 	let due = $state(0);
 	let fresh = $state(0);
 	let streak = $state(0);
 	let size = $state<number>(SESSION.cardsPerSession);
+	let progressMap = $state.raw<ReadonlyMap<string, WorkProgress>>(new Map());
 
 	onMount(() => {
 		void (async () => {
@@ -23,6 +26,7 @@
 				loadProgress(),
 				currentStreak(now)
 			]);
+			progressMap = progress;
 			due = dueWorks(sessionWorks, progress, now).length;
 			fresh = sessionWorks.filter((w) => !progress.has(w.id)).length;
 			streak = days;
@@ -67,8 +71,14 @@
 
 	<section class="map-preview" aria-labelledby="map-preview-title">
 		<h2 id="map-preview-title">{t('today.mapPreview')}</h2>
-		{#if fresh > 0}<p>{t('today.newLabel', { count: fresh })}</p>{/if}
-		<p class="muted">{t('today.mapSoon')}</p>
+		<CatalogStrip progress={progressMap} />
+		<div class="map-foot">
+			{#if fresh > 0}<p class="muted">{t('today.newLabel', { count: fresh })}</p>{/if}
+			<a class="map-link" href={resolve('/map')}>
+				{t('today.openMap')}
+				<Icon name="caret-right" size={16} />
+			</a>
+		</div>
 	</section>
 
 	<div class="cta">
@@ -156,6 +166,29 @@
 
 	.map-preview h2 {
 		font-size: var(--text-lg);
+	}
+
+	.map-foot {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: var(--space-3);
+	}
+
+	.map-foot p {
+		margin: 0;
+		font-size: var(--text-sm);
+	}
+
+	.map-link {
+		display: inline-flex;
+		align-items: center;
+		gap: var(--space-1);
+		min-height: var(--tap);
+		margin-left: auto;
+		color: var(--accent);
+		font-weight: 600;
+		text-decoration: none;
 	}
 
 	/* The one primary action sits low on the screen for one-handed use. */
