@@ -31,12 +31,16 @@
 
 	const active = new SvelteSet<string>();
 	const unsubscribe = engine.onNote((e) => {
-		if (!live) return;
 		if (e.voice < 0) active.clear();
+		else if (!live) return;
 		else if (e.on) active.add(noteKey(e.voice, e.index));
 		else active.delete(noteKey(e.voice, e.index));
 	});
 	onDestroy(unsubscribe);
+	// A roll that stops being the live one drops its highlights.
+	$effect(() => {
+		if (!live) active.clear();
+	});
 </script>
 
 <figure class="roll">
