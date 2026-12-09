@@ -39,7 +39,7 @@ jobs:
       # Excerpts and the report are generated and committed. A diff here means someone edited
       # them by hand or forgot to rerun the pipeline.
       - name: Generated content is committed and unedited
-        run: git diff --exit-code -- content/excerpts content/PIPELINE_REPORT.md
+        run: git diff --exit-code -- content/excerpts content/manifest.json content/PIPELINE_REPORT.md
 
       - name: Lint and type-check
         run: npm run lint && npm run check
