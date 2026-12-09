@@ -24,6 +24,7 @@
 		"validate": "node scripts/validate.ts",
 		"budget": "node scripts/budget.ts",
 		"icons": "node scripts/icons.ts",
+		"samples": "node scripts/samples.ts",
 		"test:unit": "vitest",
 		"test:e2e": "playwright test",
 		"test": "npm run test:unit -- --run && npm run test:e2e",
@@ -57,5 +58,8 @@
 	"license": "MIT",
 	"engines": {
 		"node": ">=24"
+	},
+	"dependencies": {
+		"tone": "^15.1.22"
 	}
 }

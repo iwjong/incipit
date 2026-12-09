@@ -15,6 +15,8 @@ export const INGESTED_DIR = join(CONTENT, 'ingested');
 export const EXCERPTS_DIR = join(CONTENT, 'excerpts');
 export const OPEN_QUESTIONS = join(CONTENT, 'OPEN_QUESTIONS.md');
 export const PIPELINE_REPORT = join(CONTENT, 'PIPELINE_REPORT.md');
+/** What the app ships: works and excerpts that passed validation. */
+export const MANIFEST = join(CONTENT, 'manifest.json');
 
 export function sha256(data: Uint8Array): string {
 	return createHash('sha256').update(data).digest('hex');

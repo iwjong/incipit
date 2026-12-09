@@ -23,6 +23,36 @@ const basePath = readBasePath();
 /** SPA fallback for routes that are not prerendered. GitHub Pages serves 404.html for unknown paths. */
 const FALLBACK = '404.html';
 
+/** Escape text for use inside a RegExp. */
+const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+/**
+ * Runtime caching for files that are not precached: samples (about 4 MB in all) and excerpt
+ * JSON are cached the first time they are used, so installing the app stays light. Both are
+ * immutable per URL. Patterns are RegExps because Workbox copies them into the service worker
+ * as source text, where a function's closure would be lost.
+ */
+const RUNTIME_CACHING = [
+	{
+		urlPattern: new RegExp(`^[^?#]*${escapeRe(basePath)}/samples/`),
+		handler: 'CacheFirst' as const,
+		options: {
+			cacheName: 'incipit-samples',
+			expiration: { maxEntries: 200 },
+			cacheableResponse: { statuses: [200] }
+		}
+	},
+	{
+		urlPattern: new RegExp(`^[^?#]*${escapeRe(basePath)}/_app/immutable/assets/[^?#]+[.]json$`),
+		handler: 'CacheFirst' as const,
+		options: {
+			cacheName: 'incipit-content',
+			expiration: { maxEntries: 500 },
+			cacheableResponse: { statuses: [200] }
+		}
+	}
+];
+
 export default defineConfig({
 	plugins: [
 		withPwa(
@@ -66,7 +96,8 @@ export default defineConfig({
 					]
 				},
 				generateSW: {
-					cleanupOutdatedCaches: true
+					cleanupOutdatedCaches: true,
+					runtimeCaching: RUNTIME_CACHING
 				},
 				kit: {
 					adapterFallback: FALLBACK,
