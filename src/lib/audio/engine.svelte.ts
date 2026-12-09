@@ -44,6 +44,7 @@ class AudioEngine {
 
 	#tone: ToneModule | null = null;
 	#unlocked = false;
+	#wired = false;
 	#buffers = new Map<string, Promise<Buffers>>();
 	#decoded = new Map<string, Buffers>();
 	#listeners = new Set<(e: NoteEvent) => void>();
@@ -62,10 +63,38 @@ class AudioEngine {
 		return this.#tone;
 	}
 
+	/**
+	 * Load Tone.js ahead of the first tap, so that `unlock()` inside the tap handler does not wait
+	 * on the network (Safari only lets audio start close to the gesture).
+	 */
+	async prepare(): Promise<void> {
+		await this.#loadTone();
+	}
+
+	/** Sound can start without a tap: a tap already unlocked the context and it is running. */
+	get unlocked(): boolean {
+		return this.#unlocked && this.#tone?.getContext().state === 'running';
+	}
+
+	/**
+	 * Try to start sound without a new tap (an earlier tap on this page may allow it). Resolves
+	 * false if the browser still waits for a tap; then call `unlock()` from one.
+	 */
+	async tryUnlock(ms = 400): Promise<boolean> {
+		await this.#loadTone();
+		if (this.unlocked) return true;
+		const started = this.unlock().then(
+			() => true,
+			() => false
+		);
+		return Promise.race([started, new Promise<boolean>((done) => setTimeout(done, ms, false))]);
+	}
+
 	/** Must run inside a user gesture (tap). Safe to call on every tap. */
 	async unlock(): Promise<void> {
 		const tone = await this.#loadTone();
-		if (!this.#unlocked) {
+		if (!this.#wired) {
+			this.#wired = true;
 			requestPlaybackSession();
 			document.addEventListener('visibilitychange', () => void this.#resume());
 			tone.getContext().on('statechange', () => {

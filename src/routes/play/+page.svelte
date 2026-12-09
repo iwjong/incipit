@@ -1,171 +1,429 @@
 <script lang="ts">
-	import { untrack } from 'svelte';
+	import { onMount, untrack } from 'svelte';
+	import { fly } from 'svelte/transition';
 	import { resolve } from '$app/paths';
 	import { engine } from '#lib/audio/engine.svelte.ts';
-	import { INSTRUMENTS } from '#lib/audio/instruments.ts';
-	import type { VoiceMode } from '#lib/audio/schedule.ts';
-	import { APP_NAME } from '#lib/config.ts';
-	import { excerptIds, loadExcerpt } from '#lib/content/loader.ts';
-	import type { Excerpt } from '#lib/content/types.ts';
+	import { APP_NAME, SWIPE_THRESHOLD_PX } from '#lib/config.ts';
+	import { loadExcerpt } from '#lib/content/loader.ts';
+	import type { Excerpt, InstrumentId } from '#lib/content/types.ts';
+	import { openingOf, sections, sessionWorks, workById } from '#lib/content/works.ts';
 	import { t } from '#lib/i18n/index.ts';
+	import { buildSession, type AnswerResult, type Card as SessionCard } from '#lib/srs/session.ts';
+	import { currentStreak, loadProgress, recordAnswer, recordSession } from '#lib/store/progress.ts';
+	import { loadSettings } from '#lib/store/settings.ts';
+	import AnswerSheet from '#lib/ui/AnswerSheet.svelte';
+	import Card from '#lib/ui/Card.svelte';
 	import Icon from '#lib/ui/Icon.svelte';
-	import PianoRoll from '#lib/ui/PianoRoll.svelte';
-	import PlayButton from '#lib/ui/PlayButton.svelte';
-	import VoiceControls from '#lib/ui/VoiceControls.svelte';
 
-	// M3 preview of the audio engine on every shipped excerpt. M4 replaces this with the session.
+	/*
+	 * The session as a deck of flash cards: each card plays its excerpt the moment it arrives
+	 * (no play button, no voice controls), the user names the work, the card turns over, and a
+	 * swipe brings the next card, which starts playing at once. Browsers allow sound only after a
+	 * tap; the swipe or "Next" tap that brings a card is that tap. The very first card needs one
+	 * only when the page was opened directly, without the tap on "Start session".
+	 */
+	let cards = $state<SessionCard[]>([]);
+	let status = $state<'loading' | 'ready' | 'empty' | 'done'>('loading');
 	let index = $state(0);
 	let excerpt = $state<Excerpt | null>(null);
-	let failed = $state(false);
-	let modes = $state<VoiceMode[]>([]);
+	let result = $state<AnswerResult | null>(null);
+	let needsTap = $state(false);
+	let loadError = $state(false);
 	let audioError = $state(false);
+	let correct = $state(0);
+	let streakDays = $state(0);
 
-	$effect(() => {
-		const id = excerptIds[index];
-		// Untracked: stop() reads engine.state, which must not re-run this effect.
-		untrack(() => engine.stop());
-		excerpt = null;
-		failed = false;
-		modes = [];
-		loadExcerpt(id).then(
-			(e) => {
-				if (excerptIds[index] === id) excerpt = e;
-			},
-			() => (failed = true)
-		);
-	});
-
-	$effect(() => () => untrack(() => engine.stop()));
-
-	const instrument = $derived(excerpt ? t(INSTRUMENTS[excerpt.instrument].label) : '');
-	const voiceModes = $derived(
-		excerpt ? Object.fromEntries(excerpt.voices.map((v, i) => [v.name, modes[i] ?? 'on'])) : {}
+	const card = $derived(cards[index]);
+	const work = $derived(card ? workById.get(card.workId) : undefined);
+	const sessionWork = $derived(sessionWorks.find((w) => w.id === card?.workId));
+	const opening = $derived(
+		card && card.excerpt.difficulty !== 1 ? openingOf(card.workId) : undefined
 	);
+	const last = $derived(index === cards.length - 1);
 
-	async function toggle() {
-		if (!excerpt) return;
-		if (engine.state !== 'idle') return engine.stop();
+	const reduceMotion =
+		typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+	const instrumentsOf = (e: Excerpt): InstrumentId[] => [
+		...new Set(e.voices.map((v) => v.instrument ?? e.instrument))
+	];
+
+	/** Fetch the excerpt and its samples ahead of time, so the next swipe plays at once. */
+	function preload(i: number) {
+		const c = cards[i];
+		if (!c) return;
+		loadExcerpt(c.excerpt.id)
+			.then((e) => engine.load(instrumentsOf(e)))
+			.catch(() => undefined);
+	}
+
+	async function play(e: Excerpt) {
 		audioError = false;
 		try {
-			await engine.play(excerpt, { voices: voiceModes });
+			await engine.play(e);
 		} catch (error) {
 			console.error(error);
 			audioError = true;
-			engine.stop();
+			untrack(() => engine.stop());
 		}
 	}
 
-	function setModes(next: VoiceMode[]) {
-		modes = next;
-		engine.setVoices(voiceModes);
+	/** Show card i and play it. Call from a tap or swipe so the browser lets sound start. */
+	async function show(i: number, autoplay: boolean) {
+		untrack(() => engine.stop());
+		index = i;
+		result = null;
+		excerpt = null;
+		loadError = false;
+		try {
+			const e = await loadExcerpt(cards[i].excerpt.id);
+			if (index !== i) return;
+			excerpt = e;
+			if (autoplay) void play(e);
+		} catch {
+			loadError = true;
+		}
+		preload(i + 1);
 	}
 
-	const step = (delta: number) => (index = (index + delta + excerptIds.length) % excerptIds.length);
+	onMount(() => {
+		void (async () => {
+			const [settings, progress] = await Promise.all([loadSettings(), loadProgress()]);
+			cards = buildSession(sessionWorks, sections, progress, settings, Date.now());
+			if (!cards.length) {
+				status = 'empty';
+				return;
+			}
+			status = 'ready';
+			const unlocked = await engine.tryUnlock();
+			needsTap = !unlocked;
+			await show(0, unlocked);
+		})();
+		return () => untrack(() => engine.stop());
+	});
+
+	function startListening() {
+		needsTap = false;
+		void engine.unlock();
+		if (excerpt) void play(excerpt);
+	}
+
+	async function answer(r: AnswerResult) {
+		result = r;
+		if (r.grade !== 'wrong') correct++;
+		try {
+			await recordAnswer(card.workId, card.excerpt.id, {
+				grade: r.grade,
+				difficulty: card.excerpt.difficulty,
+				typed: r.typed
+			});
+		} catch (error) {
+			console.error(error);
+		}
+	}
+
+	async function finish() {
+		untrack(() => engine.stop());
+		status = 'done';
+		try {
+			await recordSession(cards.length, correct);
+			streakDays = await currentStreak();
+		} catch (error) {
+			console.error(error);
+		}
+	}
+
+	function next() {
+		if (!result) return;
+		if (last) void finish();
+		else void show(index + 1, true);
+	}
+
+	async function hearOpening() {
+		if (!opening) return;
+		try {
+			await play(await loadExcerpt(opening));
+		} catch {
+			audioError = true;
+		}
+	}
+
+	// Swipe left on an answered card for the next one. touch-action: pan-y leaves vertical
+	// scrolling of the card back to the browser; a vertical pan cancels the gesture.
+	let dragX = $state(0);
+	let dragging = $state(false);
+	let startX = 0;
+
+	function down(event: PointerEvent) {
+		if (!result || event.button > 0) return;
+		const target = event.target as HTMLElement;
+		if (target.closest('button, a, input')) return;
+		startX = event.clientX;
+		dragging = true;
+	}
+
+	function move(event: PointerEvent) {
+		if (dragging) dragX = Math.min(0, event.clientX - startX);
+	}
+
+	function up() {
+		if (!dragging) return;
+		dragging = false;
+		const go = dragX < -SWIPE_THRESHOLD_PX;
+		dragX = 0;
+		if (go) next();
+	}
+
+	function cancel() {
+		dragging = false;
+		dragX = 0;
+	}
 </script>
 
 <svelte:head>
 	<title>{t('play.title')} · {APP_NAME}</title>
 </svelte:head>
 
-<main class="page stack">
-	<a class="close" href={resolve('/')} aria-label={t('nav.back')}>
-		<Icon name="x" />
-	</a>
-	<h1 class="page-title">{t('play.title')}</h1>
-	<p class="muted">{t('play.placeholder')}</p>
-
-	<div class="pager">
-		<button type="button" class="nav prev" aria-label={t('play.previous')} onclick={() => step(-1)}>
-			<Icon name="caret-right" />
-		</button>
-		<span class="num muted">{t('play.position', { n: index + 1, total: excerptIds.length })}</span>
-		<button type="button" class="nav" aria-label={t('play.next')} onclick={() => step(1)}>
-			<Icon name="caret-right" />
-		</button>
-	</div>
-
-	{#if failed}
-		<p role="alert">{t('play.loadError')}</p>
-	{:else if excerpt}
-		<PianoRoll {excerpt} {modes} />
-		<p class="muted small">{t('play.playedOn', { instrument })}</p>
-		{#if excerpt.voices.length > 1}
-			<VoiceControls count={excerpt.voices.length} {modes} onchange={setModes} />
+<main class="session">
+	<header class="top">
+		<a class="close" href={resolve('/')} aria-label={t('play.close')}>
+			<Icon name="x" />
+		</a>
+		{#if status === 'ready'}
+			<p class="count num">{t('play.progress', { n: index + 1, total: cards.length })}</p>
+			<div
+				class="meter"
+				role="progressbar"
+				aria-label={t('play.title')}
+				aria-valuemin={0}
+				aria-valuemax={cards.length}
+				aria-valuenow={index + (result ? 1 : 0)}
+			>
+				<span style:width="{((index + (result ? 1 : 0)) / cards.length) * 100}%"></span>
+			</div>
 		{/if}
-	{:else}
-		<div class="roll-placeholder" aria-hidden="true"></div>
+	</header>
+
+	{#if status === 'loading'}
+		<p class="muted center">{t('play.preparing')}</p>
+	{:else if status === 'empty'}
+		<p class="muted center">{t('play.empty')}</p>
+	{:else if status === 'done'}
+		<section class="summary" aria-labelledby="summary-title">
+			<h1 id="summary-title" class="page-title">{t('summary.title')}</h1>
+			<p class="big num">{t('summary.score', { correct, total: cards.length })}</p>
+			{#if streakDays > 0}
+				<p class="muted">
+					{streakDays === 1 ? t('summary.streakOne') : t('summary.streak', { days: streakDays })}
+				</p>
+			{/if}
+			<a class="btn-primary done" href={resolve('/')}>{t('summary.done')}</a>
+		</section>
+	{:else if card && work && sessionWork}
+		<h1 class="visually-hidden">{t('play.title')}</h1>
+		{#key index}
+			<div
+				class="stage"
+				class:dragging
+				role="group"
+				aria-label={t('play.progress', { n: index + 1, total: cards.length })}
+				style:--drag="{dragX}px"
+				onpointerdown={down}
+				onpointermove={move}
+				onpointerup={up}
+				onpointercancel={cancel}
+				in:fly={{ x: reduceMotion ? 0 : 48, duration: reduceMotion ? 0 : 260 }}
+			>
+				<Card
+					{work}
+					{excerpt}
+					{result}
+					chosenTitle={result ? (workById.get(result.chosenWorkId)?.title ?? '') : ''}
+					onopening={opening ? hearOpening : undefined}
+				/>
+			</div>
+		{/key}
+
+		<div class="lower">
+			{#if loadError}
+				<p role="alert">{t('play.loadError')}</p>
+			{/if}
+			{#if audioError}
+				<p role="alert" class="small">
+					{t('audio.error')}
+					<button type="button" class="link" onclick={() => excerpt && play(excerpt)}>
+						{t('audio.retry')}
+					</button>
+				</p>
+			{/if}
+			{#if result}
+				<button type="button" class="btn-primary" onclick={next}>
+					{last ? t('play.finish') : t('play.next')}
+					<Icon name="caret-right" size={20} />
+				</button>
+				<p class="muted small center">{t('play.swipeHint')}</p>
+			{:else}
+				{#key index}
+					<AnswerSheet {card} works={workById} {sessionWork} onanswer={answer} />
+				{/key}
+			{/if}
+		</div>
+
+		{#if needsTap}
+			<button type="button" class="tap" onclick={startListening}>
+				<span class="tap-icon"><Icon name="play" size={28} /></span>
+				<span class="tap-title">{t('play.tapToStart')}</span>
+				<span class="muted small">{t('play.tapToStartHint')}</span>
+			</button>
+		{/if}
 	{/if}
-
-	<div class="primary">
-		{#if audioError}
-			<p role="alert" class="small">{t('audio.error')}</p>
-		{/if}
-		<PlayButton
-			playing={engine.state === 'playing'}
-			loading={engine.state === 'loading'}
-			onclick={toggle}
-		/>
-	</div>
 </main>
 
 <style>
-	.stack {
+	.session {
+		display: flex;
+		flex-direction: column;
+		gap: var(--space-4);
+		width: 100%;
+		max-width: var(--content-max);
+		height: 100dvh;
+		margin: 0 auto;
+		padding: calc(var(--safe-top) + var(--space-2)) var(--space-4)
+			calc(var(--safe-bottom) + var(--space-4));
+		overflow: hidden;
+	}
+
+	.top {
 		display: grid;
-		gap: var(--space-3);
-		align-content: start;
-		min-height: 100dvh;
-		padding-bottom: calc(var(--safe-bottom) + var(--space-8));
+		grid-template-columns: var(--tap) 1fr;
+		grid-template-rows: auto auto;
+		align-items: center;
+		column-gap: var(--space-2);
 	}
 
 	.close {
+		grid-row: 1 / 3;
 		display: grid;
 		place-items: center;
-		justify-self: end;
 		width: var(--tap);
 		height: var(--tap);
-		margin-right: calc(var(--space-2) * -1);
+		margin-left: calc(var(--space-2) * -1);
 		border-radius: var(--radius-pill);
 		color: var(--text-muted);
 	}
 
-	.pager {
-		display: flex;
-		align-items: center;
-		justify-content: space-between;
+	.count {
+		margin: 0;
+		color: var(--text-muted);
+		font-size: var(--text-sm);
 	}
 
-	.nav {
-		display: grid;
-		place-items: center;
-		width: var(--tap);
-		height: var(--tap);
-		border: 1px solid var(--line-control);
+	.meter {
+		height: 4px;
 		border-radius: var(--radius-pill);
-		background: none;
-		color: var(--text);
-		cursor: pointer;
+		background: var(--surface-sunken);
+		overflow: hidden;
 	}
 
-	.prev :global(svg) {
-		transform: scaleX(-1);
+	.meter span {
+		display: block;
+		height: 100%;
+		border-radius: inherit;
+		background: var(--accent);
+		transition: width var(--dur-base) var(--ease-out);
+	}
+
+	.stage {
+		display: grid;
+		flex: 1 1 0;
+		min-height: 160px;
+		touch-action: pan-y;
+		transform: translateX(var(--drag, 0)) rotate(calc(var(--drag, 0px) / 40px * 1deg));
+		transition: transform var(--dur-base) var(--ease-out);
+	}
+
+	.stage.dragging {
+		transition: none;
+	}
+
+	.lower {
+		display: grid;
+		gap: var(--space-2);
+	}
+
+	.lower .btn-primary {
+		width: 100%;
+	}
+
+	.center {
+		text-align: center;
 	}
 
 	.small {
 		font-size: var(--text-sm);
 	}
 
-	.roll-placeholder {
-		height: clamp(150px, 34vh, 240px);
-		border-radius: var(--radius-surface);
-		background: var(--surface-sunken);
+	.link {
+		min-height: var(--tap);
+		padding: 0 var(--space-2);
+		border: 0;
+		background: none;
+		color: var(--accent);
+		font: inherit;
+		font-weight: 600;
+		text-decoration: underline;
+		cursor: pointer;
 	}
 
-	/* The primary action sits low on the screen, in thumb reach. */
-	.primary {
+	/* Only when the page was opened without a tap: one tap starts sound for the session. */
+	.tap {
+		position: fixed;
+		inset: 0;
+		z-index: var(--z-sheet);
 		display: grid;
+		place-content: center;
 		justify-items: center;
+		gap: var(--space-2);
+		padding: var(--space-6);
+		border: 0;
+		background: color-mix(in srgb, var(--bg) 88%, transparent);
+		backdrop-filter: blur(6px);
+		color: var(--text);
+		font: inherit;
+		text-align: center;
+		cursor: pointer;
+	}
+
+	.tap-icon {
+		display: grid;
+		place-items: center;
+		width: 72px;
+		height: 72px;
+		margin-bottom: var(--space-2);
+		border-radius: var(--radius-pill);
+		background: var(--accent);
+		color: var(--on-accent);
+	}
+
+	.tap-title {
+		font-family: var(--font-serif);
+		font-size: var(--text-xl);
+	}
+
+	.summary {
+		display: grid;
+		align-content: center;
 		gap: var(--space-3);
-		margin-top: auto;
-		padding-top: var(--space-4);
+		flex: 1;
+	}
+
+	.big {
+		margin: 0;
+		font-family: var(--font-serif);
+		font-size: var(--text-xl);
+	}
+
+	.done {
+		margin-top: var(--space-6);
 	}
 </style>
