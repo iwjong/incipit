@@ -17,7 +17,7 @@ export const en = {
 	'today.streakLabel': 'Streak',
 	'today.newLabel': '{count} new works waiting',
 	'today.mapPreview': 'Catalog progress',
-	'today.mapSoon': 'The catalog map arrives in milestone M5.',
+	'today.openMap': 'Open the map',
 
 	'play.title': 'Session',
 	'play.progress': 'Card {n} of {total}',
@@ -93,13 +93,56 @@ export const en = {
 	'audio.retry': 'Try again',
 
 	'map.title': 'Catalog map',
-	'map.placeholder': 'The BWV map fills in as you learn. It arrives in milestone M5.',
+	'map.intro':
+		'The BWV catalog, section by section. Each square is a work in the app; it fills in as you learn it. Tap one to open it in the Library.',
+	'map.range': 'BWV {from} to {to}',
+	'map.rangeSeries': 'BWV {series} {from} to {to}',
+	'map.counts': '{learned} of {total} learned',
+	'map.noWorks': 'No works from this section in the app yet.',
+	'map.cell': 'BWV {number}, {title}: {level}',
+	'map.legend': 'What the fills mean',
+	'map.level0': 'Not heard yet',
+	'map.level1': 'Heard',
+	'map.level2': 'Learned',
+	'map.level3': 'Mastered',
+	'map.summary':
+		'Catalog progress: {heard} heard, {learned} learned, {mastered} mastered, of {total} works',
 
 	'library.title': 'Library',
-	'library.placeholder': 'Browse every work and its excerpts. Arrives in milestone M5.',
+	'library.search': 'Search by title or number',
+	'library.section': 'Section',
+	'library.key': 'Key',
+	'library.all': 'All',
+	'library.count': '{count} works',
+	'library.none': 'No works match.',
+	'library.excerpts': 'Excerpts',
+	'library.difficulty': 'Level {n}',
+	'library.sources': 'Sources',
+	'library.sourceLine': '{origin}, edited by {editor}, {license}.',
+	'library.edition': 'Edition: {edition}.',
+	'library.editorUnknown': 'an unnamed editor',
+	'library.facts': 'Facts from',
+
+	'role.opening': 'Opening',
+	'role.fugueEntry': 'Fugue entry',
+	'role.theme': 'Theme returns',
+	'role.sectionStart': 'Section start',
+	'role.climax': 'Climax',
+	'role.other': 'Passage',
 
 	'settings.title': 'Settings',
-	'settings.placeholder': 'Sound check, session size and credits arrive in milestone M5.',
+	'settings.sound': 'Sound check',
+	'settings.soundBody':
+		'Play a test tone on each instrument. The first tap loads its samples, so it can take a moment.',
+	'settings.test': 'Test',
+	'settings.testInstrument': 'Test {instrument}',
+	'settings.playing': 'Playing',
+	'settings.session': 'Sessions',
+	'settings.cardsPerSession': 'Cards per session',
+	'settings.newPerSession': 'New works per session',
+	'settings.credits': 'Credits and licenses',
+	'settings.aboutPrivacy':
+		'Incipit is free and has no accounts, ads, tracking or analytics. Your progress never leaves this device unless you export it.',
 	'settings.progress': 'Your progress',
 	'settings.progressBody':
 		'Progress is stored only on this device. Export it to a file to keep a copy or move it to another device.',
@@ -114,6 +157,21 @@ export const en = {
 	'settings.about': 'About',
 	'settings.aboutBody':
 		'Excerpts are played by computer from public-domain and openly licensed editions. The content has not yet been reviewed by a musician.',
+
+	'credits.title': 'Credits and licenses',
+	'credits.licenses': 'Licenses',
+	'credits.code': 'App code: MIT License.',
+	'credits.data':
+		'Excerpt note data is made from the score sources below. Because some of them are CC BY-SA, the excerpt data is published under CC BY-SA.',
+	'credits.samplesLicense': 'Instrument samples: CC0 (public domain dedication).',
+	'credits.writing':
+		'Descriptions and translations in the app are original writing. Facts name their sources on each work page.',
+	'credits.scores': 'Scores',
+	'credits.scoresBody':
+		'Every excerpt is read from these LilyPond editions by the Mutopia Project and its volunteer editors.',
+	'credits.samples': 'Instrument samples',
+	'credits.commit': 'source at {commit}',
+	'credits.software': 'Software',
 
 	'update.ready': 'A new version is ready.',
 	'update.reload': 'Reload',
