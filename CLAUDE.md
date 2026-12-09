@@ -68,6 +68,20 @@ UI or routing. Do not report work as done if one of these fails.
   Every instrument range in config stays within 6 semitones of a sample (unit-tested).
 - Workbox `runtimeCaching` patterns must be RegExps: functions lose their closures in the SW.
 
+## Game loop (M4)
+
+- The session is a flash-card deck (owner's decision, overrides the brief's play button): a card
+  plays its excerpt the moment it appears; no play button, replay or voice controls on the front.
+  A swipe left (or "Next card") brings the next card, and that tap/swipe is the gesture that lets
+  sound start. Only a page opened directly shows a one-time "Tap to start listening" overlay.
+- Pure logic, unit-tested: `src/lib/srs/scheduler.ts` (SM-2 behind a `Scheduler` interface),
+  `session.ts` (session mix, excerpt by level, answer options), `streak.ts`.
+- IndexedDB through Dexie in `src/lib/store/`. Open it lazily (`db()`): pages are prerendered.
+  Never store a `$state` proxy (structured clone fails): use `$state.raw` or plain objects.
+- Backup files are checked by hand in `backup.ts` so Zod stays out of the app bundle.
+- e2e tests emulate the phone autoplay rule (context suspended until a tap); test Chromium
+  would otherwise play without one.
+
 ## UI conventions
 
 - All visible strings go through `t()` in `src/lib/i18n`. A unit test fails on unused keys

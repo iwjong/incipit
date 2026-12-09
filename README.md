@@ -7,8 +7,9 @@ text and meaning of the piece. Cards that you miss come back sooner (spaced repe
 The app is a mobile-first PWA. It is free, has no accounts, ads or tracking, and works
 offline. Your progress stays in your browser (IndexedDB). You can export it to a JSON file.
 
-> Status: milestone M3 (audio). The game loop arrives in M4. Until then the Session screen
-> previews the audio engine on every excerpt.
+> Status: milestone M4 (game loop). A session is a deck of flash cards: each card plays its
+> excerpt as soon as it appears, you name the work and its number, the card turns over, and a
+> swipe brings the next card. Map, Library and the rest of Settings arrive in M5.
 
 ## Run it
 
