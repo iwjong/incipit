@@ -11,6 +11,7 @@
 	import type { WorkProgress } from '#lib/srs/session.ts';
 	import CatalogStrip from '#lib/ui/CatalogStrip.svelte';
 	import Icon from '#lib/ui/Icon.svelte';
+	import ThemeToggle from '#lib/ui/ThemeToggle.svelte';
 
 	let due = $state(0);
 	let fresh = $state(0);
@@ -51,6 +52,7 @@
 <main class="page today">
 	<header class="page-head">
 		<h1>{APP_NAME}</h1>
+		<ThemeToggle />
 		<a class="btn-icon" href={resolve('/settings')} aria-label={t('nav.settings')}>
 			<Icon name="gear-six" />
 		</a>

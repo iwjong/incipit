@@ -10,6 +10,7 @@
 	import { exportBackup, importBackup } from '#lib/store/progress.ts';
 	import { DEFAULT_SETTINGS, loadSettings, saveSetting } from '#lib/store/settings.ts';
 	import Icon from '#lib/ui/Icon.svelte';
+	import ThemeToggle from '#lib/ui/ThemeToggle.svelte';
 
 	// Raw: a deep $state proxy cannot be stored in IndexedDB (structured clone).
 	let pending = $state.raw<Backup | null>(null);
@@ -109,6 +110,7 @@
 			<Icon name="arrow-left" />
 		</a>
 		<h1>{t('settings.title')}</h1>
+		<ThemeToggle />
 	</header>
 
 	<section class="section" aria-labelledby="sound-title">
