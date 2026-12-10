@@ -12,16 +12,16 @@
  *   --line    ink at 45 % on paper. Dividers between rows, section rules, frames.
  *   --text    borders of things you can press or type into.
  *
- * TYPE: one family, two weights (400, 700), four sizes.
- *   --text-sm       14  labels, captions, tab bar            1.35  tracking 0
- *   --text-base     17  ALL titles, headings, body, buttons  1.4   tracking 0
+ * TYPE: one family, two weights (400, 700), three sizes.
+ *   --text-base     14  ALL titles, headings, labels, body, buttons   1.6   tracking 0
  *                       (a title is the same size as body, in bold)
- *   --text-lg       28  the quiz itself: verdict, work title, number choices   1.1  -0.02em
- *   --text-display  64 to 96  BWV numbers and scores         0.9   -0.04em
+ *   --text-lg       28  the quiz itself: verdict, work title, number choices   1.2  -0.02em
+ *   --text-display  48 to 80  BWV numbers and scores         1     -0.04em
+ *   A work number is always written "BWV 1004", on one line, in one size.
  *   Size goes to what the user came to learn or to check, never to navigation or the app name.
  *
  * SHAPE: 2 px corners on everything. No pills, no shadows.
- * SPACE: 4 px grid. 12 inside a group, 24 between groups, 40 before a section rule.
+ * SPACE: 4 px grid. 16 between paragraphs and inside a group, 40 before a section rule.
  *
  * Contrast (WCAG 2.2, measured): ink on paper 4.6:1, paper on ink 4.6:1, white on red 4.9:1,
  * white on paper 4.3:1 (non-text only). Text never sits on --fill (3.7:1).
@@ -57,18 +57,18 @@
 	/* Type */
 	--font-sans: 'Schibsted Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif;
 
-	--text-sm: 0.875rem; /* 14 */
-	--text-base: 1.0625rem; /* 17 */
+	--text-base: 0.875rem; /* 14 */
+	--text-sm: var(--text-base); /* labels are the same size as body */
 	--text-lg: 1.75rem; /* 28 */
-	--text-display: clamp(4rem, 22vw, 6rem); /* 64 to 96 */
+	--text-display: clamp(3rem, 14vw, 5rem); /* 48 to 80 */
 
 	--weight-regular: 400;
 	--weight-bold: 700;
 
-	--leading-display: 0.9;
-	--leading-tight: 1.1;
-	--leading-small: 1.35;
-	--leading-body: 1.4;
+	--leading-display: 1;
+	--leading-tight: 1.2;
+	--leading-small: 1.6;
+	--leading-body: 1.6;
 	--tracking-display: -0.04em;
 	--tracking-heading: -0.02em;
 
@@ -273,7 +273,7 @@ strong {
 
 .stack {
 	display: grid;
-	gap: var(--space-3);
+	gap: var(--space-4);
 	align-content: start;
 }
 
@@ -301,7 +301,7 @@ strong {
 /* A section opens with a rule and a heading. */
 .section {
 	display: grid;
-	gap: var(--space-3);
+	gap: var(--space-4);
 	align-content: start;
 	margin-top: var(--space-10);
 	padding-top: var(--space-3);
@@ -329,12 +329,10 @@ strong {
 
 .list {
 	display: grid;
-	gap: var(--space-2);
+	gap: var(--space-3);
 	margin: 0;
 	padding: 0;
 	list-style: none;
-	font-size: var(--text-sm);
-	line-height: var(--leading-small);
 	overflow-wrap: anywhere;
 }
 

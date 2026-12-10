@@ -95,7 +95,7 @@
 				{@const level = mapLevel(progress.get(w.id))}
 				<li>
 					<a class="row work" href={resolve('/library/[workId]', { workId: w.id })}>
-						<span class="quiz num">{w.number}</span>
+						<span class="quiz num">BWV {w.number}</span>
 						<span class="text">
 							<span class="title">{w.title}</span>
 							<span class="label">
@@ -131,14 +131,12 @@
 		margin-top: var(--space-3);
 	}
 
-	/* One work per row: the number at quiz size, then its name, then how well it is known. */
+	/* One work per row: "BWV n" at quiz size, then its name, then how well it is known. */
 	.work {
 		display: grid;
-		grid-template-columns: minmax(4.75rem, auto) 1fr;
-		align-items: baseline;
-		gap: var(--space-1) var(--space-3);
+		gap: var(--space-2);
 		min-height: 64px;
-		padding: var(--space-3) 0;
+		padding: var(--space-4) 0;
 	}
 
 	.text {
@@ -156,7 +154,6 @@
 		display: inline-flex;
 		align-items: center;
 		gap: var(--space-2);
-		grid-column: 2;
 	}
 
 	.swatch {

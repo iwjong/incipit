@@ -16,7 +16,7 @@
 </script>
 
 <div class="facts-root">
-	<p class="number display"><span class="label">BWV</span> {work.number}</p>
+	<p class="number display">BWV {work.number}</p>
 	<svelte:element this={titleTag} class="quiz">{work.title}</svelte:element>
 	{#if work.collection}<p>{work.collection}</p>{/if}
 	{#each work.altNumbers ?? [] as alt (alt.number)}
@@ -91,17 +91,12 @@
 	.facts-root {
 		display: grid;
 		align-content: start;
-		gap: var(--space-2);
+		gap: var(--space-3);
 	}
 
 	/* The number is what the app teaches: nothing on the screen is larger. */
 	.number {
-		display: grid;
-		gap: var(--space-2);
-	}
-
-	.number .label {
-		letter-spacing: 0;
+		max-width: none;
 	}
 
 	/* Facts as a two-column table of label over value, ruled like the rest of the app. */
@@ -116,7 +111,7 @@
 
 	section {
 		display: grid;
-		gap: var(--space-1);
+		gap: var(--space-2);
 		margin-top: var(--space-3);
 	}
 

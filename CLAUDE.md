@@ -104,8 +104,9 @@ UI or routing. Do not report work as done if one of these fails.
   and the focus ring. Every button, the primary one too, is an empty frame in ink that fills with
   ink when hovered or pressed. Selected or pressed = ink and paper swapped. Lines are 1 px: `--line` for dividers,
   `--text` for control borders. Type: Schibsted Grotesk (self-hosted, no italic), weights 400 and
-  700, four sizes. Every title, heading and body text is `--text-base` (titles in bold); `.quiz`
-  (28) is for quiz content and `.display` (64 to 96) for BWV numbers and scores. Do not size up
+  700, three sizes. Every title, heading, label and body text is `--text-base` (14 px, line height
+  1.6; titles in bold); `.quiz` (28) is for quiz content and `.display` (48 to 80) for BWV numbers
+  and scores. A work number is always written "BWV 1004" on one line in one size. Do not size up
   navigation or the app name. 2 px corners, no pills, no shadows. Fields have a `.label` above
   them and no placeholder. Use the shared classes (`.page-head`, `.section`, `.rows`/`.row`,
   `.btn`, `.btn-primary`, `.btn-icon`, `.field`, `.field-group`, `.label`, `.small`, `.surface`,
