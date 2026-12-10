@@ -13,6 +13,27 @@ from this machine and from a separate fetch. Every item below should be checked 
 - `bwv-0772` **year**: no date in the Mutopia record or the BWV list.
 - `bwv-0846` **year**: no date in the Mutopia record or the BWV list.
 - `bwv-1007` **year**: no date in the Mutopia record or the BWV list.
+- `bwv-0582` **year**: no date in the Mutopia record or the BWV list.
+- `bwv-0773` **year**: no date in the Mutopia record or the BWV list.
+- `bwv-0774` **year**: no date in the Mutopia record or the BWV list.
+- `bwv-0775` **year**: no date in the Mutopia record or the BWV list.
+- `bwv-0787` **year**: no date in the Mutopia record or the BWV list.
+- `bwv-0847` **year**: no date in the Mutopia record or the BWV list.
+- `bwv-0848` **year**: no date in the Mutopia record or the BWV list.
+- `bwv-1008` **year**: no date in the Mutopia record or the BWV list.
+- `bwv-1010` **year**: no date in the Mutopia record or the BWV list.
+- `bwv-1011` **year**: no date in the Mutopia record or the BWV list.
+- `bwv-1012` **year**: no date in the Mutopia record or the BWV list.
+- `bwv-0816` **year**: Mutopia gives 1722, unchecked against a second source.
+- `bwv-0825` **year**: Mutopia gives 1731, the year of the print, unchecked against a second source.
+- `bwv-0903` **year**: Mutopia gives 1730, unchecked against a second source.
+- `bwv-0971` **year**: no date in the Mutopia record or the BWV list.
+- `bwv-1009` **year**: the Mutopia date field reads "18th Century", which is not a year.
+- `bwv-1013` **year**: Mutopia gives 1722-1723, which is a range, not a year.
+- `bwv-1001` and `bwv-1005`: the app has only one movement of each (Presto; Allegro assai).
+  BWV 1001 Adagio, Fuga and Siciliano each have one note below the violin range in the Mutopia MIDI
+  (D#3, D#3, F3). The BWV 1005 Adagio and Fuga fail the key check when they open the work. Is there
+  a better source for these movements?
 - `bwv-1079` **scoring**: mixed scoring across the collection; needs a source per movement.
 - `bwv-1080` **year**: the Mutopia date field reads "?-1750", which is not a year.
 - `bwv-1080` **scoring**: no instrument named in the sources we have.
@@ -38,7 +59,8 @@ from this machine and from a separate fetch. Every item below should be checked 
 
 ## Content not written yet (M6)
 
-- `whyItMatters` and `listenFor` are empty for every work. Validation warns until they exist.
+- `whyItMatters` and `listenFor` are written for all 31 works (2026-12-09), from the Wikipedia
+  articles and the note data named in each work's `factSources`. No musician has reviewed them.
 
 ## Works without a usable source
 

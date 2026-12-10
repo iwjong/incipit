@@ -1,0 +1,40 @@
+{
+	"id": "bwv-0903",
+	"catalog": "BWV",
+	"number": "903",
+	"numberEdition": "BWV2a",
+	"title": "Chromatic Fantasia and Fugue in D minor",
+	"movements": ["Fantasia", "Fugue"],
+	"key": "D minor",
+	"scoring": "Keyboard",
+	"section": "Keyboard",
+	"whyItMatters": "The work is a fantasia followed by a fugue in three voices. It is often dated to Bach's years in Köthen (1717 to 1723) and was probably revised after he moved to Leipzig. The fantasia survives in three versions. Early writers on Bach admired the piece, and it was prominent in the Bach playing of the nineteenth century.",
+	"listenFor": "The Fantasia opens with one fast line that runs up the scale from D to the D above. The Fugue is in 3/4: its subject begins alone and climbs by half steps, A, B-flat, B, C, and a second voice enters in bar 9.",
+	"factSources": [
+		{
+			"fields": ["title", "key"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 903",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements"],
+			"source": "Mutopia Project record Mutopia-2008/12/10-1603 and 1 more for this work (movement headings or titles; only the movements the app has are listed)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1603"
+		},
+		{
+			"fields": ["scoring"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis: BWV 772-994 is the chapter Werke für Klavier (keyboard compositions)",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#History"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Chromatic Fantasia and Fugue, BWV 903\", read on 2026-12-09",
+			"url": "https://en.wikipedia.org/wiki/Chromatic_Fantasia_and_Fugue"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (see the Mutopia record above): meter, upbeat, order of the voice entries and the opening notes, read from the ingested data on 2026-12-09; form of the movements from the Wikipedia article above",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1603"
+		}
+	]
+}

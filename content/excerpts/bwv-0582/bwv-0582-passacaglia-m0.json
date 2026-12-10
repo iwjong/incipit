@@ -1,0 +1,152 @@
+{
+	"id": "bwv-0582-passacaglia-m0",
+	"workId": "bwv-0582",
+	"movement": "Passacaglia",
+	"measures": [
+		0,
+		3
+	],
+	"role": "opening",
+	"difficulty": 1,
+	"tempoBpm": 72,
+	"timeSig": [
+		3,
+		4
+	],
+	"keyAtStart": "C minor",
+	"durationSec": 7.5,
+	"instrument": "organ",
+	"voices": [
+		{
+			"name": "Part 4 2",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 48,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 2,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 1,
+					"midi": 51,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 2,
+					"midi": 53,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 1,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 7,
+					"d": 2,
+					"midi": 56,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "Part 5 2",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 36,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 2,
+					"midi": 43,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 1,
+					"midi": 39,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 2,
+					"midi": 41,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 1,
+					"midi": 43,
+					"v": 1
+				},
+				{
+					"t": 7,
+					"d": 2,
+					"midi": 44,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "Part 6 2",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 60,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 2,
+					"midi": 67,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 1,
+					"midi": 63,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 2,
+					"midi": 65,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 1,
+					"midi": 67,
+					"v": 1
+				},
+				{
+					"t": 7,
+					"d": 2,
+					"midi": 68,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV582/bwv582/bwv582.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=741",
+		"license": "Public Domain",
+		"editor": "Urs Metzger"
+	},
+	"score": 4.65
+}

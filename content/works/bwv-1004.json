@@ -1,0 +1,42 @@
+{
+	"id": "bwv-1004",
+	"catalog": "BWV",
+	"number": "1004",
+	"numberEdition": "BWV2a",
+	"title": "Partita No. 2 in D minor",
+	"collection": "Sonatas and Partitas for Solo Violin",
+	"movements": ["Allemande", "Courante", "Sarabanda", "Giga", "Chaconne"],
+	"key": "D minor",
+	"year": "1720",
+	"scoring": "Solo violin",
+	"section": "Chamber music",
+	"whyItMatters": "Bach finished the six works for violin alone by 1720 and called them six solos for violin without bass. They were printed only in 1802 and were little played until the violinist Joseph Joachim took them up. Three are sonatas in four movements and three are partitas made of dances. The last movement of this partita, the Chaconne, is a set of variations that lasts about as long as the four dances before it together.",
+	"listenFor": "The Allemande starts on a short upbeat and is mostly a single line. The first four movements are dances; the Chaconne comes last.",
+	"factSources": [
+		{
+			"fields": ["title", "collection", "key"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 1004",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements", "scoring", "year"],
+			"source": "Mutopia Project record Mutopia-2010/02/03-1423 and 4 more for this work (movement headings or titles, instrumentation field, date field; only the movements the app has are listed)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1423"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Sonatas and Partitas for Solo Violin (Bach)\", read on 2026-12-09",
+			"url": "https://en.wikipedia.org/wiki/Sonatas_and_Partitas_for_Solo_Violin_(Bach)"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Partita for Violin No. 2 (Bach)\", read on 2026-12-09",
+			"url": "https://en.wikipedia.org/wiki/Partita_for_Violin_No._2_(Bach)"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (see the Mutopia record above): meter, upbeat, order of the voice entries and the opening notes, read from the ingested data on 2026-12-09; form of the movements from the Wikipedia article above",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1423"
+		}
+	]
+}

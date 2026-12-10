@@ -14,25 +14,19 @@
 
 	// One question, three choices, one tap. The card turns over at once.
 	function choose(id: string) {
-		onanswer({ grade: gradeOf(card, id), kind: card.kind, chosenWorkId: id });
+		onanswer({ grade: gradeOf(card, id), chosenWorkId: id });
 	}
 </script>
 
 <section class="sheet" aria-labelledby="{uid}-q">
-	<h2 id="{uid}-q">
-		{card.kind === 'number' ? t('answer.whichNumber') : t('answer.whichWork')}
-	</h2>
+	<h2 id="{uid}-q">{t('answer.whichWork')}</h2>
 	<ul class="options" role="list">
 		{#each card.options as id (id)}
 			{@const w = works.get(id)!}
 			<li>
 				<button type="button" class="option" onclick={() => choose(id)}>
-					{#if card.kind === 'number'}
-						<span class="quiz num">BWV {w.number}</span>
-					{:else}
-						<span class="title">{w.title}</span>
-						{#if w.collection}<span>{w.collection}</span>{/if}
-					{/if}
+					<span class="quiz num">BWV {w.number}</span>
+					<span>{w.title}</span>
 				</button>
 			</li>
 		{/each}
@@ -40,14 +34,24 @@
 </section>
 
 <style>
+	/* The sheet takes all the room under the card; the three choices share it equally. */
 	.sheet {
 		display: grid;
-		gap: var(--space-4);
+		grid-template-rows: auto 1fr;
+		gap: var(--space-3);
+		height: 100%;
+		min-height: 0;
+	}
+
+	h2 {
+		text-align: center;
 	}
 
 	/* The choices are rows of one ruled table. A pressed row turns to ink. */
 	.options {
 		display: grid;
+		grid-auto-rows: 1fr;
+		min-height: 0;
 		margin: 0;
 		padding: 0;
 		list-style: none;
@@ -59,14 +63,17 @@
 	.option {
 		display: grid;
 		align-content: center;
+		justify-items: center;
+		gap: var(--space-1);
 		width: 100%;
+		height: 100%;
 		min-height: 64px;
 		padding: var(--space-2) var(--space-3);
 		border: 0;
 		border-bottom: 1px solid var(--line);
 		background: transparent;
 		color: var(--text);
-		text-align: left;
+		text-align: center;
 		cursor: pointer;
 	}
 
@@ -84,9 +91,5 @@
 
 	.option:focus-visible {
 		outline-offset: -2px;
-	}
-
-	.title {
-		font-weight: var(--weight-bold);
 	}
 </style>

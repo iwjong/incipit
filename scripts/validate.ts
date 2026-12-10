@@ -272,10 +272,10 @@ async function main() {
 			: first.voices.flatMap((v) => v.notes.filter((n) => n.t < end));
 		const check = checkKey(notes, work.key);
 		keyChecks.set(workId, check);
-		if (!check.pass)
-			exclude(workId, [
-				`key check: ${opening ? `the opening excerpt ${opening.id}` : `the opening of ${first.movement}`} reads as ${check.found} (r ${check.best.toFixed(2)}); stated ${check.stated} ranks ${check.rank} (r ${check.r.toFixed(2)})`
-			]);
+		const failure = `key check: ${opening ? `the opening excerpt ${opening.id}` : `the opening of ${first.movement}`} reads as ${check.found} (r ${check.best.toFixed(2)}); stated ${check.stated} ranks ${check.rank} (r ${check.r.toFixed(2)})`;
+		if (!check.pass && work.keyCheckWaiver)
+			warnings.push(`${workId}: ${failure}. Waived by the owner: ${work.keyCheckWaiver}`);
+		else if (!check.pass) exclude(workId, [failure]);
 	}
 
 	await writeText(
@@ -342,7 +342,7 @@ function report(r: {
 		const tempo = [...new Set(list.map((m) => m.tempo.source))].join(', ') || '-';
 		const kc = r.keyChecks.get(work.id);
 		const key = kc
-			? `${kc.pass ? 'pass' : 'FAIL'}: ${kc.stated} rank ${kc.rank}, best ${kc.found}`
+			? `${kc.pass ? 'pass' : work.keyCheckWaiver ? 'waived' : 'FAIL'}: ${kc.stated} rank ${kc.rank}, best ${kc.found}`
 			: 'no stated key';
 		const status = !list.length ? 'no source' : r.excluded.has(work.id) ? 'excluded' : 'pass';
 		lines.push(
@@ -391,7 +391,11 @@ export function selectionSection(sel: SelectionReport): string[] {
 		'3. Added a bonus for arriving in bar 4 or 8 of the phrase. A tonic bass there now counts',
 		'   as a phrase end, which suits continuous-motion preludes. Fallback cuts fell to 4 of 39.',
 		'4. Added general pauses (every voice silent for a beat) as section starts, so the fugue of',
-		'   BWV 565 is found although toccata and fugue share one MIDI file.'
+		'   BWV 565 is found although toccata and fugue share one MIDI file.',
+		'5. The selection kept candidates that overlap the opening, and end-of-movement candidates',
+		'   too short to cut to 6-20 s. The validator then excluded the whole work (seven of the',
+		'   works added on 2026-12-09). Selection now drops both kinds first. No check and no',
+		'   threshold changed; the excerpts of works that passed before are the same.'
 	];
 	for (const work of sel.works) {
 		lines.push('', `### ${work.workId} (${work.candidates} candidates)`, '');

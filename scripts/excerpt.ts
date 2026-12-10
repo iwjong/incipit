@@ -501,7 +501,20 @@ export function select(movements: readonly Movement[]): Selection {
 		(b) => b.candidate.movement === ordered[0] && b.candidate.role === 'opening'
 	);
 	if (opening) kept.push(score(opening, []));
-	let pool = built.filter((b) => b !== opening);
+	// A candidate the validator would reject must not be kept: it would exclude the whole work.
+	// So drop what overlaps the opening (the loop below only compares with later picks) and what
+	// could not be cut to the allowed length (the last bars of a movement).
+	let pool = built.filter((b) => {
+		if (b === opening) return false;
+		const why =
+			opening && overlaps(b, opening)
+				? `overlaps ${idFor(opening)}`
+				: b.cut.durationSec < EXCERPT.minSec - EPS || b.cut.durationSec > EXCERPT.maxSec + EPS
+					? `length outside ${EXCERPT.minSec}-${EXCERPT.maxSec} s`
+					: null;
+		if (why) rejected.push({ built: b, score: score(b, opening ? [opening] : []).score, why });
+		return !why;
+	});
 	while (kept.length < EXCERPT.maxPerWork && pool.length) {
 		const ranked = pool
 			.map((b) =>

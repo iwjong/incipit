@@ -7,7 +7,7 @@ export const en = {
 
 	'nav.label': 'Main',
 	'nav.today': 'Today',
-	'nav.map': 'Map',
+	'nav.bwv': 'BWV',
 	'nav.library': 'Library',
 	'nav.settings': 'Settings',
 
@@ -30,7 +30,6 @@ export const en = {
 	'play.loadError': 'This excerpt could not be loaded.',
 	'play.roll': 'Notes of the excerpt, drawn as a piano roll',
 	'play.listening': 'Listen',
-	'play.playedOn': 'Played on {instrument}',
 	'play.tapToStart': 'Tap to start listening',
 	'play.tapToStartHint': 'Your browser needs one tap before it plays sound.',
 	'play.next': 'Next card',
@@ -39,11 +38,9 @@ export const en = {
 	'play.empty': 'There are no works to practise yet.',
 
 	'answer.whichWork': 'Which work is this?',
-	'answer.whichNumber': 'Which BWV number?',
 
 	'verdict.fullTitle': 'Correct',
-	'verdict.numberTitle': 'Wrong number',
-	'verdict.wrongTitle': 'Wrong work',
+	'verdict.wrongTitle': 'Wrong',
 	'verdict.youChose': 'You chose',
 	'verdict.answer': 'Right answer',
 	'verdict.heard': 'You heard',
@@ -93,21 +90,31 @@ export const en = {
 	'audio.error': 'Sound could not start.',
 	'audio.retry': 'Try again',
 
-	'map.title': 'Catalog map',
-	'map.intro':
-		'The BWV catalog, section by section. Each square is a work in the app; it fills in as you learn it. Tap one to open it in the Library.',
 	'map.range': 'BWV {from} to {to}',
 	'map.rangeSeries': 'BWV {series} {from} to {to}',
 	'map.counts': '{learned} of {total} learned',
-	'map.noWorks': 'No works from this section in the app yet.',
-	'map.cell': 'BWV {number}, {title}: {level}',
-	'map.legend': 'What the fills mean',
 	'map.level0': 'Not heard yet',
 	'map.level1': 'Heard',
 	'map.level2': 'Learned',
 	'map.level3': 'Mastered',
 	'map.summary':
 		'Catalog progress: {heard} heard, {learned} learned, {mastered} mastered, of {total} works',
+
+	'numbers.title': 'BWV',
+	'numbers.portrait': 'Portrait of Johann Sebastian Bach',
+	'numbers.intro':
+		'The Bach-Werke-Verzeichnis (BWV) numbers Bach’s works by kind of music, not by date. Cantatas come first, then the other vocal works, then organ, keyboard, chamber and orchestral music. So a number tells you what kind of piece to expect.',
+	'numbers.start': 'Test yourself',
+	'numbers.guide': 'The groups',
+	'numbers.single': 'BWV {number}',
+	'numbers.question': 'Where does BWV {number} belong?',
+	'numbers.right': 'Correct',
+	'numbers.wrong': 'Wrong',
+	'numbers.youChose': 'You chose {name}.',
+	'numbers.answer': 'BWV {number} belongs to {name}.',
+	'numbers.score': '{right} of {total} right',
+	'numbers.next': 'Next question',
+	'numbers.back': 'Back to the groups',
 
 	'library.title': 'Library',
 	'library.search': 'Search by title or number',

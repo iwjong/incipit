@@ -1,0 +1,41 @@
+{
+	"id": "bwv-0825",
+	"catalog": "BWV",
+	"number": "825",
+	"numberEdition": "BWV2a",
+	"title": "Partita No. 1 in B-flat major",
+	"collection": "Clavier-Übung I",
+	"movements": ["Praeludium"],
+	"key": "B-flat major",
+	"scoring": "Keyboard",
+	"section": "Keyboard",
+	"whyItMatters": "The six partitas are keyboard suites. Bach published them one by one from 1726 and together in 1731 as the first part of the Clavier-Übung, the first of his works that he published himself. This partita in B-flat major is the first of the set.",
+	"listenFor": "The Praeludium is in 4/4 and starts on a short upbeat of one sixteenth note.",
+	"factSources": [
+		{
+			"fields": ["title", "collection", "key"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 825",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements"],
+			"source": "Mutopia Project record Mutopia-2006/08/21-474 (movement headings or titles; only the movements the app has are listed)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=474"
+		},
+		{
+			"fields": ["scoring"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis: BWV 772-994 is the chapter Werke für Klavier (keyboard compositions)",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#History"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Partitas for keyboard (Bach)\", read on 2026-12-09",
+			"url": "https://en.wikipedia.org/wiki/Partitas_for_keyboard_(Bach)"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (see the Mutopia record above): meter, upbeat, order of the voice entries and the opening notes, read from the ingested data on 2026-12-09",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=474"
+		}
+	]
+}

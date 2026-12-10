@@ -7,7 +7,6 @@ import {
 	chooseWorks,
 	gradeOf,
 	pickExcerpt,
-	questionKind,
 	workDistractors,
 	type SessionExcerpt,
 	type SessionWork,
@@ -41,6 +40,7 @@ function work(id: string, number: string, section: string, extra: Partial<Sessio
 		altNumbers: [],
 		title: `Work ${number}`,
 		section,
+		scoring: '',
 		movements: [],
 		excerpts: [ex(`${id}-a`, 1), ex(`${id}-b`, 2), ex(`${id}-c`, 3)],
 		...extra
@@ -144,37 +144,36 @@ describe('excerpt choice by level', () => {
 });
 
 describe('answer options', () => {
-	it('takes work distractors from the same section first', () => {
-		const ids = workDistractors(WORKS[0], WORKS, seeded(1));
-		expect(ids.sort()).toEqual(['w846', 'w988']);
+	it('takes work distractors from the most similar works, nearest numbers first', () => {
+		// For 772 the four best candidates are its two section mates, then 1006 and 1007.
+		for (let seed = 0; seed < 20; seed++) {
+			const ids = workDistractors(WORKS[0], WORKS, seeded(seed));
+			expect(ids).toHaveLength(2);
+			for (const id of ids) expect(['w846', 'w988', 'w1006', 'w1007']).toContain(id);
+		}
 	});
 
-	it('fills up from other sections when the section is small', () => {
-		const ids = workDistractors(WORKS[5], WORKS, seeded(1));
-		expect(ids).toHaveLength(2);
-		expect(ids).not.toContain('wanh');
+	it('keeps to works for the same instruments when there are enough of them', () => {
+		const violin = (id: string, n: string) =>
+			work(id, n, 'Chamber music', { scoring: 'Solo violin' });
+		const all = [
+			...WORKS,
+			violin('v1', '1001'),
+			violin('v2', '1002'),
+			violin('v3', '1003'),
+			violin('v4', '1004'),
+			violin('v5', '1005')
+		];
+		for (let seed = 0; seed < 20; seed++) {
+			const ids = workDistractors(all.at(-1)!, all, seeded(seed));
+			for (const id of ids) expect(['v1', 'v2', 'v3', 'v4']).toContain(id);
+		}
 	});
 
-	it('asks a new or missed work by name and a known one by number', () => {
-		expect(questionKind('new', seeded(1))).toBe('work');
-		expect(questionKind('missed', seeded(1))).toBe('work');
-		expect(questionKind('known', seeded(1))).toBe('number');
-		const kinds = new Set(
-			Array.from({ length: 20 }, (_, i) => questionKind('learning', seeded(i)))
-		);
-		expect([...kinds].sort()).toEqual(['number', 'work']);
-	});
-
-	it('grades one tap: number right is full, name right is work, anything else wrong', () => {
-		const byName = buildCard(WORKS[0], WORKS, undefined, seeded(1));
-		expect(byName.kind).toBe('work');
-		expect(gradeOf(byName, 'w772')).toBe('work');
-		expect(gradeOf(byName, 'w846')).toBe('wrong');
-		const known = progress('w772', { intervalDays: SRS.knownDays });
-		const byNumber = buildCard(WORKS[0], WORKS, known, seeded(1));
-		expect(byNumber.kind).toBe('number');
-		expect(gradeOf(byNumber, 'w772')).toBe('full');
-		expect(gradeOf(byNumber, 'w988')).toBe('wrong');
+	it('grades one tap: the right work is full, anything else wrong', () => {
+		const card = buildCard(WORKS[0], WORKS, undefined, seeded(1));
+		expect(gradeOf(card, 'w772')).toBe('full');
+		expect(gradeOf(card, 'w846')).toBe('wrong');
 	});
 });
 
@@ -186,7 +185,6 @@ describe('session', () => {
 		expect(cards).toHaveLength(3);
 		for (const c of cards) {
 			expect(c.excerpt.difficulty).toBe(1);
-			expect(c.kind).toBe('work');
 			expect(c.options).toContain(c.workId);
 			expect(new Set(c.options).size).toBe(3);
 		}

@@ -97,7 +97,10 @@ describe('instruments', () => {
 			const [lo, hi] = INSTRUMENT_RANGES[id as keyof typeof INSTRUMENT_RANGES];
 			for (let midi = lo; midi <= hi; midi++) {
 				const gap = Math.min(...notes.map((n) => Math.abs(n - midi)));
-				expect(gap, `${id} note ${midi}`).toBeLessThanOrEqual(6);
+				// One exception, decided by the owner on 2026-12-09: the 16-foot pedal octave of the
+				// organ (C1 to B1) has no samples and plays from the lowest ones, up to an octave down.
+				const limit = id === 'organ' && midi < 36 ? 12 : 6;
+				expect(gap, `${id} note ${midi}`).toBeLessThanOrEqual(limit);
 			}
 		}
 	});

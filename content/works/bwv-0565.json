@@ -7,8 +7,9 @@
 	"key": "D minor",
 	"scoring": "Organ",
 	"section": "Organ",
-	"whyItMatters": "",
-	"listenFor": "",
+	"whyItMatters": "This is one of the best-known pieces of organ music. No copy in Bach's hand survives: the piece is known from a copy made by Johannes Ringk. It was first printed in 1833, and Mendelssohn played it in public in 1840. Since 1981 some scholars have doubted that Bach wrote it.",
+	"listenFor": "The toccata opens with a short falling figure that both hands play in octaves. After the free opening comes a fugue in four voices, and the piece ends with a free coda.",
+	"keyCheckWaiver": "Waived by the owner on 2026-12-09. The key is the one in the BWV list (see factSources). The check reads only the first bars; PIPELINE_REPORT.md shows what it found.",
 	"factSources": [
 		{
 			"fields": ["title", "key"],
@@ -18,6 +19,16 @@
 		{
 			"fields": ["scoring"],
 			"source": "Mutopia Project record Mutopia-2011/09/11-1780 (instrumentation field; edition: Bach-Gesellschaft Ausgabe, 1867)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1780"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Toccata and Fugue in D minor, BWV 565\", read on 2026-12-09",
+			"url": "https://en.wikipedia.org/wiki/Toccata_and_Fugue_in_D_minor,_BWV_565"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (see the Mutopia record above): meter, upbeat, order of the voice entries and the opening notes, read from the ingested data on 2026-12-09; form of the movements from the Wikipedia article above",
 			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1780"
 		}
 	]
