@@ -1,0 +1,51 @@
+{
+	"id": "bwv-0924",
+	"catalog": "BWV",
+	"number": "924",
+	"numberEdition": "BWV2a",
+	"title": "Prelude in C major",
+	"movements": ["Prelude"],
+	"key": "C major",
+	"scoring": "Keyboard",
+	"section": "Keyboard",
+	"whyItMatters": "This prelude is in the keyboard book that Bach began in 1720 for his eldest son, Wilhelm Friedemann. The catalog lists it among the nine little preludes from that book, BWV 924 to 932; some of them are sometimes credited to the son. In the nineteenth century it was printed among the Twelve Little Preludes.",
+	"listenFor": "The parts start together.",
+	"keyCheckWaiver": "Waived by the owner on 2026-12-09. The key is the one in the BWV list (see factSources), and the key signature of the edition agrees with it. The check reads only the first bars; PIPELINE_REPORT.md shows what it found.",
+	"factSources": [
+		{
+			"fields": ["title", "key"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 924",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements"],
+			"source": "Mutopia Project record Mutopia-2007/05/20-978 (titles; only the movements the app has are listed)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=978"
+		},
+		{
+			"fields": ["scoring"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis: BWV 772-994 is the chapter Werke für Klavier (keyboard compositions)",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#History"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2007/05/20-978): upbeat and the order of the voice entries, read from the ingested data on 2026-12-09",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=978"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Klavierbüchlein für Wilhelm Friedemann Bach\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Klavierb%C3%BCchlein_f%C3%BCr_Wilhelm_Friedemann_Bach"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"List of keyboard and lute compositions by Johann Sebastian Bach\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/List_of_keyboard_and_lute_compositions_by_Johann_Sebastian_Bach"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Twelve Little Preludes\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Twelve_Little_Preludes"
+		}
+	]
+}

@@ -1,0 +1,217 @@
+{
+	"id": "bwv-0941-prelude-m1",
+	"workId": "bwv-0941",
+	"movement": "Prelude",
+	"measures": [
+		1,
+		4
+	],
+	"role": "opening",
+	"difficulty": 1,
+	"tempoBpm": 76,
+	"timeSig": [
+		3,
+		4
+	],
+	"keyAtStart": "E minor",
+	"durationSec": 8.68,
+	"instrument": "harpsichord",
+	"voices": [
+		{
+			"name": "upper 1",
+			"notes": [
+				{
+					"t": 8,
+					"d": 1,
+					"midi": 67,
+					"v": 1
+				},
+				{
+					"t": 9,
+					"d": 2,
+					"midi": 66,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "upper 2",
+			"notes": [
+				{
+					"t": 0.5,
+					"d": 0.5,
+					"midi": 64,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 0.5,
+					"midi": 67,
+					"v": 1
+				},
+				{
+					"t": 1.5,
+					"d": 0.5,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 0.5,
+					"midi": 76,
+					"v": 1
+				},
+				{
+					"t": 2.5,
+					"d": 0.5,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 0.5,
+					"midi": 72,
+					"v": 1
+				},
+				{
+					"t": 3.5,
+					"d": 0.5,
+					"midi": 69,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 0.5,
+					"midi": 66,
+					"v": 1
+				},
+				{
+					"t": 4.5,
+					"d": 0.5,
+					"midi": 69,
+					"v": 1
+				},
+				{
+					"t": 5,
+					"d": 0.5,
+					"midi": 63,
+					"v": 1
+				},
+				{
+					"t": 5.5,
+					"d": 0.5,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 1,
+					"midi": 67,
+					"v": 1
+				},
+				{
+					"t": 7,
+					"d": 1,
+					"midi": 64,
+					"v": 1
+				},
+				{
+					"t": 8,
+					"d": 2,
+					"midi": 76,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "lower 1",
+			"notes": [
+				{
+					"t": 0,
+					"d": 3,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 2,
+					"midi": 57,
+					"v": 1
+				},
+				{
+					"t": 5,
+					"d": 1,
+					"midi": 54,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 0.5,
+					"midi": 59,
+					"v": 1
+				},
+				{
+					"t": 7.5,
+					"d": 0.5,
+					"midi": 59,
+					"v": 1
+				},
+				{
+					"t": 8,
+					"d": 0.5,
+					"midi": 64,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "lower 2",
+			"notes": [
+				{
+					"t": 0,
+					"d": 3,
+					"midi": 52,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 3.5,
+					"midi": 52,
+					"v": 1
+				},
+				{
+					"t": 6.5,
+					"d": 0.5,
+					"midi": 52,
+					"v": 1
+				},
+				{
+					"t": 7,
+					"d": 0.5,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 8.5,
+					"d": 0.5,
+					"midi": 59,
+					"v": 1
+				},
+				{
+					"t": 9,
+					"d": 0.5,
+					"midi": 60,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV941/bwv-941/bwv-941.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1595",
+		"license": "Creative Commons Attribution-ShareAlike 3.0",
+		"editor": "Hajo Dezelski"
+	},
+	"score": 4.55
+}

@@ -1,0 +1,178 @@
+{
+	"id": "bwv-0777-invention-6-m43",
+	"workId": "bwv-0777",
+	"movement": "Invention 6",
+	"measures": [
+		43,
+		46
+	],
+	"role": "theme",
+	"difficulty": 2,
+	"tempoBpm": 40,
+	"timeSig": [
+		3,
+		8
+	],
+	"keyAtStart": "E major",
+	"durationSec": 7.88,
+	"instrument": "harpsichord",
+	"voices": [
+		{
+			"name": "one",
+			"notes": [
+				{
+					"t": 0,
+					"d": 0.5,
+					"midi": 64,
+					"v": 1
+				},
+				{
+					"t": 0.5,
+					"d": 0.5,
+					"midi": 66,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 0.5,
+					"midi": 68,
+					"v": 1
+				},
+				{
+					"t": 1.5,
+					"d": 0.5,
+					"midi": 69,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 0.5,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 2.5,
+					"d": 0.5,
+					"midi": 73,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 0.5,
+					"midi": 75,
+					"v": 1
+				},
+				{
+					"t": 3.5,
+					"d": 0.25,
+					"midi": 76,
+					"v": 1
+				},
+				{
+					"t": 3.75,
+					"d": 0.25,
+					"midi": 75,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 0.25,
+					"midi": 73,
+					"v": 1
+				},
+				{
+					"t": 4.25,
+					"d": 0.25,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 4.5,
+					"d": 0.75,
+					"midi": 76,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "two",
+			"notes": [
+				{
+					"t": 0.25,
+					"d": 0.5,
+					"midi": 52,
+					"v": 1
+				},
+				{
+					"t": 0.75,
+					"d": 0.5,
+					"midi": 51,
+					"v": 1
+				},
+				{
+					"t": 1.25,
+					"d": 0.5,
+					"midi": 50,
+					"v": 1
+				},
+				{
+					"t": 1.75,
+					"d": 0.5,
+					"midi": 49,
+					"v": 1
+				},
+				{
+					"t": 2.25,
+					"d": 0.5,
+					"midi": 47,
+					"v": 1
+				},
+				{
+					"t": 2.75,
+					"d": 0.5,
+					"midi": 45,
+					"v": 1
+				},
+				{
+					"t": 3.25,
+					"d": 0.5,
+					"midi": 44,
+					"v": 1
+				},
+				{
+					"t": 3.75,
+					"d": 0.5,
+					"midi": 42,
+					"v": 1
+				},
+				{
+					"t": 4.25,
+					"d": 0.125,
+					"midi": 44,
+					"v": 1
+				},
+				{
+					"t": 4.375,
+					"d": 0.125,
+					"midi": 45,
+					"v": 1
+				},
+				{
+					"t": 4.5,
+					"d": 0.25,
+					"midi": 44,
+					"v": 1
+				}
+			]
+		}
+	],
+	"listenFor": "The opening theme returns in the highest voice.",
+	"source": {
+		"file": "mutopia/BachJS/BWV777/bach-invention-06/bach-invention-06.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=159",
+		"license": "Creative Commons Attribution-ShareAlike 3.0",
+		"editor": "jeff covey"
+	},
+	"score": 2.593
+}

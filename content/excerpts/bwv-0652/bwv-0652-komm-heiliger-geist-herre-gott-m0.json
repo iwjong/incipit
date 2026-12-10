@@ -1,0 +1,135 @@
+{
+	"id": "bwv-0652-komm-heiliger-geist-herre-gott-m0",
+	"workId": "bwv-0652",
+	"movement": "Komm, Heiliger Geist, Herre Gott",
+	"measures": [
+		0,
+		3
+	],
+	"role": "opening",
+	"difficulty": 1,
+	"tempoBpm": 72,
+	"timeSig": [
+		3,
+		4
+	],
+	"keyAtStart": "G major",
+	"durationSec": 8.33,
+	"instrument": "organ",
+	"voices": [
+		{
+			"name": "right 3",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 74,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 1,
+					"midi": 76,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 1.5,
+					"midi": 74,
+					"v": 1
+				},
+				{
+					"t": 3.5,
+					"d": 0.5,
+					"midi": 72,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 1.5,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 5.5,
+					"d": 0.5,
+					"midi": 72,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 1,
+					"midi": 74,
+					"v": 1
+				},
+				{
+					"t": 7,
+					"d": 3,
+					"midi": 69,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "left 2",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 1,
+					"midi": 64,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 1.5,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 3.5,
+					"d": 0.5,
+					"midi": 60,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 1.5,
+					"midi": 59,
+					"v": 1
+				},
+				{
+					"t": 5.5,
+					"d": 0.5,
+					"midi": 60,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 1,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 7,
+					"d": 3,
+					"midi": 57,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV652/bwv652/bwv652.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1325",
+		"license": "Creative Commons Attribution-ShareAlike 3.0",
+		"editor": "Urs Metzger"
+	},
+	"score": 4.886
+}

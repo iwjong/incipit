@@ -1,0 +1,212 @@
+{
+	"id": "bwv-0797-sinfonia-11-m1",
+	"workId": "bwv-0797",
+	"movement": "Sinfonia 11",
+	"measures": [
+		1,
+		5
+	],
+	"role": "opening",
+	"difficulty": 1,
+	"tempoBpm": 60,
+	"timeSig": [
+		3,
+		8
+	],
+	"keyAtStart": "G minor",
+	"durationSec": 7.5,
+	"instrument": "harpsichord",
+	"voices": [
+		{
+			"name": "up 1",
+			"notes": [
+				{
+					"t": 0.25,
+					"d": 0.25,
+					"midi": 74,
+					"v": 1
+				},
+				{
+					"t": 0.5,
+					"d": 0.25,
+					"midi": 70,
+					"v": 1
+				},
+				{
+					"t": 0.75,
+					"d": 0.25,
+					"midi": 67,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 0.5,
+					"midi": 79,
+					"v": 1
+				},
+				{
+					"t": 1.5,
+					"d": 1.5,
+					"midi": 77,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 1.5,
+					"midi": 75,
+					"v": 1
+				},
+				{
+					"t": 4.5,
+					"d": 1.5,
+					"midi": 74,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 1,
+					"midi": 72,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "up 2",
+			"notes": [
+				{
+					"t": 1.75,
+					"d": 0.25,
+					"midi": 69,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 0.25,
+					"midi": 65,
+					"v": 1
+				},
+				{
+					"t": 2.25,
+					"d": 0.25,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 2.5,
+					"d": 1.25,
+					"midi": 74,
+					"v": 1
+				},
+				{
+					"t": 3.75,
+					"d": 0.25,
+					"midi": 70,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 1.25,
+					"midi": 72,
+					"v": 1
+				},
+				{
+					"t": 5.25,
+					"d": 0.25,
+					"midi": 69,
+					"v": 1
+				},
+				{
+					"t": 5.5,
+					"d": 0.5,
+					"midi": 70,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 1.5,
+					"midi": 69,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "down 2",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 0.5,
+					"midi": 51,
+					"v": 1
+				},
+				{
+					"t": 1.5,
+					"d": 1,
+					"midi": 50,
+					"v": 1
+				},
+				{
+					"t": 2.5,
+					"d": 0.5,
+					"midi": 58,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 1,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 0.5,
+					"midi": 57,
+					"v": 1
+				},
+				{
+					"t": 4.5,
+					"d": 0.25,
+					"midi": 58,
+					"v": 1
+				},
+				{
+					"t": 4.75,
+					"d": 0.25,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 5,
+					"d": 0.25,
+					"midi": 58,
+					"v": 1
+				},
+				{
+					"t": 5.25,
+					"d": 0.25,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 5.5,
+					"d": 1.25,
+					"midi": 67,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV797/bwv797/bwv797.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=200",
+		"license": "Public Domain",
+		"editor": "Olivier Vermersch"
+	},
+	"score": 5.262
+}

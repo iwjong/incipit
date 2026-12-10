@@ -548,6 +548,51 @@ export function select(movements: readonly Movement[]): Selection {
 			return true;
 		});
 	}
+	// Short movements can have no structural point beside the opening (no motif return, no
+	// middle cadence, a climax too near the end to cut). A work needs EXCERPT.minPerWork
+	// excerpts, so fill up from plain bar lines: role "other", lowest structural weight, same
+	// length and overlap rules as every other excerpt.
+	if (kept.length < EXCERPT.minPerWork) {
+		const taken = new Set(
+			built.map((b) => `${b.candidate.movement.sourceId}@${b.candidate.start}`)
+		);
+		let fillers = ordered
+			.flatMap((m) =>
+				m.measures
+					.filter((bar) => bar.number > 0)
+					.map((bar): Candidate => ({
+						movement: m,
+						role: 'other',
+						start: startFor(m, bar.t),
+						reason: `bar ${bar.number}: a short movement with no other structural point`
+					}))
+			)
+			.filter((c) => !taken.has(`${c.movement.sourceId}@${c.start}`))
+			.map(build)
+			.filter((b): b is Built => b !== null)
+			.filter(
+				(b) =>
+					b.cut.durationSec >= EXCERPT.minSec - EPS && b.cut.durationSec <= EXCERPT.maxSec + EPS
+			);
+		while (kept.length < EXCERPT.minPerWork) {
+			fillers = fillers.filter((b) => !kept.some((k) => overlaps(b, k.built)));
+			const best = fillers
+				.map((b) =>
+					score(
+						b,
+						kept.map((k) => k.built)
+					)
+				)
+				.sort(
+					(x, y) =>
+						y.score - x.score ||
+						x.built.candidate.movement.order - y.built.candidate.movement.order ||
+						x.built.candidate.start - y.built.candidate.start
+				)[0];
+			if (!best) break;
+			kept.push(best);
+		}
+	}
 	for (const b of pool)
 		rejected.push({
 			built: b,

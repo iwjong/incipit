@@ -1,0 +1,193 @@
+{
+	"id": "bwv-0659-nun-komm-der-heiden-heiland-m1",
+	"workId": "bwv-0659",
+	"movement": "Nun komm, der Heiden Heiland",
+	"measures": [
+		1,
+		2
+	],
+	"role": "opening",
+	"difficulty": 1,
+	"tempoBpm": 34,
+	"timeSig": [
+		4,
+		4
+	],
+	"keyAtStart": "G minor",
+	"durationSec": 9.71,
+	"instrument": "organ",
+	"voices": [
+		{
+			"name": "Part 2 1",
+			"notes": [
+				{
+					"t": 1,
+					"d": 1,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 1,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 1,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 1,
+					"midi": 62,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "Part 2 2",
+			"notes": [
+				{
+					"t": 3,
+					"d": 1,
+					"midi": 53,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 1.5,
+					"midi": 58,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "Part 3",
+			"notes": [
+				{
+					"t": 0,
+					"d": 0.5,
+					"midi": 43,
+					"v": 1
+				},
+				{
+					"t": 0.5,
+					"d": 0.5,
+					"midi": 45,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 0.5,
+					"midi": 46,
+					"v": 1
+				},
+				{
+					"t": 1.5,
+					"d": 0.5,
+					"midi": 48,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 0.5,
+					"midi": 50,
+					"v": 1
+				},
+				{
+					"t": 2.5,
+					"d": 0.5,
+					"midi": 51,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 0.5,
+					"midi": 50,
+					"v": 1
+				},
+				{
+					"t": 3.5,
+					"d": 0.5,
+					"midi": 48,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 0.5,
+					"midi": 46,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "Part 4",
+			"notes": [
+				{
+					"t": 0,
+					"d": 0.5,
+					"midi": 31,
+					"v": 1
+				},
+				{
+					"t": 0.5,
+					"d": 0.5,
+					"midi": 33,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 0.5,
+					"midi": 34,
+					"v": 1
+				},
+				{
+					"t": 1.5,
+					"d": 0.5,
+					"midi": 36,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 0.5,
+					"midi": 38,
+					"v": 1
+				},
+				{
+					"t": 2.5,
+					"d": 0.5,
+					"midi": 39,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 0.5,
+					"midi": 38,
+					"v": 1
+				},
+				{
+					"t": 3.5,
+					"d": 0.5,
+					"midi": 36,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 0.5,
+					"midi": 34,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV659/bwv659/bwv659.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1189",
+		"license": "Creative Commons Attribution-ShareAlike 3.0",
+		"editor": "Urs Metzger"
+	},
+	"score": 3.874
+}

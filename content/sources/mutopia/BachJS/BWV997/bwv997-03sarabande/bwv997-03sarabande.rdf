@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:mp="http://www.mutopiaproject.org/piece-data/0.1/">
+
+<rdf:Description rdf:about=".">
+    <mp:title>Lute Suite BWV 997: 3. Sarabande</mp:title>
+    <mp:composer>BachJS</mp:composer>
+    <mp:opus>BWV 997</mp:opus>
+    <mp:lyricist/>
+    <mp:for>Lute, Guitar</mp:for>
+    <mp:date>ca.1740-41</mp:date>
+    <mp:style>Baroque</mp:style>
+    <mp:metre/>
+    <mp:arranger/>
+    <mp:source>Unknown</mp:source>
+    <mp:licence>Public Domain</mp:licence>
+
+    <mp:lyFile>bwv997-03sarabande.ly</mp:lyFile>
+    <mp:midFile>bwv997-03sarabande.mid</mp:midFile>
+    <mp:psFileA4>bwv997-03sarabande-a4.ps.gz</mp:psFileA4>
+    <mp:pdfFileA4>bwv997-03sarabande-a4.pdf</mp:pdfFileA4>
+    <mp:psFileLet>bwv997-03sarabande-let.ps.gz</mp:psFileLet>
+    <mp:pdfFileLet>bwv997-03sarabande-let.pdf</mp:pdfFileLet>
+    <mp:pngFile>bwv997-03sarabande-preview.png</mp:pngFile>
+    <mp:pngHeight>81</mp:pngHeight>
+    <mp:pngWidth>539</mp:pngWidth>
+
+    <mp:id>Mutopia-2013/02/17-52</mp:id>
+    <mp:maintainer>David Megginson</mp:maintainer>
+    <mp:maintainerEmail>david@megginson.com</mp:maintainerEmail>
+    <mp:maintainerWeb/>
+    <mp:moreInfo/>
+    <mp:lilypondVersion>2.16.1</mp:lilypondVersion>
+</rdf:Description>
+
+</rdf:RDF>

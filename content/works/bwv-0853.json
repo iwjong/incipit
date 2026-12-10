@@ -1,0 +1,41 @@
+{
+	"id": "bwv-0853",
+	"catalog": "BWV",
+	"number": "853",
+	"numberEdition": "BWV2a",
+	"title": "Prelude and Fugue No. 8 in E-flat minor/D-sharp minor",
+	"collection": "The Well-Tempered Clavier, Book 1",
+	"movements": ["Prelude", "Fugue"],
+	"key": "E-flat minor",
+	"scoring": "Keyboard",
+	"section": "Keyboard",
+	"whyItMatters": "The Well-Tempered Clavier has a prelude and a fugue in each of the 24 major and minor keys. Book 1 is dated 1722; Bach wrote on its title page that it was for young people who want to learn and for the pleasure of those who already play well. It moves up by half steps from C major, and each major key is followed by the minor key on the same note.",
+	"listenFor": "In the Prelude the parts start together. The Fugue starts with one voice alone; a second voice enters in bar 3.",
+	"factSources": [
+		{
+			"fields": ["title", "collection", "key"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 853",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements"],
+			"source": "Mutopia Project record Mutopia-2008/05/21-563 and 1 more (titles; only the movements the app has are listed)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=563"
+		},
+		{
+			"fields": ["scoring"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis: BWV 772-994 is the chapter Werke für Klavier (keyboard compositions)",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#History"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"The Well-Tempered Clavier\", read on 2026-12-09",
+			"url": "https://en.wikipedia.org/wiki/The_Well-Tempered_Clavier"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2008/05/21-563): upbeat and the order of the voice entries, read from the ingested data on 2026-12-09",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=563"
+		}
+	]
+}

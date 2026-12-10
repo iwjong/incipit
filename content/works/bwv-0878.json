@@ -1,0 +1,41 @@
+{
+	"id": "bwv-0878",
+	"catalog": "BWV",
+	"number": "878",
+	"numberEdition": "BWV2a",
+	"title": "Prelude and Fugue No. 9 in E major",
+	"collection": "The Well-Tempered Clavier, Book 2",
+	"movements": ["Fugue"],
+	"key": "E major",
+	"scoring": "Keyboard",
+	"section": "Keyboard",
+	"whyItMatters": "Book 2 of The Well-Tempered Clavier has another 24 pairs of prelude and fugue, one in each major and minor key. Bach compiled it about twenty years after Book 1, which is dated 1722. The keys come in the same order: up by half steps from C major, each major key followed by the minor key on the same note.",
+	"listenFor": "The parts start together.",
+	"factSources": [
+		{
+			"fields": ["title", "collection", "key"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 878",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements"],
+			"source": "Mutopia Project record Mutopia-2008/03/04-1328 (titles; only the movements the app has are listed)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1328"
+		},
+		{
+			"fields": ["scoring"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis: BWV 772-994 is the chapter Werke für Klavier (keyboard compositions)",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#History"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"The Well-Tempered Clavier\", read on 2026-12-09",
+			"url": "https://en.wikipedia.org/wiki/The_Well-Tempered_Clavier"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2008/03/04-1328): upbeat and the order of the voice entries, read from the ingested data on 2026-12-09",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1328"
+		}
+	]
+}

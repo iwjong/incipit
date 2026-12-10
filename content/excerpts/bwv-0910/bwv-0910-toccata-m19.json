@@ -1,0 +1,114 @@
+{
+	"id": "bwv-0910-toccata-m19",
+	"workId": "bwv-0910",
+	"movement": "Toccata",
+	"measures": [
+		19,
+		20
+	],
+	"role": "section-start",
+	"difficulty": 3,
+	"tempoBpm": 66,
+	"timeSig": [
+		3,
+		2
+	],
+	"keyAtStart": "F-sharp minor",
+	"durationSec": 10.91,
+	"instrument": "harpsichord",
+	"voices": [
+		{
+			"name": "RH 2",
+			"notes": [
+				{
+					"t": 0,
+					"d": 6,
+					"midi": 60,
+					"v": 0.71
+				},
+				{
+					"t": 6,
+					"d": 2,
+					"midi": 61,
+					"v": 0.71
+				}
+			]
+		},
+		{
+			"name": "RH 3",
+			"notes": [
+				{
+					"t": 2,
+					"d": 2,
+					"midi": 66,
+					"v": 0.71
+				},
+				{
+					"t": 4,
+					"d": 2,
+					"midi": 66,
+					"v": 0.71
+				},
+				{
+					"t": 6,
+					"d": 2,
+					"midi": 66,
+					"v": 0.71
+				}
+			]
+		},
+		{
+			"name": "LH 2",
+			"notes": [
+				{
+					"t": 0,
+					"d": 6,
+					"midi": 51,
+					"v": 0.71
+				},
+				{
+					"t": 6,
+					"d": 6,
+					"midi": 49,
+					"v": 0.71
+				}
+			]
+		},
+		{
+			"name": "LH 3",
+			"notes": [
+				{
+					"t": 0,
+					"d": 6,
+					"midi": 44,
+					"v": 0.71
+				}
+			]
+		},
+		{
+			"name": "LH 4",
+			"notes": [
+				{
+					"t": 0,
+					"d": 6,
+					"midi": 56,
+					"v": 0.71
+				},
+				{
+					"t": 6,
+					"d": 2,
+					"midi": 56,
+					"v": 0.71
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV910/bwv910/bwv910.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1814",
+		"license": "Public Domain",
+		"editor": "Imre Polik"
+	},
+	"score": 2.25
+}

@@ -1,0 +1,40 @@
+{
+	"id": "bwv-0998",
+	"catalog": "BWV",
+	"number": "998",
+	"numberEdition": "BWV2a",
+	"title": "Prelude, Fugue and Allegro in E-flat major",
+	"movements": ["Fugue"],
+	"key": "E-flat major",
+	"scoring": "Lute",
+	"section": "Lute",
+	"whyItMatters": "Bach wrote this work around 1735 for lute or harpsichord: his own title names both instruments. The app has only the fugue and plays it on the harpsichord.",
+	"listenFor": "The piece starts with one voice alone; a second voice enters in bar 3.",
+	"factSources": [
+		{
+			"fields": ["title", "key"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 998",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements"],
+			"source": "Mutopia Project record Mutopia-2009/02/10-1627 (titles; only the movements the app has are listed)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1627"
+		},
+		{
+			"fields": ["scoring"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis: BWV 995-1000 is the chapter Werke für Laute (lute compositions)",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#History"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Prelude, Fugue and Allegro in E-flat major, BWV 998\", read on 2026-12-09",
+			"url": "https://en.wikipedia.org/wiki/Prelude,_Fugue_and_Allegro_in_E-flat_major,_BWV_998"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2009/02/10-1627): upbeat and the order of the voice entries, read from the ingested data on 2026-12-09",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1627"
+		}
+	]
+}

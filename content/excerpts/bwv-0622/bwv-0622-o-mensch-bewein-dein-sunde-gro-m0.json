@@ -1,0 +1,109 @@
+{
+	"id": "bwv-0622-o-mensch-bewein-dein-sunde-gro-m0",
+	"workId": "bwv-0622",
+	"movement": "O Mensch, bewein dein Sünde groß",
+	"measures": [
+		0,
+		1
+	],
+	"role": "opening",
+	"difficulty": 1,
+	"tempoBpm": 20,
+	"timeSig": [
+		4,
+		4
+	],
+	"keyAtStart": "E-flat major",
+	"durationSec": 9,
+	"instrument": "organ",
+	"voices": [
+		{
+			"name": "Part 0 1",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 63,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 0.625,
+					"midi": 63,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "Part 1",
+			"notes": [
+				{
+					"t": 0,
+					"d": 0.5,
+					"midi": 58,
+					"v": 1
+				},
+				{
+					"t": 0.5,
+					"d": 0.25,
+					"midi": 60,
+					"v": 1
+				},
+				{
+					"t": 0.75,
+					"d": 0.25,
+					"midi": 61,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 1.25,
+					"midi": 60,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "Part 2",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 43,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 2,
+					"midi": 44,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "Part 3",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 39,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 0.5,
+					"midi": 44,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV622/OMenschMut/OMenschMut.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1000",
+		"license": "Public Domain",
+		"editor": "Pierre Pouillon"
+	},
+	"score": 4.249
+}

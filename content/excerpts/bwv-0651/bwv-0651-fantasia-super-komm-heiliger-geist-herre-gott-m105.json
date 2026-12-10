@@ -1,0 +1,107 @@
+{
+	"id": "bwv-0651-fantasia-super-komm-heiliger-geist-herre-gott-m105",
+	"workId": "bwv-0651",
+	"movement": "Fantasia super \"Komm, Heiliger Geist, Herre Gott",
+	"measures": [
+		105,
+		106
+	],
+	"role": "section-start",
+	"difficulty": 3,
+	"tempoBpm": 36,
+	"timeSig": [
+		4,
+		4
+	],
+	"keyAtStart": "F major",
+	"durationSec": 7.5,
+	"instrument": "organ",
+	"voices": [
+		{
+			"name": "right 1",
+			"notes": [
+				{
+					"t": 0.25,
+					"d": 0.25,
+					"midi": 76,
+					"v": 1
+				},
+				{
+					"t": 0.5,
+					"d": 4,
+					"midi": 77,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "right 2",
+			"notes": [
+				{
+					"t": 0,
+					"d": 0.5,
+					"midi": 70,
+					"v": 1
+				},
+				{
+					"t": 0.5,
+					"d": 4,
+					"midi": 69,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "left 1",
+			"notes": [
+				{
+					"t": 0.5,
+					"d": 4,
+					"midi": 60,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "left 2",
+			"notes": [
+				{
+					"t": 0.5,
+					"d": 4,
+					"midi": 53,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "Part 2",
+			"notes": [
+				{
+					"t": 0.5,
+					"d": 4,
+					"midi": 41,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "Part 3",
+			"notes": [
+				{
+					"t": 0.5,
+					"d": 4,
+					"midi": 29,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV651/bwv651/bwv651.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=633",
+		"license": "Public Domain",
+		"editor": "Urs Metzger"
+	},
+	"score": 3.225
+}

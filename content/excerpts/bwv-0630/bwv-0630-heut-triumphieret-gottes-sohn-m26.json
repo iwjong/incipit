@@ -1,0 +1,98 @@
+{
+	"id": "bwv-0630-heut-triumphieret-gottes-sohn-m26",
+	"workId": "bwv-0630",
+	"movement": "Heut triumphieret Gottes Sohn",
+	"measures": [
+		26,
+		27
+	],
+	"role": "section-start",
+	"difficulty": 3,
+	"tempoBpm": 136,
+	"timeSig": [
+		3,
+		2
+	],
+	"keyAtStart": "D minor",
+	"durationSec": 6.15,
+	"instrument": "organ",
+	"voices": [
+		{
+			"name": "right 1",
+			"notes": [
+				{
+					"t": 0,
+					"d": 2,
+					"midi": 70,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 4,
+					"midi": 69,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "right 3",
+			"notes": [
+				{
+					"t": 0.5,
+					"d": 0.5,
+					"midi": 66,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 1.5,
+					"midi": 67,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "left 1",
+			"notes": [
+				{
+					"t": 0,
+					"d": 0.5,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 0.5,
+					"d": 0.5,
+					"midi": 57,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 0.5,
+					"midi": 58,
+					"v": 1
+				},
+				{
+					"t": 1.5,
+					"d": 0.5,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 4,
+					"midi": 62,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV630/bwv630/bwv630.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1163",
+		"license": "Creative Commons Attribution-ShareAlike 3.0",
+		"editor": "Urs Metzger"
+	},
+	"score": 1.962
+}

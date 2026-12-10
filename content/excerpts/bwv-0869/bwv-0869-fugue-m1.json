@@ -1,0 +1,160 @@
+{
+	"id": "bwv-0869-fugue-m1",
+	"workId": "bwv-0869",
+	"movement": "Fugue",
+	"measures": [
+		1,
+		4
+	],
+	"role": "opening",
+	"difficulty": 2,
+	"tempoBpm": 72,
+	"timeSig": [
+		4,
+		4
+	],
+	"keyAtStart": "A minor",
+	"durationSec": 10.63,
+	"instrument": "harpsichord",
+	"voices": [
+		{
+			"name": "2:2 1",
+			"notes": [
+				{
+					"t": 0.5,
+					"d": 0.5,
+					"midi": 66,
+					"v": 0.71
+				},
+				{
+					"t": 1,
+					"d": 0.5,
+					"midi": 62,
+					"v": 0.71
+				},
+				{
+					"t": 1.5,
+					"d": 0.5,
+					"midi": 59,
+					"v": 0.71
+				},
+				{
+					"t": 2,
+					"d": 0.5,
+					"midi": 67,
+					"v": 0.71
+				},
+				{
+					"t": 2.5,
+					"d": 0.5,
+					"midi": 66,
+					"v": 0.71
+				},
+				{
+					"t": 3,
+					"d": 0.5,
+					"midi": 71,
+					"v": 0.71
+				},
+				{
+					"t": 3.5,
+					"d": 0.5,
+					"midi": 70,
+					"v": 0.71
+				},
+				{
+					"t": 4,
+					"d": 0.5,
+					"midi": 64,
+					"v": 0.71
+				},
+				{
+					"t": 4.5,
+					"d": 0.5,
+					"midi": 63,
+					"v": 0.71
+				},
+				{
+					"t": 5,
+					"d": 0.5,
+					"midi": 72,
+					"v": 0.71
+				},
+				{
+					"t": 5.5,
+					"d": 0.5,
+					"midi": 71,
+					"v": 0.71
+				},
+				{
+					"t": 6,
+					"d": 0.5,
+					"midi": 66,
+					"v": 0.71
+				},
+				{
+					"t": 6.5,
+					"d": 0.5,
+					"midi": 65,
+					"v": 0.71
+				},
+				{
+					"t": 7,
+					"d": 0.5,
+					"midi": 74,
+					"v": 0.71
+				},
+				{
+					"t": 7.5,
+					"d": 0.5,
+					"midi": 73,
+					"v": 0.71
+				},
+				{
+					"t": 8,
+					"d": 0.5,
+					"midi": 72,
+					"v": 0.71
+				},
+				{
+					"t": 8.5,
+					"d": 0.5,
+					"midi": 73,
+					"v": 0.71
+				},
+				{
+					"t": 9,
+					"d": 0.5,
+					"midi": 69,
+					"v": 0.71
+				},
+				{
+					"t": 9.5,
+					"d": 0.5,
+					"midi": 66,
+					"v": 0.71
+				},
+				{
+					"t": 10,
+					"d": 2,
+					"midi": 68,
+					"v": 0.71
+				},
+				{
+					"t": 12,
+					"d": 0.75,
+					"midi": 66,
+					"v": 0.71
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV869/bwv869b/bwv869b.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1563",
+		"license": "Public Domain",
+		"editor": "Itay Perl"
+	},
+	"score": 3.362
+}

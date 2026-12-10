@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:mp="http://www.mutopiaproject.org/piece-data/0.1/">
+
+<rdf:Description rdf:about=".">
+    <mp:title>Bourrée in E Minor</mp:title>
+    <mp:composer>BachJS</mp:composer>
+    <mp:opus>BWV996</mp:opus>
+    <mp:lyricist/>
+    <mp:for>Lute or Lute-Harpischord (Lautenwerk)</mp:for>
+    <mp:date>1700s</mp:date>
+    <mp:style>Baroque</mp:style>
+    <mp:metre/>
+    <mp:arranger/>
+    <mp:source>Band I: J.S. Bach: Compositionen für die Laute, Denkmäler alter Lautenkunst Wolfenbüttel: Julius Zwißlers Verlag, 1921. Plate Band I. (among other sources)</mp:source>
+    <mp:licence>Public Domain</mp:licence>
+
+    <mp:lyFile>bourree.ly</mp:lyFile>
+    <mp:midFile>bourree.mid</mp:midFile>
+    <mp:psFileA4>bourree-a4.ps.gz</mp:psFileA4>
+    <mp:pdfFileA4>bourree-a4.pdf</mp:pdfFileA4>
+    <mp:psFileLet>bourree-let.ps.gz</mp:psFileLet>
+    <mp:pdfFileLet>bourree-let.pdf</mp:pdfFileLet>
+    <mp:pngFile>bourree-preview.png</mp:pngFile>
+    <mp:pngHeight>105</mp:pngHeight>
+    <mp:pngWidth>539</mp:pngWidth>
+
+    <mp:id>Mutopia-2011/04/01-1743</mp:id>
+    <mp:maintainer>Rudy Matela</mp:maintainer>
+    <mp:maintainerEmail>rudy [dot] matela [at] gmail [dot] com</mp:maintainerEmail>
+    <mp:maintainerWeb>http://matela.com.br/</mp:maintainerWeb>
+    <mp:moreInfo>Other Public Domain Sheet Music: http://imslp.org/wiki/Lute_Pieces,_BWV_995-1000_(Bach,_Johann_Sebastian)</mp:moreInfo>
+    <mp:lilypondVersion>2.12.3</mp:lilypondVersion>
+</rdf:Description>
+
+</rdf:RDF>

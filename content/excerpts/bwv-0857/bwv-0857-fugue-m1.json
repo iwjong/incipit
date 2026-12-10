@@ -1,0 +1,105 @@
+{
+	"id": "bwv-0857-fugue-m1",
+	"workId": "bwv-0857",
+	"movement": "Fugue",
+	"measures": [
+		1,
+		4
+	],
+	"role": "opening",
+	"difficulty": 2,
+	"tempoBpm": 68,
+	"timeSig": [
+		4,
+		4
+	],
+	"keyAtStart": "F minor",
+	"durationSec": 10.97,
+	"instrument": "harpsichord",
+	"voices": [
+		{
+			"name": "up 1",
+			"notes": [
+				{
+					"t": 1,
+					"d": 0.875,
+					"midi": 60,
+					"v": 0.71
+				},
+				{
+					"t": 2,
+					"d": 0.875,
+					"midi": 61,
+					"v": 0.71
+				},
+				{
+					"t": 3,
+					"d": 0.875,
+					"midi": 60,
+					"v": 0.71
+				},
+				{
+					"t": 4,
+					"d": 0.875,
+					"midi": 59,
+					"v": 0.71
+				},
+				{
+					"t": 5,
+					"d": 0.875,
+					"midi": 64,
+					"v": 0.71
+				},
+				{
+					"t": 6,
+					"d": 0.875,
+					"midi": 65,
+					"v": 0.71
+				}
+			]
+		},
+		{
+			"name": "down 1",
+			"notes": [
+				{
+					"t": 7,
+					"d": 0.875,
+					"midi": 58,
+					"v": 0.71
+				},
+				{
+					"t": 8,
+					"d": 0.875,
+					"midi": 57,
+					"v": 0.71
+				},
+				{
+					"t": 9,
+					"d": 0.875,
+					"midi": 56,
+					"v": 0.71
+				},
+				{
+					"t": 10,
+					"d": 1.75,
+					"midi": 55,
+					"v": 0.71
+				},
+				{
+					"t": 12,
+					"d": 0.438,
+					"midi": 53,
+					"v": 0.71
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV857/BWV857_Fuga12/BWV857_Fuga12.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2225",
+		"license": "Creative Commons Attribution-ShareAlike 4.0",
+		"editor": "Sven Reichard"
+	},
+	"score": 2.05
+}

@@ -1,0 +1,58 @@
+{
+	"id": "bwv-0849-fugue-m1",
+	"workId": "bwv-0849",
+	"movement": "Fugue",
+	"measures": [
+		1,
+		3
+	],
+	"role": "opening",
+	"difficulty": 2,
+	"tempoBpm": 112,
+	"timeSig": [
+		2,
+		2
+	],
+	"keyAtStart": "C-sharp minor",
+	"durationSec": 6.43,
+	"instrument": "harpsichord",
+	"voices": [
+		{
+			"name": "two 3",
+			"notes": [
+				{
+					"t": 0,
+					"d": 4,
+					"midi": 49,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 2,
+					"midi": 48,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 2,
+					"midi": 52,
+					"v": 1
+				},
+				{
+					"t": 8,
+					"d": 4,
+					"midi": 51,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV849/bwv849b/bwv849b.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=596",
+		"license": "Public Domain",
+		"editor": "Davide Castellone"
+	},
+	"score": 2.251
+}

@@ -1,0 +1,147 @@
+{
+	"id": "bwv-0998-fugue-m1",
+	"workId": "bwv-0998",
+	"movement": "Fugue",
+	"measures": [
+		1,
+		4
+	],
+	"role": "opening",
+	"difficulty": 1,
+	"tempoBpm": 72,
+	"timeSig": [
+		4,
+		4
+	],
+	"keyAtStart": "E-flat major",
+	"durationSec": 10.83,
+	"instrument": "harpsichord",
+	"voices": [
+		{
+			"name": "RH 1",
+			"notes": [
+				{
+					"t": 1,
+					"d": 1,
+					"midi": 63,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 1,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 1,
+					"midi": 63,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 1,
+					"midi": 65,
+					"v": 1
+				},
+				{
+					"t": 5,
+					"d": 1,
+					"midi": 58,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 1,
+					"midi": 60,
+					"v": 1
+				},
+				{
+					"t": 7,
+					"d": 1,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 8,
+					"d": 1,
+					"midi": 63,
+					"v": 1
+				},
+				{
+					"t": 9.5,
+					"d": 0.5,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 10,
+					"d": 0.5,
+					"midi": 63,
+					"v": 1
+				},
+				{
+					"t": 10.5,
+					"d": 0.5,
+					"midi": 67,
+					"v": 1
+				},
+				{
+					"t": 11,
+					"d": 0.5,
+					"midi": 65,
+					"v": 1
+				},
+				{
+					"t": 11.5,
+					"d": 0.5,
+					"midi": 63,
+					"v": 1
+				},
+				{
+					"t": 12,
+					"d": 0.5,
+					"midi": 62,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "LH 2",
+			"notes": [
+				{
+					"t": 9,
+					"d": 1,
+					"midi": 58,
+					"v": 1
+				},
+				{
+					"t": 10,
+					"d": 1,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 11,
+					"d": 1,
+					"midi": 56,
+					"v": 1
+				},
+				{
+					"t": 12,
+					"d": 1,
+					"midi": 58,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV998/bwv0998-2/bwv0998-2.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1627",
+		"license": "Creative Commons Attribution-ShareAlike 3.0",
+		"editor": "Hajo Dezelski"
+	},
+	"score": 3.687
+}

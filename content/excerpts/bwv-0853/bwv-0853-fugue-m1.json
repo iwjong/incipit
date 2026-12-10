@@ -1,0 +1,141 @@
+{
+	"id": "bwv-0853-fugue-m1",
+	"workId": "bwv-0853",
+	"movement": "Fugue",
+	"measures": [
+		1,
+		4
+	],
+	"role": "opening",
+	"difficulty": 2,
+	"tempoBpm": 74,
+	"timeSig": [
+		4,
+		4
+	],
+	"keyAtStart": "E-flat minor",
+	"durationSec": 10.54,
+	"instrument": "harpsichord",
+	"voices": [
+		{
+			"name": "one 1",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 63,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 1.5,
+					"midi": 70,
+					"v": 1
+				},
+				{
+					"t": 2.5,
+					"d": 0.5,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 0.5,
+					"midi": 70,
+					"v": 1
+				},
+				{
+					"t": 3.5,
+					"d": 0.5,
+					"midi": 68,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 0.5,
+					"midi": 66,
+					"v": 1
+				},
+				{
+					"t": 4.5,
+					"d": 0.5,
+					"midi": 68,
+					"v": 1
+				},
+				{
+					"t": 5,
+					"d": 1,
+					"midi": 70,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 1,
+					"midi": 63,
+					"v": 1
+				},
+				{
+					"t": 7,
+					"d": 1.5,
+					"midi": 68,
+					"v": 1
+				},
+				{
+					"t": 8.5,
+					"d": 0.5,
+					"midi": 66,
+					"v": 1
+				},
+				{
+					"t": 9,
+					"d": 1,
+					"midi": 65,
+					"v": 1
+				},
+				{
+					"t": 10,
+					"d": 1,
+					"midi": 70,
+					"v": 1
+				},
+				{
+					"t": 11,
+					"d": 1.5,
+					"midi": 75,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "one 2",
+			"notes": [
+				{
+					"t": 10,
+					"d": 1.5,
+					"midi": 63,
+					"v": 1
+				},
+				{
+					"t": 11.5,
+					"d": 0.5,
+					"midi": 65,
+					"v": 1
+				},
+				{
+					"t": 12,
+					"d": 1,
+					"midi": 66,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV853/bwv853b/bwv853b.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=597",
+		"license": "Public Domain",
+		"editor": "Davide Castellone"
+	},
+	"score": 4.05
+}

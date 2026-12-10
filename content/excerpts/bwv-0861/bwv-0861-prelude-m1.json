@@ -1,0 +1,206 @@
+{
+	"id": "bwv-0861-prelude-m1",
+	"workId": "bwv-0861",
+	"movement": "Prelude",
+	"measures": [
+		1,
+		2
+	],
+	"role": "opening",
+	"difficulty": 1,
+	"tempoBpm": 27,
+	"timeSig": [
+		4,
+		4
+	],
+	"keyAtStart": "G minor",
+	"durationSec": 17.78,
+	"instrument": "harpsichord",
+	"voices": [
+		{
+			"name": "up 1",
+			"notes": [
+				{
+					"t": 0,
+					"d": 4.25,
+					"midi": 79,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "down 1",
+			"notes": [
+				{
+					"t": 0,
+					"d": 0.25,
+					"midi": 58,
+					"v": 1
+				},
+				{
+					"t": 0.25,
+					"d": 0.25,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 0.5,
+					"d": 0.25,
+					"midi": 60,
+					"v": 1
+				},
+				{
+					"t": 0.75,
+					"d": 0.25,
+					"midi": 63,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 0.5,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 1.5,
+					"d": 0.25,
+					"midi": 57,
+					"v": 1
+				},
+				{
+					"t": 1.75,
+					"d": 0.25,
+					"midi": 60,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 0.25,
+					"midi": 58,
+					"v": 1
+				},
+				{
+					"t": 2.25,
+					"d": 0.25,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 2.5,
+					"d": 0.25,
+					"midi": 60,
+					"v": 1
+				},
+				{
+					"t": 2.75,
+					"d": 0.25,
+					"midi": 63,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 0.5,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 3.5,
+					"d": 0.25,
+					"midi": 57,
+					"v": 1
+				},
+				{
+					"t": 3.75,
+					"d": 0.25,
+					"midi": 60,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 0.5,
+					"midi": 58,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "down 2",
+			"notes": [
+				{
+					"t": 0,
+					"d": 0.5,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 0.5,
+					"d": 0.5,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 0.25,
+					"midi": 58,
+					"v": 1
+				},
+				{
+					"t": 1.25,
+					"d": 0.25,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 1.5,
+					"d": 0.5,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 0.5,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 2.5,
+					"d": 0.5,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 0.25,
+					"midi": 58,
+					"v": 1
+				},
+				{
+					"t": 3.25,
+					"d": 0.25,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 3.5,
+					"d": 0.5,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 4,
+					"midi": 55,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV861/BWV861_Praeludium16/BWV861_Praeludium16.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=806",
+		"license": "Public Domain",
+		"editor": "Stelios Samelis"
+	},
+	"score": 3.438
+}

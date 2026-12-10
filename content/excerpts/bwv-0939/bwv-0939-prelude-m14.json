@@ -1,0 +1,234 @@
+{
+	"id": "bwv-0939-prelude-m14",
+	"workId": "bwv-0939",
+	"movement": "Prelude",
+	"measures": [
+		14,
+		16
+	],
+	"role": "climax",
+	"difficulty": 3,
+	"tempoBpm": 76,
+	"timeSig": [
+		4,
+		4
+	],
+	"keyAtStart": "C major",
+	"durationSec": 9.47,
+	"instrument": "harpsichord",
+	"voices": [
+		{
+			"name": "upper 1",
+			"notes": [
+				{
+					"t": 0,
+					"d": 0.25,
+					"midi": 81,
+					"v": 1
+				},
+				{
+					"t": 0.25,
+					"d": 0.25,
+					"midi": 79,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 1,
+					"midi": 79,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "upper 2",
+			"notes": [
+				{
+					"t": 0.5,
+					"d": 0.25,
+					"midi": 77,
+					"v": 1
+				},
+				{
+					"t": 0.75,
+					"d": 0.25,
+					"midi": 76,
+					"v": 1
+				},
+				{
+					"t": 3.5,
+					"d": 0.25,
+					"midi": 76,
+					"v": 1
+				},
+				{
+					"t": 3.75,
+					"d": 0.25,
+					"midi": 77,
+					"v": 1
+				},
+				{
+					"t": 5,
+					"d": 2,
+					"midi": 67,
+					"v": 1
+				},
+				{
+					"t": 7,
+					"d": 1,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 8,
+					"d": 4,
+					"midi": 64,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "upper 3",
+			"notes": [
+				{
+					"t": 1,
+					"d": 0.25,
+					"midi": 74,
+					"v": 1
+				},
+				{
+					"t": 1.25,
+					"d": 0.25,
+					"midi": 72,
+					"v": 1
+				},
+				{
+					"t": 1.5,
+					"d": 0.25,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 1.75,
+					"d": 0.25,
+					"midi": 69,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 0.25,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 2.25,
+					"d": 0.25,
+					"midi": 67,
+					"v": 1
+				},
+				{
+					"t": 2.5,
+					"d": 0.25,
+					"midi": 69,
+					"v": 1
+				},
+				{
+					"t": 2.75,
+					"d": 0.25,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 0.25,
+					"midi": 72,
+					"v": 1
+				},
+				{
+					"t": 3.25,
+					"d": 0.25,
+					"midi": 74,
+					"v": 1
+				},
+				{
+					"t": 5,
+					"d": 2,
+					"midi": 72,
+					"v": 1
+				},
+				{
+					"t": 7,
+					"d": 1,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 8,
+					"d": 4,
+					"midi": 72,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "lower 1",
+			"notes": [
+				{
+					"t": 0,
+					"d": 4.5,
+					"midi": 53,
+					"v": 1
+				},
+				{
+					"t": 4.5,
+					"d": 0.5,
+					"midi": 50,
+					"v": 1
+				},
+				{
+					"t": 5,
+					"d": 0.5,
+					"midi": 52,
+					"v": 1
+				},
+				{
+					"t": 5.5,
+					"d": 0.5,
+					"midi": 48,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 1,
+					"midi": 55,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "lower 2",
+			"notes": [
+				{
+					"t": 7,
+					"d": 1,
+					"midi": 43,
+					"v": 1
+				},
+				{
+					"t": 8,
+					"d": 4,
+					"midi": 36,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV939/bwv-939/bwv-939.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1593",
+		"license": "Creative Commons Attribution-ShareAlike 3.0",
+		"editor": "Hajo Dezelski"
+	},
+	"score": 2.496
+}

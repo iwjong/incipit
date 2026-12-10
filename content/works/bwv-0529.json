@@ -1,0 +1,41 @@
+{
+	"id": "bwv-0529",
+	"catalog": "BWV",
+	"number": "529",
+	"numberEdition": "BWV2a",
+	"title": "Organ Sonata No. 5 in C major",
+	"collection": "Organ Sonatas",
+	"movements": ["Allegro", "Largo", "Allegro (third movement)"],
+	"key": "C major",
+	"scoring": "Organ",
+	"section": "Organ",
+	"whyItMatters": "The six organ sonatas are in trio form: three independent parts, one for each hand on its own manual and one for the pedal. Each sonata has three movements. Bach assembled the set in Leipzig in the late 1720s, partly from earlier pieces of his own. It is regarded as one of his masterpieces for organ and among the hardest of his organ works.",
+	"listenFor": "In the Allegro the parts start together. In the Largo the parts start together.",
+	"factSources": [
+		{
+			"fields": ["title", "collection", "key"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 529 (collection: the groups BWV 525-530 Organ Sonatas, 812-817 French Suites, 825-830 Partitas in the same list)",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements"],
+			"source": "Mutopia Project record Mutopia-2016/05/15-703 (movement headings and tempo marks in the source files; movements named as the edition names them)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=703"
+		},
+		{
+			"fields": ["scoring"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis: BWV 525-771 is the chapter Werke für Orgel (works for organ)",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#History"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2016/05/15-703): upbeat and the order of the voice entries, read from the ingested data on 2026-12-09",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=703"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Organ Sonatas (Bach)\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Organ_Sonatas_(Bach)"
+		}
+	]
+}
