@@ -31,3 +31,20 @@ export function countLevels(levels: readonly MapLevel[]): LevelCounts {
 		mastered: levels.filter((l) => l === 3).length
 	};
 }
+
+/**
+ * The works the user gets wrong most: most wrong answers first, then the most recently reviewed.
+ * For Today, so the weak spots are in view before a session.
+ */
+export function oftenMissed<W extends { id: string }>(
+	works: readonly W[],
+	progress: ReadonlyMap<string, WorkProgress>,
+	limit: number
+): { work: W; misses: number }[] {
+	return works
+		.map((work) => ({ work, card: progress.get(work.id)?.card }))
+		.filter((x) => (x.card?.lapses ?? 0) > 0)
+		.sort((a, b) => b.card!.lapses - a.card!.lapses || b.card!.lastReview - a.card!.lastReview)
+		.slice(0, limit)
+		.map((x) => ({ work: x.work, misses: x.card!.lapses }));
+}

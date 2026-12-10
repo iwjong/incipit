@@ -232,6 +232,26 @@ describe('streak', () => {
 	});
 });
 
+describe('often missed', () => {
+	it('lists the works with wrong answers, most misses first, then the latest review', async () => {
+		const { oftenMissed } = await import('./levels.ts');
+		const p = new Map([
+			['w772', progress('w772', { lapses: 1, lastReview: NOW - DAY })],
+			['w846', progress('w846', { lapses: 3 })],
+			['w988', progress('w988', { lapses: 0 })],
+			['w1006', progress('w1006', { lapses: 1, lastReview: NOW })],
+			['w1007', progress('w1007', { lapses: 2 })]
+		]);
+		const got = oftenMissed(WORKS, p, 3);
+		expect(got.map((x) => [x.work.id, x.misses])).toEqual([
+			['w846', 3],
+			['w1007', 2],
+			['w1006', 1]
+		]);
+		expect(oftenMissed(WORKS, new Map(), 3)).toEqual([]);
+	});
+});
+
 describe('map levels', () => {
 	it('fills heard, learned and mastered', async () => {
 		const { mapLevel, countLevels } = await import('./levels.ts');

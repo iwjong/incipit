@@ -19,6 +19,10 @@ export const en = {
 	'today.dueLabel': 'Due for review',
 	'today.streakLabel': 'Streak',
 	'today.newLabel': '{count} new works waiting',
+	'today.missedTitle': 'Often missed',
+	'today.missedNone': 'Works you get wrong will show here, so you can look at them again.',
+	'today.missedOnce': 'Wrong once',
+	'today.missedCount': 'Wrong {count} times',
 
 	'play.title': 'Session',
 	'play.progress': 'Card {n} of {total}',

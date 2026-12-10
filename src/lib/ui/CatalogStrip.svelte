@@ -35,7 +35,7 @@
 		</span>
 	{/each}
 </div>
-<p class="small">
+<p class="small caption">
 	{t('map.counts', { learned: counts.learned, total: counts.total })}
 </p>
 
@@ -77,5 +77,9 @@
 
 	.mark-3 {
 		height: 100%;
+	}
+
+	.caption {
+		margin-top: var(--space-3);
 	}
 </style>

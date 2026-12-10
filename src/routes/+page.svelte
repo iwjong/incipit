@@ -5,10 +5,13 @@
 	import { APP_NAME, SESSION } from '#lib/config.ts';
 	import { sessionWorks } from '#lib/content/works.ts';
 	import { t } from '#lib/i18n/index.ts';
+	import { workList } from '#lib/content/works.ts';
+	import { countLevels, mapLevel, oftenMissed } from '#lib/srs/levels.ts';
 	import { chooseWorks, dueWorks } from '#lib/srs/session.ts';
 	import { currentStreak, loadProgress } from '#lib/store/progress.ts';
 	import { loadSettings } from '#lib/store/settings.ts';
 	import type { WorkProgress } from '#lib/srs/session.ts';
+	import portrait from '#lib/ui/bach-small.webp';
 	import CatalogStrip from '#lib/ui/CatalogStrip.svelte';
 	import Icon from '#lib/ui/Icon.svelte';
 	import ThemeToggle from '#lib/ui/ThemeToggle.svelte';
@@ -18,6 +21,10 @@
 	let streak = $state(0);
 	let size = $state<number>(SESSION.cardsPerSession);
 	let progressMap = $state.raw<ReadonlyMap<string, WorkProgress>>(new Map());
+
+	const levels = $derived(countLevels(workList.map((w) => mapLevel(progressMap.get(w.id)))));
+	/** The three works with the most wrong answers. */
+	const missed = $derived(oftenMissed(workList, progressMap, 3));
 
 	onMount(() => {
 		void (async () => {
@@ -51,13 +58,15 @@
 
 <main class="page today">
 	<header class="page-head">
+		<!-- Decorative: the name beside it says what the app is. -->
+		<img class="portrait" src={portrait} alt="" width="32" height="32" />
 		<h1>{APP_NAME}</h1>
 		<ThemeToggle />
 		<a class="btn-icon" href={resolve('/settings')} aria-label={t('nav.settings')}>
 			<Icon name="gear-six" />
 		</a>
 	</header>
-	<p>{t('app.tagline')}</p>
+	<p class="tagline">{t('app.tagline')}</p>
 
 	<dl class="stats">
 		<div>
@@ -70,10 +79,48 @@
 		</div>
 	</dl>
 
+	<dl class="levels">
+		<div>
+			<dt class="label">{t('map.level1')}</dt>
+			<dd class="quiz num">{levels.heard}</dd>
+		</div>
+		<div>
+			<dt class="label">{t('map.level2')}</dt>
+			<dd class="quiz num">{levels.learned}</dd>
+		</div>
+		<div>
+			<dt class="label">{t('map.level3')}</dt>
+			<dd class="quiz num">{levels.mastered}</dd>
+		</div>
+	</dl>
+
 	<div class="progress">
 		<CatalogStrip progress={progressMap} />
-		{#if fresh > 0}<p class="small">{t('today.newLabel', { count: fresh })}</p>{/if}
+		{#if fresh > 0}<p class="small waiting">{t('today.newLabel', { count: fresh })}</p>{/if}
 	</div>
+
+	<section class="section missed" aria-labelledby="missed-title">
+		<h2 id="missed-title">{t('today.missedTitle')}</h2>
+		{#if missed.length}
+			<ul class="rows" role="list">
+				{#each missed as { work, misses } (work.id)}
+					<li>
+						<a class="row" href={resolve('/library/[workId]', { workId: work.id })}>
+							<span class="name">
+								<strong>BWV {work.number}</strong>
+								{work.title}
+							</span>
+							<span class="count">
+								{misses === 1 ? t('today.missedOnce') : t('today.missedCount', { count: misses })}
+							</span>
+						</a>
+					</li>
+				{/each}
+			</ul>
+		{:else}
+			<p>{t('today.missedNone')}</p>
+		{/if}
+	</section>
 
 	<a class="btn-primary cta" href={resolve('/play')} onclick={start}>
 		<Icon name="play" size={20} />
@@ -105,6 +152,54 @@
 	.stats > div + div {
 		padding-left: var(--space-4);
 		border-left: 1px solid var(--line);
+	}
+
+	/* How far the user is: three counts in one ruled row. */
+	.levels {
+		display: grid;
+		grid-template-columns: repeat(3, 1fr);
+		border-bottom: 1px solid var(--line);
+	}
+
+	.levels > div {
+		display: grid;
+		gap: var(--space-1);
+		padding: var(--space-3) 0;
+	}
+
+	.levels > div + div {
+		padding-left: var(--space-4);
+		border-left: 1px solid var(--line);
+	}
+
+	/* The two caption lines sit midway between the strip and this rule: 16 px above and below. */
+	.missed {
+		margin-top: var(--space-4);
+		margin-bottom: var(--space-8);
+	}
+
+	.name {
+		min-width: 0;
+		padding: var(--space-2) 0;
+	}
+
+	.count {
+		flex: none;
+	}
+
+	.waiting {
+		max-width: none;
+	}
+
+	/* Room between the header line and the sentence under it. */
+	.tagline {
+		margin-top: var(--space-3);
+	}
+
+	.portrait {
+		flex: none;
+		margin-right: var(--space-2);
+		border-radius: var(--radius);
 	}
 
 	.progress {
