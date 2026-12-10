@@ -85,3 +85,16 @@ test('works offline once the service worker is installed', async ({ page, contex
 		await expect(page.getByRole('heading', { level: 1 })).toHaveText(heading);
 	}
 });
+
+test('the theme button switches light and dark and the choice survives a reload', async ({
+	page
+}) => {
+	await page.goto('./');
+	await page.getByRole('button', { name: 'Switch to dark mode' }).click();
+	await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+	await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(10, 10, 10)');
+	await page.reload();
+	await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+	await page.getByRole('button', { name: 'Switch to light mode' }).click();
+	await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(216, 62, 3)');
+});
