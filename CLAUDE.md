@@ -100,9 +100,9 @@ UI or routing. Do not report work as done if one of these fails.
   and on em or en dashes.
 - Design rules live in the header of `src/lib/ui/tokens.css`; read it before any UI change.
   Colour: orange paper (`--bg`), black ink (`--text`, all text: there is no grey), red (`--accent`)
-  only for a button that replaces or erases data, white (`--signal`) only for sound that plays now,
-  the focus ring and the primary button (`.btn-primary`: white, paper with an ink border when
-  hovered or pressed). Selected or pressed = ink and paper swapped. Lines are 1 px: `--line` for dividers,
+  only for a button that replaces or erases data, white (`--signal`) only for sound that plays now
+  and the focus ring. Every button, the primary one too, is an empty frame in ink that fills with
+  ink when hovered or pressed. Selected or pressed = ink and paper swapped. Lines are 1 px: `--line` for dividers,
   `--text` for control borders. Type: Schibsted Grotesk (self-hosted, no italic), weights 400 and
   700, four sizes. Every title, heading and body text is `--text-base` (titles in bold); `.quiz`
   (28) is for quiz content and `.display` (64 to 96) for BWV numbers and scores. Do not size up
