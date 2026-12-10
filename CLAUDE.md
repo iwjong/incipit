@@ -74,6 +74,14 @@ UI or routing. Do not report work as done if one of these fails.
   plays its excerpt the moment it appears; no play button, replay or voice controls on the front.
   A swipe left (or "Next card") brings the next card, and that tap/swipe is the gesture that lets
   sound start. Only a page opened directly shows a one-time "Tap to start listening" overlay.
+- One card asks one question, answered with one tap from three options (owner's decision,
+  overrides the brief's work, number and movement steps): the name of the work for a new or
+  missed work, its BWV number for a known one, either for one being learned (`questionKind`).
+  Options are always works of the app, so the back can play a wrong choice. Grades: number right
+  = `full`, name right = `work`, else `wrong` (`gradeOf`). There is no typed answer and no
+  movement question.
+- The card back states the right answer once (`WorkFacts`, large). A wrong choice is one row
+  above it. Each has a play button: the back may replay sound, the front never has controls.
 - Pure logic, unit-tested: `src/lib/srs/scheduler.ts` (SM-2 behind a `Scheduler` interface),
   `session.ts` (session mix, excerpt by level, answer options), `streak.ts`.
 - IndexedDB through Dexie in `src/lib/store/`. Open it lazily (`db()`): pages are prerendered.

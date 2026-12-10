@@ -33,7 +33,7 @@ export const SRS = {
 	/** A work is "well known" once its interval reaches this many days. */
 	knownDays: 21,
 	/** Options per answer step: the right one plus distractors. */
-	options: 4
+	options: 3
 } as const;
 
 /** Swipe distance in CSS pixels that counts as "next card". */

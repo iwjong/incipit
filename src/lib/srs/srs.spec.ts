@@ -2,14 +2,12 @@ import { describe, expect, it } from 'vitest';
 import { SRS } from '../config.ts';
 import { difficultiesFor, levelOf, quality, sm2, type CardState } from './scheduler.ts';
 import {
+	buildCard,
 	buildSession,
 	chooseWorks,
-	movementOptions,
-	normalizeNumber,
-	numberDistractors,
-	numberMatches,
+	gradeOf,
 	pickExcerpt,
-	workByNumber,
+	questionKind,
 	workDistractors,
 	type SessionExcerpt,
 	type SessionWork,
@@ -57,12 +55,6 @@ const WORKS: SessionWork[] = [
 	work('w1007', '1007', 'Chamber music'),
 	work('wanh', 'Anh. 114', 'Appendix (Anhang)')
 ];
-const SECTIONS = [
-	{ from: 772, to: 994, label: 'Keyboard' },
-	{ from: 1001, to: 1040, label: 'Chamber music' },
-	{ series: 'Anh.', from: 1, to: 213, label: 'Appendix (Anhang)' }
-];
-
 function state(partial: Partial<CardState>): CardState {
 	return {
 		repetitions: 1,
@@ -154,49 +146,35 @@ describe('excerpt choice by level', () => {
 describe('answer options', () => {
 	it('takes work distractors from the same section first', () => {
 		const ids = workDistractors(WORKS[0], WORKS, seeded(1));
-		expect(ids).toHaveLength(3);
-		expect(ids.slice(0, 2).sort()).toEqual(['w846', 'w988']);
-		expect(ids).not.toContain('w772');
+		expect(ids.sort()).toEqual(['w846', 'w988']);
 	});
 
-	it('never offers a right number as a distractor, and stays in the section range', () => {
-		for (let seed = 0; seed < 30; seed++) {
-			const nums = numberDistractors(WORKS[3], WORKS, SECTIONS, seeded(seed));
-			expect(nums).toHaveLength(3);
-			expect(nums).toContain('1007');
-			expect(nums).not.toContain('1006');
-			expect(nums).not.toContain('1006.1');
-			for (const n of nums) expect(Number(n)).toBeGreaterThanOrEqual(1001);
-		}
-		const anh = numberDistractors(WORKS[5], WORKS, SECTIONS, seeded(3));
-		expect(anh.every((n) => /^Anh\. \d+$/.test(n) && n !== 'Anh. 114')).toBe(true);
+	it('fills up from other sections when the section is small', () => {
+		const ids = workDistractors(WORKS[5], WORKS, seeded(1));
+		expect(ids).toHaveLength(2);
+		expect(ids).not.toContain('wanh');
 	});
 
-	it('accepts typed numbers loosely, including BWV3 numbers', () => {
-		expect(normalizeNumber(' BWV 846 ')).toBe('846');
-		expect(numberMatches(WORKS[5], 'anh 114')).toBe(true);
-		expect(numberMatches(WORKS[5], 'Anh. 114')).toBe(true);
-		expect(numberMatches(WORKS[3], '1006.1')).toBe(true);
-		expect(numberMatches(WORKS[3], '10061')).toBe(false);
-		expect(numberMatches(WORKS[3], '')).toBe(false);
+	it('asks a new or missed work by name and a known one by number', () => {
+		expect(questionKind('new', seeded(1))).toBe('work');
+		expect(questionKind('missed', seeded(1))).toBe('work');
+		expect(questionKind('known', seeded(1))).toBe('number');
+		const kinds = new Set(
+			Array.from({ length: 20 }, (_, i) => questionKind('learning', seeded(i)))
+		);
+		expect([...kinds].sort()).toEqual(['number', 'work']);
 	});
 
-	it('finds the work a chosen number belongs to, for feedback on a wrong number', () => {
-		expect(workByNumber(WORKS, 'Anh. 114')).toBe(WORKS[5]);
-		expect(workByNumber(WORKS, 'bwv 1006.1')).toBe(WORKS[3]);
-		expect(workByNumber(WORKS, '9999')).toBeUndefined();
-		expect(workByNumber(WORKS, '')).toBeUndefined();
-	});
-
-	it('asks for the movement only for deep excerpts of multi-movement works', () => {
-		const w = work('x', '1', 'S', {
-			movements: ['Prelude', 'Fugue'],
-			excerpts: [ex('p', 1, 'Prelude'), ex('f', 2, 'Fugue')]
-		});
-		expect(movementOptions(w, w.excerpts[0], seeded(1))).toBeNull();
-		expect(movementOptions(w, w.excerpts[1], seeded(1))?.sort()).toEqual(['Fugue', 'Prelude']);
-		const single = work('y', '2', 'S', { excerpts: [ex('a', 1, 'Menuet'), ex('b', 2, 'Menuet')] });
-		expect(movementOptions(single, single.excerpts[1], seeded(1))).toBeNull();
+	it('grades one tap: number right is full, name right is work, anything else wrong', () => {
+		const byName = buildCard(WORKS[0], WORKS, undefined, seeded(1));
+		expect(byName.kind).toBe('work');
+		expect(gradeOf(byName, 'w772')).toBe('work');
+		expect(gradeOf(byName, 'w846')).toBe('wrong');
+		const known = progress('w772', { intervalDays: SRS.knownDays });
+		const byNumber = buildCard(WORKS[0], WORKS, known, seeded(1));
+		expect(byNumber.kind).toBe('number');
+		expect(gradeOf(byNumber, 'w772')).toBe('full');
+		expect(gradeOf(byNumber, 'w988')).toBe('wrong');
 	});
 });
 
@@ -204,13 +182,13 @@ describe('session', () => {
 	const settings = { cardsPerSession: 10, maxNewPerSession: 3 };
 
 	it('starts a first session with at most the new-work limit', () => {
-		const cards = buildSession(WORKS, SECTIONS, new Map(), settings, NOW, seeded(4));
+		const cards = buildSession(WORKS, new Map(), settings, NOW, seeded(4));
 		expect(cards).toHaveLength(3);
 		for (const c of cards) {
 			expect(c.excerpt.difficulty).toBe(1);
-			expect(c.workOptions).toContain(c.workId);
-			expect(new Set(c.workOptions).size).toBe(4);
-			expect(new Set(c.numberOptions).size).toBe(4);
+			expect(c.kind).toBe('work');
+			expect(c.options).toContain(c.workId);
+			expect(new Set(c.options).size).toBe(3);
 		}
 	});
 
@@ -230,8 +208,8 @@ describe('session', () => {
 	});
 
 	it('is deterministic for the same random source', () => {
-		const a = buildSession(WORKS, SECTIONS, new Map(), settings, NOW, seeded(9));
-		const b = buildSession(WORKS, SECTIONS, new Map(), settings, NOW, seeded(9));
+		const a = buildSession(WORKS, new Map(), settings, NOW, seeded(9));
+		const b = buildSession(WORKS, new Map(), settings, NOW, seeded(9));
 		expect(a).toEqual(b);
 	});
 });

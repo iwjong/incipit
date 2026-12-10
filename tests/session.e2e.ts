@@ -31,14 +31,14 @@ test.beforeEach(async ({ page }) => {
 const roll = (page: Page) =>
 	page.getByRole('img', { name: 'Notes of the excerpt, drawn as a piano roll' });
 
-/** Answer whatever steps the card asks, always taking the first option. */
+/** One question per card, three options, one tap: take the first option. */
 async function answer(page: Page) {
-	await page.getByRole('heading', { name: 'Which work is this?' }).waitFor();
+	await page.getByRole('heading', { name: /Which work is this\?|Which BWV number\?/ }).waitFor();
+	await expect(page.locator('.sheet .option')).toHaveCount(3);
 	await page.locator('.sheet .option').first().click();
-	for (const step of ['Which BWV number?', 'Which movement?']) {
-		const heading = page.getByRole('heading', { name: step });
-		if (await heading.isVisible()) await page.locator('.sheet .option').first().click();
-	}
+	await expect(
+		page.getByRole('button', { name: /Hear it again|Hear the right answer/ })
+	).toBeVisible();
 	await expect(page.getByRole('button', { name: /Next card|See results/ })).toBeVisible();
 }
 
@@ -71,6 +71,9 @@ test('a session plays each card on arrival and moves on by swipe', async ({ page
 	await answer(page);
 	await expect(page.locator('.facts-root .number')).toHaveText(/^BWV (\d+|Anh\. \d+)$/);
 	await expect(page.locator('.verdict-title')).toHaveText(/^\s*(Correct|Wrong work|Wrong number)$/);
+	await expect(page.getByText('Right answer')).toHaveCount(
+		(await page.getByRole('button', { name: 'Hear your choice' }).count()) > 0 ? 1 : 0
+	);
 	await expect(page.getByText('Catalog section')).toBeVisible();
 
 	// Swipe brings the next card, which plays at once.

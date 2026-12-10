@@ -3,9 +3,10 @@
 	import { INSTRUMENTS } from '#lib/audio/instruments.ts';
 	import type { Excerpt, Work } from '#lib/content/types.ts';
 	import { t } from '#lib/i18n/index.ts';
-	import type { AnswerResult, Chosen } from '#lib/srs/session.ts';
+	import type { AnswerResult, Heard } from '#lib/srs/session.ts';
 	import Icon from './Icon.svelte';
 	import PianoRoll from './PianoRoll.svelte';
+	import PlayButton from './PlayButton.svelte';
 	import WorkFacts from './WorkFacts.svelte';
 
 	interface Props {
@@ -13,32 +14,28 @@
 		excerpt: Excerpt | null;
 		/** Set once the user has answered: the card turns to its back. */
 		result: AnswerResult | null;
-		/** Present when the answer was wrong. */
-		chosen?: Chosen | null;
-		/** Plays the work's opening; absent when this excerpt is the opening. */
-		onopening?: () => void;
+		/** The work the user chose, when it was the wrong one. */
+		chosen?: Work | null;
+		/** What the back can play: the wrong choice and the opening only when they have an excerpt. */
+		canHear: Record<Heard, boolean>;
+		/** What plays now, started from the back. */
+		hearing: Heard | null;
+		onhear: (what: Heard) => void;
 	}
-	let { work, excerpt, result, chosen = null, onopening }: Props = $props();
+	let { work, excerpt, result, chosen = null, canHear, hearing, onhear }: Props = $props();
 
 	const revealed = $derived(result !== null);
 	const instrument = $derived(excerpt ? t(INSTRUMENTS[excerpt.instrument].label) : '');
 	const playing = $derived(engine.state === 'playing');
-
-	const verdict = $derived.by(() => {
-		if (!result) return null;
-		if (result.grade === 'wrong')
-			return { right: false, title: t('verdict.wrongTitle'), body: t('verdict.wrong') };
-		if (result.grade === 'work')
-			return { right: false, title: t('verdict.numberTitle'), body: t('verdict.number') };
-		return {
-			right: true,
-			title: t('verdict.fullTitle'),
-			body: result.typed ? t('verdict.fullTyped') : t('verdict.full')
-		};
-	});
-	const keysDiffer = $derived(
-		result?.grade === 'wrong' && !!chosen?.key && !!work.key && chosen.key !== work.key
+	const right = $derived(result !== null && result.grade !== 'wrong');
+	const title = $derived(
+		right
+			? t('verdict.fullTitle')
+			: result?.kind === 'number'
+				? t('verdict.numberTitle')
+				: t('verdict.wrongTitle')
 	);
+	const keysDiffer = $derived(!!chosen?.key && !!work.key && chosen.key !== work.key);
 </script>
 
 <div class="card" class:revealed>
@@ -58,55 +55,54 @@
 		{/if}
 	</div>
 
-	<!-- The back is rendered only after the answer, so nothing gives the work away early. -->
+	<!-- The back is rendered only after the answer, so nothing gives the work away early.
+	     The right answer is stated once, large; a wrong choice is one row above it. -->
 	<div class="face back surface" inert={!revealed} aria-hidden={!revealed}>
-		{#if result && verdict}
-			<div class="verdict" class:wrong={!verdict.right} role="status">
-				<p class="verdict-title quiz">
-					<Icon name={verdict.right ? 'check-circle' : 'x-circle'} size={32} />
-					{verdict.title}
-				</p>
-				<p>{verdict.body}</p>
+		{#if result}
+			<p class="verdict-title quiz" role="status">
+				<Icon name={right ? 'check-circle' : 'x-circle'} size={32} />
+				{title}
+			</p>
 
-				{#if chosen}
-					<dl class="compare">
-						<div>
-							<dt class="label">{result.typed ? t('verdict.youTyped') : t('verdict.youChose')}</dt>
-							<dd>
-								<span class="pick num">{chosen.number}</span>
-								<span class="small">{chosen.title || t('verdict.notInApp')}</span>
-							</dd>
-						</div>
-						<div>
-							<dt class="label">{t('verdict.answer')}</dt>
-							<dd>
-								<span class="pick num">BWV {work.number}</span>
-								<span class="small">{work.title}</span>
-							</dd>
-						</div>
-					</dl>
-					{#if keysDiffer}
-						<p>{t('verdict.keys', { chosen: chosen.key!, right: work.key })}</p>
+			{#if chosen}
+				<div class="hear">
+					<div>
+						<p>{t('verdict.youChose')}</p>
+						<p><strong class="num">BWV {chosen.number}</strong> {chosen.title}</p>
+						{#if keysDiffer}
+							<p>{t('verdict.keys', { chosen: chosen.key, right: work.key })}</p>
+						{/if}
+					</div>
+					{#if canHear.chosen}
+						<PlayButton
+							label={t('verdict.hearChoice')}
+							playing={hearing === 'chosen' && engine.state === 'playing'}
+							loading={hearing === 'chosen' && engine.state === 'loading'}
+							onclick={() => onhear('chosen')}
+						/>
 					{/if}
-				{/if}
+				</div>
+			{/if}
 
-				{#if result.movementRight !== null && excerpt?.movement}
-					<p>
-						{result.movementRight
-							? t('verdict.movementRight')
-							: t('verdict.movementWrong', {
-									chosen: result.chosenMovement ?? '',
-									movement: excerpt.movement
-								})}
-					</p>
-				{/if}
+			<div class="answer">
+				<div class="hear">
+					<p>{chosen ? t('verdict.answer') : t('verdict.heard')}</p>
+					<PlayButton
+						label={chosen ? t('verdict.hearAnswer') : t('verdict.hearAgain')}
+						playing={hearing === 'answer' && engine.state === 'playing'}
+						loading={hearing === 'answer' && engine.state === 'loading'}
+						onclick={() => onhear('answer')}
+					/>
+				</div>
+				<WorkFacts {work} {excerpt} />
 			</div>
 
-			<WorkFacts {work} {excerpt} />
-
-			{#if onopening}
-				<button type="button" class="btn opening" onclick={onopening}>
-					<Icon name="play" size={20} />
+			{#if canHear.opening}
+				<button type="button" class="btn opening" onclick={() => onhear('opening')}>
+					<Icon
+						name={hearing === 'opening' && engine.state !== 'idle' ? 'pause' : 'play'}
+						size={20}
+					/>
 					{t('back.hearOpening')}
 				</button>
 			{/if}
@@ -233,40 +229,30 @@
 		background: var(--fill);
 	}
 
-	/* The verdict says in words what happened, at quiz size. The icon only repeats it. */
-	.verdict {
-		display: grid;
-		gap: var(--space-3);
-	}
-
+	/* The verdict in words, at quiz size. The icon only repeats it. */
 	.verdict-title {
 		display: flex;
 		align-items: center;
 		gap: var(--space-2);
 	}
 
-	/* What you chose against the right answer: two ruled rows, number in bold. */
-	.compare {
-		display: grid;
-		border-top: 1px solid var(--line);
-	}
-
-	.compare > div {
-		display: grid;
-		grid-template-columns: 6.5rem 1fr;
-		align-items: baseline;
+	/* A line of text with the button that plays it. */
+	.hear {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
 		gap: var(--space-3);
+		min-height: var(--tap-primary);
+	}
+
+	.back > .hear {
 		padding: var(--space-3) 0;
-		border-bottom: 1px solid var(--line);
+		border-block: 1px solid var(--line);
 	}
 
-	.compare dd {
+	.answer {
 		display: grid;
-		gap: 2px;
-	}
-
-	.pick {
-		font-weight: var(--weight-bold);
+		gap: var(--space-2);
 	}
 
 	.opening {
