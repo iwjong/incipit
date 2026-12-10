@@ -1,0 +1,37 @@
+{
+	"id": "bwv-1002",
+	"catalog": "BWV",
+	"number": "1002",
+	"numberEdition": "BWV2a",
+	"title": "Partita No. 1 in B minor",
+	"collection": "Sonatas and Partitas for Solo Violin",
+	"movements": ["Allemanda"],
+	"key": "B minor",
+	"year": "1720",
+	"scoring": "Solo violin",
+	"section": "Chamber music",
+	"whyItMatters": "Bach finished the six works for violin alone by 1720 and called them six solos for violin without bass. They were printed only in 1802 and were little played until the violinist Joseph Joachim took them up. Three are sonatas in four movements and three are partitas made of dances. In this partita each movement is followed by a variation, called a double, and a bourrée takes the place of the usual gigue.",
+	"listenFor": "The Allemanda is in 4/4 and starts on a short upbeat. It has dotted rhythms and chords of up to four notes.",
+	"factSources": [
+		{
+			"fields": ["title", "collection", "key"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 1002",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements", "scoring", "year"],
+			"source": "Mutopia Project record Mutopia-2013/01/12-180 (movement headings or titles, instrumentation field, date field; only the movements the app has are listed)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=180"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Sonatas and Partitas for Solo Violin (Bach)\", read on 2026-12-09",
+			"url": "https://en.wikipedia.org/wiki/Sonatas_and_Partitas_for_Solo_Violin_(Bach)"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (see the Mutopia record above): meter, upbeat, order of the voice entries and the opening notes, read from the ingested data on 2026-12-09",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=180"
+		}
+	]
+}

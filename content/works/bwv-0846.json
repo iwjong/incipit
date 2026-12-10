@@ -9,8 +9,8 @@
 	"key": "C major",
 	"scoring": "Keyboard",
 	"section": "Keyboard",
-	"whyItMatters": "",
-	"listenFor": "",
+	"whyItMatters": "The Well-Tempered Clavier has a prelude and a fugue in each of the 24 major and minor keys. Book 1 is dated 1722; Bach wrote on its title page that it was for young people who want to learn and for the pleasure of those who already play well. It moves up by half steps from C major, and each major key is followed by the minor key on the same note. This pair in C major opens the book.",
+	"listenFor": "Each bar of the Prelude spreads one chord from the bottom up and plays the pattern twice. The Fugue subject begins alone and climbs the scale from C to G; it comes again from G in bar 4 and from a low C in bar 5.",
 	"factSources": [
 		{
 			"fields": ["title", "collection", "key"],
@@ -26,6 +26,16 @@
 			"fields": ["scoring"],
 			"source": "Wikipedia, Bach-Werke-Verzeichnis: BWV 772-994 is the chapter Werke für Klavier (keyboard compositions)",
 			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#History"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"The Well-Tempered Clavier\", read on 2026-12-09",
+			"url": "https://en.wikipedia.org/wiki/The_Well-Tempered_Clavier"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2011/09/12-5 and the others listed in Credits): meter, order of the voice entries and the opening notes, read from the ingested data on 2026-12-09",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=5"
 		}
 	]
 }

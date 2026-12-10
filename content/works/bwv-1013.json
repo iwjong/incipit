@@ -1,0 +1,35 @@
+{
+	"id": "bwv-1013",
+	"catalog": "BWV",
+	"number": "1013",
+	"numberEdition": "BWV2a",
+	"title": "Partita in A minor for solo flute",
+	"movements": ["Allemande"],
+	"key": "A minor",
+	"scoring": "Solo flute",
+	"section": "Chamber music",
+	"whyItMatters": "This piece is for flute alone, in four movements. Its date is uncertain; because it is harder to play than the flute part of the Fifth Brandenburg Concerto, it is placed after 1723. One manuscript from the eighteenth century survives, and it calls the piece a solo for transverse flute. The title Partita comes from editors of the twentieth century.",
+	"listenFor": "The Allemande is in 4/4 and starts on an upbeat. It is a single line that begins in running sixteenth notes.",
+	"factSources": [
+		{
+			"fields": ["title", "key"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 1013",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements", "scoring"],
+			"source": "Mutopia Project record Mutopia-2017/10/31-1528 (movement headings or titles, instrumentation field; only the movements the app has are listed)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1528"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Partita in A minor for solo flute (Bach)\", read on 2026-12-09",
+			"url": "https://en.wikipedia.org/wiki/Partita_in_A_minor_for_solo_flute_(Bach)"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (see the Mutopia record above): meter, upbeat, order of the voice entries and the opening notes, read from the ingested data on 2026-12-09",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1528"
+		}
+	]
+}

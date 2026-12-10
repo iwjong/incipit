@@ -25,8 +25,8 @@
 	"year": "1720",
 	"scoring": "Solo violin",
 	"section": "Chamber music",
-	"whyItMatters": "",
-	"listenFor": "",
+	"whyItMatters": "Bach finished the six works for violin alone by 1720 and called them six solos for violin without bass. They were printed only in 1802 and were little played until the violinist Joseph Joachim took them up. Three are sonatas in four movements and three are partitas made of dances. This partita in E major is the last work of the set. Bach used its Preludio again in two cantatas, BWV 120a and BWV 29.",
+	"listenFor": "The Preludio is in 3/4 and is almost all sixteenth notes. It starts on a high E after a short rest.",
 	"factSources": [
 		{
 			"fields": ["title", "collection", "key", "altNumbers"],
@@ -36,6 +36,21 @@
 		{
 			"fields": ["movements", "year", "scoring"],
 			"source": "Mutopia Project records for BWV 1006, Mutopia-2008/07/13-1469 and the six that follow (titles, date and instrumentation fields; edition: Bach-Gesellschaft Edition 1879 Band 27.1)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1469"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Sonatas and Partitas for Solo Violin (Bach)\", read on 2026-12-09",
+			"url": "https://en.wikipedia.org/wiki/Sonatas_and_Partitas_for_Solo_Violin_(Bach)"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Partita for Violin No. 3 (Bach)\", read on 2026-12-09",
+			"url": "https://en.wikipedia.org/wiki/Partita_for_Violin_No._3_(Bach)"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2008/07/13-1469 and the others listed in Credits): meter, order of the voice entries and the opening notes, read from the ingested data on 2026-12-09; the remark on the movement as a whole from the Wikipedia article above",
 			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1469"
 		}
 	]

@@ -78,6 +78,11 @@ export const Work = z.strictObject({
 	whyItMatters: z.string(),
 	listenFor: z.string(),
 	attributionNote: z.string().optional(),
+	/**
+	 * The owner's reason for shipping the work although the key check reads its opening as another
+	 * key. Only the owner grants this; the stated key must have a fact source. The report lists it.
+	 */
+	keyCheckWaiver: z.string().min(20).optional(),
 	factSources: z.array(FactSource),
 	reviewedBy: z.string().optional()
 });

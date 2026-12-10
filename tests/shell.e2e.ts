@@ -12,10 +12,10 @@ test('Today shows one primary action and the tab bar', async ({ page }) => {
 test('tabs navigate and mark the current page', async ({ page }) => {
 	await page.goto('./');
 	const nav = page.getByRole('navigation', { name: 'Main' });
-	await nav.getByRole('link', { name: 'Map' }).click();
-	await expect(page).toHaveURL(/\/map$/);
-	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Catalog map');
-	await expect(nav.getByRole('link', { name: 'Map' })).toHaveAttribute('aria-current', 'page');
+	await nav.getByRole('link', { name: 'BWV' }).click();
+	await expect(page).toHaveURL(/\/bwv$/);
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('BWV');
+	await expect(nav.getByRole('link', { name: 'BWV' })).toHaveAttribute('aria-current', 'page');
 
 	await nav.getByRole('link', { name: 'Library' }).click();
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Library');
@@ -77,7 +77,7 @@ test('works offline once the service worker is installed', async ({ page, contex
 	await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
 	await context.setOffline(true);
 	for (const [path, heading] of [
-		['map', 'Catalog map'],
+		['bwv', 'BWV'],
 		['./', 'Incipit'],
 		['settings', 'Settings']
 	]) {
@@ -97,4 +97,23 @@ test('the theme button switches light and dark and the choice survives a reload'
 	await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
 	await page.getByRole('button', { name: 'Switch to light mode' }).click();
 	await expect(page.locator('body')).toHaveCSS('background-color', 'rgb(216, 62, 3)');
+});
+
+test('the BWV tab explains the number groups and tests them with one tap', async ({ page }) => {
+	await page.goto('./');
+	await page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'BWV' }).click();
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('BWV');
+	const portrait = page.getByRole('img', { name: 'Portrait of Johann Sebastian Bach' });
+	await expect(portrait).toBeVisible();
+	await expect.poll(() => portrait.evaluate((img: HTMLImageElement) => img.naturalWidth)).toBe(640);
+	await expect(page.getByText('BWV 1007 to 1012')).toBeVisible();
+
+	await page.getByRole('button', { name: 'Test yourself' }).click();
+	await expect(page.getByRole('heading', { name: /Where does BWV .+ belong\?/ })).toBeVisible();
+	await expect(page.locator('.sheet .option')).toHaveCount(3);
+	await page.locator('.sheet .option').first().click();
+	await expect(page.getByText(/^(0|1) of 1 right$/)).toBeVisible();
+	await expect(page.getByText(/BWV .+ belongs to .+\./)).toBeVisible();
+	await page.getByRole('button', { name: 'Next question' }).click();
+	await expect(page.locator('.sheet .option')).toHaveCount(3);
 });

@@ -39,6 +39,7 @@ export const sessionWorks: readonly SessionWork[] = shipped.map((m) => {
 		altNumbers: (w.altNumbers ?? []).map((a) => a.number),
 		title: w.title,
 		section: w.section,
+		scoring: w.scoring ?? '',
 		movements: w.movements ?? [],
 		excerpts: m.excerpts
 	};

@@ -33,7 +33,7 @@ const roll = (page: Page) =>
 
 /** One question per card, three options, one tap: take the first option. */
 async function answer(page: Page) {
-	await page.getByRole('heading', { name: /Which work is this\?|Which BWV number\?/ }).waitFor();
+	await page.getByRole('heading', { name: 'Which work is this?' }).waitFor();
 	await expect(page.locator('.sheet .option')).toHaveCount(3);
 	await page.locator('.sheet .option').first().click();
 	await expect(
@@ -44,10 +44,11 @@ async function answer(page: Page) {
 
 async function swipeLeft(page: Page) {
 	const box = (await page.locator('.stage').boundingBox())!;
-	const y = box.y + box.height * 0.3;
-	await page.mouse.move(box.x + box.width * 0.8, y);
+	// Start on the text of the card back, clear of its play buttons (a drag from a button is a tap).
+	const y = box.y + box.height * 0.6;
+	await page.mouse.move(box.x + box.width * 0.6, y);
 	await page.mouse.down();
-	await page.mouse.move(box.x + box.width * 0.5, y, { steps: 4 });
+	await page.mouse.move(box.x + box.width * 0.4, y, { steps: 4 });
 	await page.mouse.move(box.x + box.width * 0.1, y, { steps: 4 });
 	await page.mouse.up();
 }
@@ -70,7 +71,7 @@ test('a session plays each card on arrival and moves on by swipe', async ({ page
 
 	await answer(page);
 	await expect(page.locator('.facts-root .number')).toHaveText(/^BWV (\d+|Anh\. \d+)$/);
-	await expect(page.locator('.verdict-title')).toHaveText(/^\s*(Correct|Wrong work|Wrong number)$/);
+	await expect(page.locator('.verdict-title')).toHaveText(/^\s*(Correct|Wrong)$/);
 	await expect(page.getByText('Right answer')).toHaveCount(
 		(await page.getByRole('button', { name: 'Hear your choice' }).count()) > 0 ? 1 : 0
 	);
@@ -95,7 +96,24 @@ test('a session plays each card on arrival and moves on by swipe', async ({ page
 	// Today now reads progress from IndexedDB.
 	const streak = page.locator('dt', { hasText: 'Streak' }).locator('+ dd');
 	await expect(streak).toHaveText('1');
-	await expect(page.getByText('5 new works waiting')).toBeVisible();
+	await expect(page.getByText('28 new works waiting')).toBeVisible();
+});
+
+test('a swipe that starts on a play button still brings the next card', async ({ page }) => {
+	await page.goto('play');
+	await page.getByRole('button', { name: /Tap to start listening/ }).click();
+	await answer(page);
+	const button = page.getByRole('button', { name: /Hear it again|Hear the right answer/ });
+	// The card is still turning: wait until the button has come round to the right-hand side.
+	await expect.poll(async () => (await button.boundingBox())?.x ?? 0).toBeGreaterThan(250);
+	const box = (await button.boundingBox())!;
+	const y = box.y + box.height / 2;
+	await page.mouse.move(box.x + box.width / 2, y);
+	await page.mouse.down();
+	await page.mouse.move(box.x - 60, y, { steps: 4 });
+	await page.mouse.move(box.x - 240, y, { steps: 4 });
+	await page.mouse.up();
+	await expect(page.getByText('Card 2 of')).toBeVisible();
 });
 
 test('opened directly, the session asks for one tap before sound', async ({ page }) => {

@@ -1,0 +1,42 @@
+{
+	"id": "bwv-0847",
+	"catalog": "BWV",
+	"number": "847",
+	"numberEdition": "BWV2a",
+	"title": "Prelude and Fugue No. 2 in C minor",
+	"collection": "The Well-Tempered Clavier, Book 1",
+	"movements": ["Prelude", "Fugue"],
+	"key": "C minor",
+	"scoring": "Keyboard",
+	"section": "Keyboard",
+	"whyItMatters": "The Well-Tempered Clavier has a prelude and a fugue in each of the 24 major and minor keys. Book 1 is dated 1722; Bach wrote on its title page that it was for young people who want to learn and for the pleasure of those who already play well. It moves up by half steps from C major, and each major key is followed by the minor key on the same note.",
+	"listenFor": "In the Prelude both hands start together in running sixteenth notes. The Fugue begins with the subject alone; a second voice answers in bar 3, and in bar 7 the subject returns an octave below its first entry.",
+	"keyCheckWaiver": "Waived by the owner on 2026-12-09. The key is the one in the BWV list (see factSources). The check reads only the first bars; PIPELINE_REPORT.md shows what it found.",
+	"factSources": [
+		{
+			"fields": ["title", "collection", "key"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 847",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements"],
+			"source": "Mutopia Project record Mutopia-2006/07/02-550 and 1 more for this work (movement headings or titles; only the movements the app has are listed)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=550"
+		},
+		{
+			"fields": ["scoring"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis: BWV 772-994 is the chapter Werke für Klavier (keyboard compositions)",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#History"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"The Well-Tempered Clavier\", read on 2026-12-09",
+			"url": "https://en.wikipedia.org/wiki/The_Well-Tempered_Clavier"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (see the Mutopia record above): meter, upbeat, order of the voice entries and the opening notes, read from the ingested data on 2026-12-09",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=550"
+		}
+	]
+}

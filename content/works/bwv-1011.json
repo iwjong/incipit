@@ -1,0 +1,36 @@
+{
+	"id": "bwv-1011",
+	"catalog": "BWV",
+	"number": "1011",
+	"numberEdition": "BWV2a",
+	"title": "Cello Suite No. 5 in C minor",
+	"collection": "Cello Suites",
+	"movements": ["Prelude"],
+	"key": "C minor",
+	"scoring": "Solo cello",
+	"section": "Chamber music",
+	"whyItMatters": "The six cello suites are for cello alone, without bass. Bach most likely wrote them in Köthen between 1717 and 1723. They were little known until Pablo Casals recorded them in the twentieth century. Each suite starts with a prelude and goes on with dances. Bach wrote this suite for a cello with its top string tuned down from A to G, and he also made a version for lute, BWV 995.",
+	"listenFor": "The Prelude opens with chords over a low C.",
+	"factSources": [
+		{
+			"fields": ["title", "collection", "key"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 1011",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements", "scoring"],
+			"source": "Mutopia Project record Mutopia-2018/05/15-2219 (movement headings or titles, instrumentation field; only the movements the app has are listed)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2219"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Cello Suites (Bach)\", read on 2026-12-09",
+			"url": "https://en.wikipedia.org/wiki/Cello_Suites_(Bach)"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (see the Mutopia record above): meter, upbeat, order of the voice entries and the opening notes, read from the ingested data on 2026-12-09",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2219"
+		}
+	]
+}

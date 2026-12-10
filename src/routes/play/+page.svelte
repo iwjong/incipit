@@ -123,6 +123,7 @@
 
 	async function answer(r: AnswerResult) {
 		result = r;
+		engine.fadeOut();
 		if (r.grade !== 'wrong') correct++;
 		try {
 			await recordAnswer(card.workId, card.excerpt.id, {
@@ -173,18 +174,30 @@
 	// scrolling of the card back to the browser; a vertical pan cancels the gesture.
 	let dragX = $state(0);
 	let dragging = $state(false);
+	/** Finger movement below this is still a tap. */
+	const TAP_SLOP_PX = 8;
 	let startX = 0;
+	/** A drag that began on a button is a swipe, not a tap: its click is dropped. */
+	let swiped = false;
 
 	function down(event: PointerEvent) {
 		if (!result || event.button > 0) return;
-		const target = event.target as HTMLElement;
-		if (target.closest('button, a, input')) return;
 		startX = event.clientX;
 		dragging = true;
+		swiped = false;
 	}
 
 	function move(event: PointerEvent) {
-		if (dragging) dragX = Math.min(0, event.clientX - startX);
+		if (!dragging) return;
+		dragX = Math.min(0, event.clientX - startX);
+		if (dragX < -TAP_SLOP_PX) swiped = true;
+	}
+
+	function click(event: MouseEvent) {
+		if (!swiped) return;
+		swiped = false;
+		event.preventDefault();
+		event.stopPropagation();
 	}
 
 	function up() {
@@ -246,6 +259,7 @@
 		{#key index}
 			<div
 				class="stage"
+				class:asking={!result}
 				class:dragging
 				role="group"
 				aria-label={t('play.progress', { n: index + 1, total: cards.length })}
@@ -254,6 +268,7 @@
 				onpointermove={move}
 				onpointerup={up}
 				onpointercancel={cancel}
+				onclickcapture={click}
 				in:fly={{ x: reduceMotion ? 0 : 48, duration: reduceMotion ? 0 : 260 }}
 			>
 				<Card
@@ -268,7 +283,7 @@
 			</div>
 		{/key}
 
-		<div class="lower">
+		<div class="lower" class:asking={!result}>
 			{#if loadError}
 				<p role="alert">{t('play.loadError')}</p>
 			{/if}
@@ -359,6 +374,18 @@
 
 	.stage.dragging {
 		transition: none;
+	}
+
+	/* While the question is open the notes never take more than half the screen; the three
+	   choices get the rest. Once answered, the card back takes the room. */
+	.stage.asking {
+		flex: 0 1 46dvh;
+		max-height: 50dvh;
+	}
+
+	.lower.asking {
+		flex: 1 1 0;
+		min-height: 0;
 	}
 
 	.lower {

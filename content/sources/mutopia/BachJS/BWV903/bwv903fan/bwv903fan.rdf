@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:mp="http://www.mutopiaproject.org/piece-data/0.1/">
+
+<rdf:Description rdf:about=".">
+    <mp:title>Chromatic Fantasy and Fugue, BWV 903 (Fantasy)</mp:title>
+    <mp:composer>BachJS</mp:composer>
+    <mp:opus>BWV 903</mp:opus>
+    <mp:lyricist/>
+    <mp:for>Harpsichord</mp:for>
+    <mp:date>1730</mp:date>
+    <mp:style>Baroque</mp:style>
+    <mp:metre/>
+    <mp:arranger/>
+    <mp:source>BachGesellschaftAusgabe 1890</mp:source>
+    <mp:licence>Public Domain</mp:licence>
+
+    <mp:lyFile>bwv903fan.ly</mp:lyFile>
+    <mp:midFile>bwv903fan.mid</mp:midFile>
+    <mp:psFileA4>bwv903fan-a4.ps.gz</mp:psFileA4>
+    <mp:pdfFileA4>bwv903fan-a4.pdf</mp:pdfFileA4>
+    <mp:psFileLet>bwv903fan-let.ps.gz</mp:psFileLet>
+    <mp:pdfFileLet>bwv903fan-let.pdf</mp:pdfFileLet>
+    <mp:pngFile>bwv903fan-preview.png</mp:pngFile>
+    <mp:pngHeight>105</mp:pngHeight>
+    <mp:pngWidth>534</mp:pngWidth>
+
+    <mp:id>Mutopia-2008/12/10-1603</mp:id>
+    <mp:maintainer>Greg Louis</mp:maintainer>
+    <mp:maintainerEmail>greg.at.bgl.discardthispart.nu</mp:maintainerEmail>
+    <mp:maintainerWeb/>
+    <mp:moreInfo/>
+    <mp:lilypondVersion>2.10.33</mp:lilypondVersion>
+</rdf:Description>
+
+</rdf:RDF>

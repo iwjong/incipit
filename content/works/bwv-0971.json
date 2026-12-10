@@ -1,0 +1,41 @@
+{
+	"id": "bwv-0971",
+	"catalog": "BWV",
+	"number": "971",
+	"numberEdition": "BWV2a",
+	"title": "Italian Concerto in F major",
+	"collection": "Clavier-Übung II",
+	"movements": ["First movement"],
+	"key": "F major",
+	"scoring": "Keyboard",
+	"section": "Keyboard",
+	"whyItMatters": "Bach published the Italian Concerto in 1735 in the second part of the Clavier-Übung, together with the French Overture. An Italian concerto sets groups of instruments against each other; Bach imitates this on one harpsichord with the contrast between its loud and its soft keyboard. It is one of the few works by Bach that ask for a harpsichord with two keyboards.",
+	"listenFor": "The first movement is in 2/4 and opens with full chords in both hands. The two outer movements are lively and in ritornello style.",
+	"factSources": [
+		{
+			"fields": ["title", "collection", "key"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 971",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements"],
+			"source": "Mutopia Project record Mutopia-2012/02/05-1826 (movement headings or titles; only the movements the app has are listed)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1826"
+		},
+		{
+			"fields": ["scoring"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis: BWV 772-994 is the chapter Werke für Klavier (keyboard compositions)",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#History"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Italian Concerto (Bach)\", read on 2026-12-09",
+			"url": "https://en.wikipedia.org/wiki/Italian_Concerto_(Bach)"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (see the Mutopia record above): meter, upbeat, order of the voice entries and the opening notes, read from the ingested data on 2026-12-09; form of the movements from the Wikipedia article above",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1826"
+		}
+	]
+}

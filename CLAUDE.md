@@ -45,6 +45,10 @@ UI or routing. Do not report work as done if one of these fails.
   (`DEFAULT_TEMPO` in config). The report lists every default.
 - `validate.ts` errors fail CI. A work that fails a content rule (notes, key check, excerpts)
   is excluded and listed in `content/PIPELINE_REPORT.md`. Do not tune a check to make a work pass.
+- Only the owner can waive the key check for a work: `keyCheckWaiver` in the work file holds the
+  reason, and the report then shows "waived" and a warning. Never add one yourself.
+- The organ range goes down to C1 for editions that write a 16-foot pedal stop an octave low;
+  those notes play from the lowest samples shifted down (owner's decision, one test exception).
 
 ## Excerpts (M2)
 
@@ -75,11 +79,13 @@ UI or routing. Do not report work as done if one of these fails.
   A swipe left (or "Next card") brings the next card, and that tap/swipe is the gesture that lets
   sound start. Only a page opened directly shows a one-time "Tap to start listening" overlay.
 - One card asks one question, answered with one tap from three options (owner's decision,
-  overrides the brief's work, number and movement steps): the name of the work for a new or
-  missed work, its BWV number for a known one, either for one being learned (`questionKind`).
-  Options are always works of the app, so the back can play a wrong choice. Grades: number right
-  = `full`, name right = `work`, else `wrong` (`gradeOf`). There is no typed answer and no
-  movement question.
+  overrides the brief's work, number and movement steps). Each option is a work of the app, shown
+  as "BWV n" with its title and no collection name (it names the instrument). Wrong options are
+  the works most like the right one: same scoring, then same section, then the nearest numbers;
+  two are drawn from the four best (`workDistractors`). The front does not name the instrument.
+  Grades: right = `full`, else `wrong` (`gradeOf`). There is no typed answer and no movement
+  question. While the question is open the piano roll takes at most half the screen and the
+  options fill the rest.
 - The card back states the right answer once (`WorkFacts`, large). A wrong choice is one row
   above it. Each has a play button: the back may replay sound, the front never has controls.
 - Pure logic, unit-tested: `src/lib/srs/scheduler.ts` (SM-2 behind a `Scheduler` interface),
@@ -101,6 +107,19 @@ UI or routing. Do not report work as done if one of these fails.
   `static/samples/LICENSE.json`. Only shipped works are listed.
 - Label form controls with `for`/`id`: a wrapping `<label>` adds the selected option to the
   accessible name.
+
+## BWV tab
+
+- `/bwv` is the one place for the catalog (it replaced the Map and Numbers tabs; three tabs in
+  all). It explains how BWV numbers are grouped by kind of music as one table (the number
+  always on the left, the name and note on the right) and ends with a test of the groups (one
+  number, three groups, one tap; nothing is stored). It shows no learning progress: that is in
+  the Library rows and the strip on Today. Chapters come from `content/catalogs/bwv.json`, the
+  sets inside them from `content/guides/bwv-groups.json` (not in `catalogs/`: validate reads every
+  file there as a catalog). Logic and tests: `src/lib/content/groups.ts`.
+- A group is listed only when its first and last number are checked against the source named in
+  the file's `factSources`. Do not add a range from memory.
+- The portrait `src/lib/ui/bach.webp` was made by the owner in the theme colours. It needs no credit.
 
 ## UI conventions
 

@@ -28,6 +28,8 @@ export interface SessionWork {
 	altNumbers: readonly string[];
 	title: string;
 	section: string;
+	/** Instruments as written on the work ("Solo violin"); empty when not recorded. */
+	scoring: string;
 	movements: readonly string[];
 	excerpts: readonly SessionExcerpt[];
 }
@@ -48,23 +50,17 @@ export interface WorkProgress {
 	best: 0 | Difficulty;
 }
 
-/** What a card asks: the name of the work, or its catalog number. */
-export type QuestionKind = 'work' | 'number';
-
 export interface Card {
 	workId: string;
 	excerpt: SessionExcerpt;
 	level: Level;
-	/** One question per card, answered with one tap. */
-	kind: QuestionKind;
-	/** Work ids, shuffled, one of them right. Shown as titles or as numbers, by `kind`. */
+	/** Work ids, shuffled, one of them right. Each is shown as "BWV n" with its title. */
 	options: string[];
 }
 
-/** What the user answered on one card. */
+/** What the user answered on one card: one tap on one option. */
 export interface AnswerResult {
 	grade: Grade;
-	kind: QuestionKind;
 	chosenWorkId: string;
 }
 
@@ -108,38 +104,44 @@ export function pickExcerpt(
 	return [...pool].sort((a, b) => (heard[a.id] ?? -1) - (heard[b.id] ?? -1))[0];
 }
 
-/** The wrong options: works of the same catalog section first, then the rest. */
+/** How easily a work is taken for another: same instruments, same catalog section. */
+export function similarity(a: SessionWork, b: SessionWork): number {
+	return (a.scoring !== '' && a.scoring === b.scoring ? 2 : 0) + (a.section === b.section ? 1 : 0);
+}
+
+/** How far apart two catalog numbers are; works of different series count as far apart. */
+export function numberDistance(a: string, b: string): number {
+	const parse = (v: string) => ({ anh: /anh/i.test(v), n: Number(/\d+/.exec(v)?.[0] ?? 0) });
+	const x = parse(a);
+	const y = parse(b);
+	return x.anh === y.anh ? Math.abs(x.n - y.n) : 100_000;
+}
+
+/**
+ * The wrong options: the works most like the right one (same instruments, then same section),
+ * and among those the nearest numbers, so the ear has to decide and not the label. Two are drawn
+ * at random from the four best candidates, so a card does not always show the same three.
+ */
 export function workDistractors(
 	work: SessionWork,
 	all: readonly SessionWork[],
 	random: Random
 ): string[] {
-	const others = all.filter((w) => w.id !== work.id);
-	const same = shuffle(
-		others.filter((w) => w.section === work.section),
-		random
-	);
-	const rest = shuffle(
-		others.filter((w) => w.section !== work.section),
-		random
-	);
-	return [...same, ...rest].slice(0, SRS.options - 1).map((w) => w.id);
+	const ranked = all
+		.filter((w) => w.id !== work.id)
+		.sort(
+			(a, b) =>
+				similarity(work, b) - similarity(work, a) ||
+				numberDistance(work.number, a.number) - numberDistance(work.number, b.number)
+		);
+	return shuffle(ranked.slice(0, SRS.options + 1), random)
+		.slice(0, SRS.options - 1)
+		.map((w) => w.id);
 }
 
-/**
- * A new or missed work is asked by name, a well-known one by number, and one being learned
- * by either. Every option is a work of the app, so a wrong choice can be played back.
- */
-export function questionKind(level: Level, random: Random): QuestionKind {
-	if (level === 'known') return 'number';
-	if (level === 'learning') return random() < 0.5 ? 'work' : 'number';
-	return 'work';
-}
-
-/** One tap answers the card: right on the number is the full grade, right on the name the work grade. */
+/** One tap answers the card. Every option shows the number with the title, so right is the full grade. */
 export function gradeOf(card: Card, chosenWorkId: string): Grade {
-	if (chosenWorkId !== card.workId) return 'wrong';
-	return card.kind === 'number' ? 'full' : 'work';
+	return chosenWorkId === card.workId ? 'full' : 'wrong';
 }
 
 export function buildCard(
@@ -153,7 +155,6 @@ export function buildCard(
 		workId: work.id,
 		excerpt: pickExcerpt(work.excerpts, level, progress?.heard),
 		level,
-		kind: questionKind(level, random),
 		options: shuffle([work.id, ...workDistractors(work, all, random)], random)
 	};
 }

@@ -1,14 +1,16 @@
 import { expect, test } from '@playwright/test';
 
-test('the map shows every catalog section and opens a work in the Library', async ({ page }) => {
-	await page.goto('map');
-	await expect(page.getByRole('heading', { level: 1 })).toHaveText('Catalog map');
+test('the BWV tab lists every catalog section; a work opens from the Library', async ({ page }) => {
+	await page.goto('bwv');
+	await expect(page.getByRole('heading', { level: 1 })).toHaveText('BWV');
 	await expect(page.getByRole('heading', { name: 'Cantatas' })).toBeVisible();
 	await expect(page.getByRole('heading', { name: 'Appendix (Anhang)' })).toBeVisible();
 	await expect(page.getByText('BWV 1 to 224')).toBeVisible();
-	await page
-		.getByRole('link', { name: /BWV 846, Prelude and Fugue No\. 1 in C major: Not heard yet/ })
-		.click();
+	// No learning progress here: that is in the Library.
+	await expect(page.getByText(/learned|Not heard yet/)).toHaveCount(0);
+
+	await page.goto('library');
+	await page.getByRole('link', { name: /BWV 846/ }).click();
 	await expect(page.getByRole('heading', { level: 1 })).toHaveText(
 		'Prelude and Fugue No. 1 in C major'
 	);
@@ -18,17 +20,17 @@ test('the map shows every catalog section and opens a work in the Library', asyn
 test('the Library searches and filters by section and key', async ({ page }) => {
 	await page.goto('library');
 	const rows = page.locator('.works li');
-	await expect(rows).toHaveCount(8);
+	await expect(rows).toHaveCount(31);
 	await page.getByRole('searchbox').fill('bwv 1007');
 	await expect(rows).toHaveCount(1);
 	await expect(rows.first()).toContainText('Cello Suite No. 1');
 	await page.getByRole('searchbox').fill('');
 	await page.getByLabel('Section').selectOption('Keyboard');
-	await expect(rows).toHaveCount(3);
+	await expect(rows).toHaveCount(13);
 	await page.getByLabel('Key', { exact: true }).selectOption('G major');
-	await expect(rows).toHaveCount(1);
-	await expect(rows.first()).toContainText('988');
-	await page.getByLabel('Key', { exact: true }).selectOption('D minor');
+	await expect(rows).toHaveCount(2);
+	await expect(rows.last()).toContainText('988');
+	await page.getByLabel('Key', { exact: true }).selectOption('E major');
 	await expect(page.getByText('No works match.')).toBeVisible();
 });
 

@@ -1,0 +1,146 @@
+{
+	"id": "bwv-1008-prelude-m58",
+	"workId": "bwv-1008",
+	"movement": "Prelude",
+	"measures": [
+		58,
+		60
+	],
+	"role": "climax",
+	"difficulty": 3,
+	"tempoBpm": 60,
+	"timeSig": [
+		3,
+		4
+	],
+	"keyAtStart": "D minor",
+	"durationSec": 6,
+	"instrument": "cello",
+	"voices": [
+		{
+			"name": "Part 0 1",
+			"notes": [
+				{
+					"t": 0,
+					"d": 0.25,
+					"midi": 50,
+					"v": 0.62
+				},
+				{
+					"t": 0.25,
+					"d": 0.25,
+					"midi": 55,
+					"v": 0.62
+				},
+				{
+					"t": 0.5,
+					"d": 0.25,
+					"midi": 57,
+					"v": 0.62
+				},
+				{
+					"t": 0.75,
+					"d": 0.25,
+					"midi": 58,
+					"v": 0.62
+				},
+				{
+					"t": 1,
+					"d": 0.25,
+					"midi": 55,
+					"v": 0.62
+				},
+				{
+					"t": 1.25,
+					"d": 0.25,
+					"midi": 54,
+					"v": 0.62
+				},
+				{
+					"t": 1.5,
+					"d": 0.25,
+					"midi": 55,
+					"v": 0.62
+				},
+				{
+					"t": 1.75,
+					"d": 0.25,
+					"midi": 63,
+					"v": 0.62
+				},
+				{
+					"t": 2,
+					"d": 0.25,
+					"midi": 55,
+					"v": 0.62
+				},
+				{
+					"t": 2.25,
+					"d": 0.25,
+					"midi": 62,
+					"v": 0.62
+				},
+				{
+					"t": 2.5,
+					"d": 0.25,
+					"midi": 55,
+					"v": 0.62
+				},
+				{
+					"t": 2.75,
+					"d": 3,
+					"midi": 61,
+					"v": 0.62
+				},
+				{
+					"t": 5.75,
+					"d": 0.25,
+					"midi": 62,
+					"v": 0.62
+				}
+			]
+		},
+		{
+			"name": "Part 0 2",
+			"notes": [
+				{
+					"t": 2.75,
+					"d": 3,
+					"midi": 55,
+					"v": 0.62
+				},
+				{
+					"t": 5.75,
+					"d": 0.25,
+					"midi": 53,
+					"v": 0.62
+				}
+			]
+		},
+		{
+			"name": "Part 0 3",
+			"notes": [
+				{
+					"t": 2.75,
+					"d": 3,
+					"midi": 45,
+					"v": 0.62
+				},
+				{
+					"t": 5.75,
+					"d": 0.25,
+					"midi": 45,
+					"v": 0.62
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV1008/bwv1008/bwv1008-mids.zip#bwv1008.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1487",
+		"license": "Creative Commons Attribution-ShareAlike 3.0",
+		"editor": "Hajo Dezelski"
+	},
+	"score": 1.167
+}

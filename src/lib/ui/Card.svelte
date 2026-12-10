@@ -1,6 +1,5 @@
 <script lang="ts">
 	import { engine } from '#lib/audio/engine.svelte.ts';
-	import { INSTRUMENTS } from '#lib/audio/instruments.ts';
 	import type { Excerpt, Work } from '#lib/content/types.ts';
 	import { t } from '#lib/i18n/index.ts';
 	import type { AnswerResult, Heard } from '#lib/srs/session.ts';
@@ -25,16 +24,9 @@
 	let { work, excerpt, result, chosen = null, canHear, hearing, onhear }: Props = $props();
 
 	const revealed = $derived(result !== null);
-	const instrument = $derived(excerpt ? t(INSTRUMENTS[excerpt.instrument].label) : '');
 	const playing = $derived(engine.state === 'playing');
 	const right = $derived(result !== null && result.grade !== 'wrong');
-	const title = $derived(
-		right
-			? t('verdict.fullTitle')
-			: result?.kind === 'number'
-				? t('verdict.numberTitle')
-				: t('verdict.wrongTitle')
-	);
+	const title = $derived(right ? t('verdict.fullTitle') : t('verdict.wrongTitle'));
 	const keysDiffer = $derived(!!chosen?.key && !!work.key && chosen.key !== work.key);
 </script>
 
@@ -46,7 +38,6 @@
 				<span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
 				{t('play.listening')}
 			</span>
-			{#if instrument}<span class="label">{t('play.playedOn', { instrument })}</span>{/if}
 		</div>
 		{#if excerpt}
 			<PianoRoll {excerpt} />
@@ -131,10 +122,12 @@
 		gap: var(--space-3);
 	}
 
+	/* A column that scrolls. Flex, not grid: grid rows shrank below their text when the back was
+	   taller than the card, and lines ran over the rules. */
 	.back {
-		display: grid;
-		align-content: start;
-		gap: var(--space-6);
+		display: flex;
+		flex-direction: column;
+		gap: var(--space-5);
 		overflow-y: auto;
 		overscroll-behavior: contain;
 		transform: rotateY(-180deg);
@@ -219,7 +212,7 @@
 
 	.front :global(.roll) {
 		height: auto;
-		min-height: 140px;
+		min-height: 80px;
 		padding: 0;
 		border: 0;
 	}
@@ -239,10 +232,19 @@
 	/* A line of text with the button that plays it. */
 	.hear {
 		display: flex;
+		flex: none;
 		align-items: center;
 		justify-content: space-between;
 		gap: var(--space-3);
 		min-height: var(--tap-primary);
+	}
+
+	.hear > :first-child {
+		min-width: 0;
+	}
+
+	.back > * {
+		flex: none;
 	}
 
 	.back > .hear {
@@ -256,6 +258,6 @@
 	}
 
 	.opening {
-		justify-self: start;
+		align-self: flex-start;
 	}
 </style>

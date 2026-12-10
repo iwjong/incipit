@@ -256,6 +256,22 @@ class AudioEngine {
 		if (this.state !== 'idle') this.state = 'idle';
 	}
 
+	/**
+	 * Let what plays die away and then stop. Used when the card turns over: the answer is given,
+	 * the music should leave, not break off. A new play() during the fade wins over it.
+	 */
+	fadeOut(seconds: number = AUDIO.fadeOutSec): void {
+		if (!this.#channels.length) return this.stop();
+		const run = this.#run;
+		for (const c of this.#channels) c.volume.rampTo(-60, seconds);
+		setTimeout(
+			() => {
+				if (run === this.#run) this.stop();
+			},
+			seconds * 1000 + 50
+		);
+	}
+
 	/** Settings sound check: one sustained test tone in the middle of the instrument's range. */
 	async soundCheck(id: InstrumentId): Promise<void> {
 		const run = ++this.#run;

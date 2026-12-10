@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:mp="http://www.mutopiaproject.org/piece-data/0.1/">
+
+<rdf:Description rdf:about=".">
+    <mp:title>Six Partitas (Clavierubung part I): No. 1</mp:title>
+    <mp:composer>BachJS</mp:composer>
+    <mp:opus>BWV 825</mp:opus>
+    <mp:lyricist/>
+    <mp:for>Harpsichord, Piano, Clavichord</mp:for>
+    <mp:date>1731</mp:date>
+    <mp:style>Baroque</mp:style>
+    <mp:metre/>
+    <mp:arranger/>
+    <mp:source>Bach-Gesellschaft</mp:source>
+    <mp:licence>Public Domain</mp:licence>
+
+    <mp:lyFile>1-Partita-lys.zip</mp:lyFile>
+    <mp:midFile>1-Partita-mids.zip</mp:midFile>
+    <mp:psFileA4>1-Partita-a4-pss.zip</mp:psFileA4>
+    <mp:pdfFileA4>1-Partita-a4-pdfs.zip</mp:pdfFileA4>
+    <mp:psFileLet>1-Partita-let-pss.zip</mp:psFileLet>
+    <mp:pdfFileLet>1-Partita-let-pdfs.zip</mp:pdfFileLet>
+    <mp:pngFile>1-Partita-preview.png</mp:pngFile>
+    <mp:pngHeight>682</mp:pngHeight>
+    <mp:pngWidth>555</mp:pngWidth>
+
+    <mp:id>Mutopia-2006/08/21-474</mp:id>
+    <mp:maintainer>Carl Bolstad</mp:maintainer>
+    <mp:maintainerEmail>carl dot bolstad at gmail dot com</mp:maintainerEmail>
+    <mp:maintainerWeb/>
+    <mp:moreInfo>&lt;p&gt;The PDF/PostScript zip files contain the movements individually, and together.&lt;/p&gt;</mp:moreInfo>
+    <mp:lilypondVersion>2.8.6</mp:lilypondVersion>
+</rdf:Description>
+
+</rdf:RDF>

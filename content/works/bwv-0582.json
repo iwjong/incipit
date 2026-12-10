@@ -1,0 +1,36 @@
+{
+	"id": "bwv-0582",
+	"catalog": "BWV",
+	"number": "582",
+	"numberEdition": "BWV2a",
+	"title": "Passacaglia and Fugue in C minor",
+	"movements": ["Passacaglia"],
+	"key": "C minor",
+	"scoring": "Organ",
+	"section": "Organ",
+	"whyItMatters": "This is one of Bach's most important organ works, presumably from early in his career. A passacaglia repeats one bass theme while the music above it changes: here the theme is eight bars long and 20 variations follow. A double fugue comes after it without a break, and its first subject is the first half of the same theme.",
+	"listenFor": "The theme enters alone in the pedal, in 3/4, and starts on an upbeat. The hands come in above it only when the theme starts again.",
+	"keyCheckWaiver": "Waived by the owner on 2026-12-09. The key is the one in the BWV list (see factSources). The check reads only the first bars; PIPELINE_REPORT.md shows what it found.",
+	"factSources": [
+		{
+			"fields": ["title", "key"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 582",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements", "scoring"],
+			"source": "Mutopia Project record Mutopia-2006/04/21-741 (movement headings or titles, instrumentation field; only the movements the app has are listed)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=741"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Passacaglia and Fugue in C minor, BWV 582\", read on 2026-12-09",
+			"url": "https://en.wikipedia.org/wiki/Passacaglia_and_Fugue_in_C_minor,_BWV_582"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (see the Mutopia record above): meter, upbeat, order of the voice entries and the opening notes, read from the ingested data on 2026-12-09; form of the movements from the Wikipedia article above",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=741"
+		}
+	]
+}

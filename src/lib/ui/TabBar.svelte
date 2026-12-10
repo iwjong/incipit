@@ -5,13 +5,13 @@
 	import Icon from './Icon.svelte';
 	import type { IconName } from './icons.ts';
 
-	type TabIcon = 'sun-horizon' | 'squares-four' | 'books';
+	type TabIcon = 'sun-horizon' | 'hash' | 'books';
 
-	type Tab = { route: '/' | '/map' | '/library'; label: MessageKey; icon: TabIcon };
+	type Tab = { route: '/' | '/bwv' | '/library'; label: MessageKey; icon: TabIcon };
 
 	const tabs: Tab[] = [
 		{ route: '/', label: 'nav.today', icon: 'sun-horizon' },
-		{ route: '/map', label: 'nav.map', icon: 'squares-four' },
+		{ route: '/bwv', label: 'nav.bwv', icon: 'hash' },
 		{ route: '/library', label: 'nav.library', icon: 'books' }
 	];
 

@@ -1,0 +1,318 @@
+{
+	"id": "BWV",
+	"note": "Groups inside the chapters of content/catalogs/bwv.json, for the Numbers tab. Chapter ranges come from bwv.json (same labels, same order). Only groups whose first and last number are checked against the source are listed; a chapter also holds works outside these groups.",
+	"factSources": [
+		{
+			"fields": ["groups", "notes"],
+			"source": "Wikipedia, \"Bach-Werke-Verzeichnis\", section List of compositions by BWV number: entries at the first and last number of each group, read on 2026-12-09",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["chapter notes"],
+			"source": "Wikipedia, \"Bach-Werke-Verzeichnis\", section History: chapters of the catalog and their order, Concertos (BWV 1041-1065) and Overtures (BWV 1066-1071)",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#History"
+		}
+	],
+	"chapters": [
+		{
+			"label": "Cantatas",
+			"note": "The catalog opens with the cantatas, more than two hundred of them. Church cantatas come first; the secular cantatas start at 201.",
+			"groups": [
+				{
+					"from": 1,
+					"to": 200,
+					"name": "Church cantatas",
+					"note": "Almost every number here is a church cantata. BWV 11 is an oratorio and BWV 200 a single aria."
+				},
+				{
+					"from": 201,
+					"to": 216,
+					"name": "Secular cantatas",
+					"note": "From 201 the cantatas are secular."
+				}
+			]
+		},
+		{
+			"label": "Motets",
+			"note": "Seven numbers for the motets, right after the cantatas.",
+			"groups": []
+		},
+		{
+			"label": "Masses and Magnificat",
+			"note": "Church music in Latin.",
+			"groups": [
+				{
+					"from": 232,
+					"to": 232,
+					"name": "Mass in B minor"
+				},
+				{
+					"from": 233,
+					"to": 236,
+					"name": "Kyrie-Gloria Masses",
+					"note": "Four short masses, in F major, A major, G minor and G major."
+				},
+				{
+					"from": 243,
+					"to": 243,
+					"name": "Magnificat"
+				}
+			]
+		},
+		{
+			"label": "Passions and oratorios",
+			"note": "Six numbers for the largest sacred works.",
+			"groups": [
+				{
+					"from": 244,
+					"to": 244,
+					"name": "St Matthew Passion"
+				},
+				{
+					"from": 245,
+					"to": 245,
+					"name": "St John Passion"
+				},
+				{
+					"from": 248,
+					"to": 248,
+					"name": "Christmas Oratorio",
+					"note": "Six cantatas under one number."
+				},
+				{
+					"from": 249,
+					"to": 249,
+					"name": "Easter Oratorio"
+				}
+			]
+		},
+		{
+			"label": "Four-part chorales",
+			"note": "A long block of four-part chorale settings, nearly two hundred numbers.",
+			"groups": []
+		},
+		{
+			"label": "Songs and arias",
+			"note": "Sacred songs, arias and a quodlibet. These are the last vocal numbers; from 525 on the catalog is instrumental.",
+			"groups": []
+		},
+		{
+			"label": "Organ",
+			"note": "Sonatas first, then the free works (preludes, toccatas, fantasias and fugues), then the chorale preludes.",
+			"groups": [
+				{
+					"from": 525,
+					"to": 530,
+					"name": "Organ Sonatas",
+					"note": "Six sonatas, often called trio sonatas."
+				},
+				{
+					"from": 565,
+					"to": 565,
+					"name": "Toccata and Fugue in D minor"
+				},
+				{
+					"from": 582,
+					"to": 582,
+					"name": "Passacaglia and Fugue in C minor"
+				},
+				{
+					"from": 599,
+					"to": 644,
+					"name": "Orgelbüchlein",
+					"note": "Forty-six short chorale preludes."
+				},
+				{
+					"from": 645,
+					"to": 650,
+					"name": "Schübler Chorales",
+					"note": "Six chorale preludes."
+				},
+				{
+					"from": 651,
+					"to": 668,
+					"name": "Great Eighteen Chorale Preludes"
+				}
+			]
+		},
+		{
+			"label": "Keyboard",
+			"note": "Works for keyboard. The sets follow one another in blocks.",
+			"groups": [
+				{
+					"from": 772,
+					"to": 786,
+					"name": "Two-Part Inventions",
+					"note": "Fifteen inventions, from C major to B minor."
+				},
+				{
+					"from": 787,
+					"to": 801,
+					"name": "Sinfonias",
+					"note": "Fifteen three-part inventions, in the same keys."
+				},
+				{
+					"from": 802,
+					"to": 805,
+					"name": "Four Duets"
+				},
+				{
+					"from": 806,
+					"to": 811,
+					"name": "English Suites",
+					"note": "Six suites."
+				},
+				{
+					"from": 812,
+					"to": 817,
+					"name": "French Suites",
+					"note": "Six suites."
+				},
+				{
+					"from": 825,
+					"to": 830,
+					"name": "Partitas",
+					"note": "Six partitas."
+				},
+				{
+					"from": 831,
+					"to": 831,
+					"name": "Overture in the French Style"
+				},
+				{
+					"from": 846,
+					"to": 869,
+					"name": "The Well-Tempered Clavier, Book 1",
+					"note": "Twenty-four preludes and fugues, one for each key, starting in C major."
+				},
+				{
+					"from": 870,
+					"to": 893,
+					"name": "The Well-Tempered Clavier, Book 2",
+					"note": "Twenty-four more, in the same order of keys."
+				},
+				{
+					"from": 903,
+					"to": 903,
+					"name": "Chromatic Fantasia and Fugue"
+				},
+				{
+					"from": 971,
+					"to": 971,
+					"name": "Italian Concerto"
+				},
+				{
+					"from": 988,
+					"to": 988,
+					"name": "Goldberg Variations"
+				}
+			]
+		},
+		{
+			"label": "Lute",
+			"note": "Six numbers for lute, ending at 1000. BWV 995 is a version of the fifth cello suite.",
+			"groups": []
+		},
+		{
+			"label": "Chamber music",
+			"note": "Solo works come first: violin, then cello, then flute. Sonatas with harpsichord follow.",
+			"groups": [
+				{
+					"from": 1001,
+					"to": 1006,
+					"name": "Sonatas and Partitas for solo violin",
+					"note": "Three sonatas and three partitas, in turn: sonata, partita, sonata, partita, sonata, partita."
+				},
+				{
+					"from": 1007,
+					"to": 1012,
+					"name": "Cello Suites",
+					"note": "Six suites for solo cello."
+				},
+				{
+					"from": 1013,
+					"to": 1013,
+					"name": "Partita for solo flute"
+				},
+				{
+					"from": 1014,
+					"to": 1019,
+					"name": "Sonatas for violin and harpsichord",
+					"note": "Six sonatas."
+				},
+				{
+					"from": 1027,
+					"to": 1029,
+					"name": "Sonatas for viola da gamba and harpsichord",
+					"note": "Three sonatas."
+				},
+				{
+					"from": 1030,
+					"to": 1035,
+					"name": "Flute sonatas"
+				}
+			]
+		},
+		{
+			"label": "Orchestral",
+			"note": "Concertos first (1041 to 1065), then the overtures, which are the orchestral suites (1066 to 1071).",
+			"groups": [
+				{
+					"from": 1041,
+					"to": 1043,
+					"name": "Violin concertos",
+					"note": "Two for one violin, then the concerto for two violins."
+				},
+				{
+					"from": 1046,
+					"to": 1051,
+					"name": "Brandenburg Concertos",
+					"note": "Six concertos."
+				},
+				{
+					"from": 1052,
+					"to": 1065,
+					"name": "Harpsichord concertos",
+					"note": "For one, two, three and four harpsichords."
+				},
+				{
+					"from": 1066,
+					"to": 1069,
+					"name": "Orchestral Suites",
+					"note": "Four suites."
+				}
+			]
+		},
+		{
+			"label": "Canons",
+			"note": "Seven short canons.",
+			"groups": []
+		},
+		{
+			"label": "Musical Offering and Art of Fugue",
+			"note": "The two late collections close the first edition of the catalog.",
+			"groups": [
+				{
+					"from": 1079,
+					"to": 1079,
+					"name": "The Musical Offering"
+				},
+				{
+					"from": 1080,
+					"to": 1080,
+					"name": "The Art of Fugue"
+				}
+			]
+		},
+		{
+			"label": "Later additions",
+			"note": "Works found or accepted after the first edition were added at the end, so these numbers do not follow the order by kind.",
+			"groups": []
+		},
+		{
+			"label": "Appendix (Anhang)",
+			"note": "Anh. numbers are a separate series for lost works, doubtful works and works once credited to Bach.",
+			"groups": []
+		}
+	]
+}

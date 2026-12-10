@@ -9,8 +9,8 @@
 	"year": "1741",
 	"scoring": "Keyboard",
 	"section": "Keyboard",
-	"whyItMatters": "",
-	"listenFor": "",
+	"whyItMatters": "The work is an aria followed by thirty variations. It was first published in 1741 and is named after Johann Gottlieb Goldberg, who may have been the first to play it. The variations do not follow the melody of the aria: they keep its bass line and its chords.",
+	"listenFor": "The Aria is in 3/4: an ornamented melody over a bass that steps down from G. Follow the bass, because the variations are built on it.",
 	"factSources": [
 		{
 			"fields": ["title", "collection"],
@@ -31,6 +31,16 @@
 			"fields": ["scoring"],
 			"source": "Wikipedia, Bach-Werke-Verzeichnis: BWV 772-994 is the chapter Werke für Klavier (keyboard compositions)",
 			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#History"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Goldberg Variations\", read on 2026-12-09",
+			"url": "https://en.wikipedia.org/wiki/Goldberg_Variations"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2013/01/22-979 and the others listed in Credits): meter, order of the voice entries and the opening notes, read from the ingested data on 2026-12-09; the remark on the movement as a whole from the Wikipedia article above",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=979"
 		}
 	]
 }

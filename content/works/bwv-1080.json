@@ -7,8 +7,8 @@
 	"key": "D minor",
 	"scoring": "",
 	"section": "Musical Offering and Art of Fugue",
-	"whyItMatters": "",
-	"listenFor": "",
+	"whyItMatters": "The Art of Fugue is fourteen fugues and four canons in D minor, each on some form of one subject, ordered roughly from simple to complex. Bach began it around 1740 or earlier and went on with it from 1747; it was unfinished when he died in 1750. His son Carl Philipp Emanuel had it printed in 1751. Bach did not say which instrument it is for.",
+	"listenFor": "Contrapunctus I starts with the subject alone: D, A, F, D, C-sharp, and then up the scale. The four voices enter four bars apart, in bars 1, 5, 9 and 13. Contrapunctus II starts in the lowest voice with the same subject and soon moves in a dotted rhythm.",
 	"factSources": [
 		{
 			"fields": ["title"],
@@ -18,6 +18,16 @@
 		{
 			"fields": ["key"],
 			"source": "Key declaration in the source file of Contrapunctus I (Mutopia Project record Mutopia-2016/07/21-693, edition: Breitkopf & Härtel, 1885)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=693"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"The Art of Fugue\", read on 2026-12-09",
+			"url": "https://en.wikipedia.org/wiki/The_Art_of_Fugue"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2016/07/21-693 and the others listed in Credits): meter, order of the voice entries and the opening notes, read from the ingested data on 2026-12-09",
 			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=693"
 		}
 	]
