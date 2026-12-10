@@ -62,8 +62,8 @@
 	<div class="face back surface" inert={!revealed} aria-hidden={!revealed}>
 		{#if result && verdict}
 			<div class="verdict" class:wrong={!verdict.right} role="status">
-				<p class="verdict-title">
-					<Icon name={verdict.right ? 'check-circle' : 'x-circle'} size={28} />
+				<p class="verdict-title quiz">
+					<Icon name={verdict.right ? 'check-circle' : 'x-circle'} size={32} />
 					{verdict.title}
 				</p>
 				<p>{verdict.body}</p>
@@ -73,25 +73,25 @@
 						<div>
 							<dt class="label">{result.typed ? t('verdict.youTyped') : t('verdict.youChose')}</dt>
 							<dd>
-								<span class="pick">{chosen.number}</span>
-								<span class="pick-title">{chosen.title || t('verdict.notInApp')}</span>
+								<span class="pick num">{chosen.number}</span>
+								<span class="small">{chosen.title || t('verdict.notInApp')}</span>
 							</dd>
 						</div>
 						<div>
 							<dt class="label">{t('verdict.answer')}</dt>
 							<dd>
-								<span class="pick">BWV {work.number}</span>
-								<span class="pick-title">{work.title}</span>
+								<span class="pick num">BWV {work.number}</span>
+								<span class="small">{work.title}</span>
 							</dd>
 						</div>
 					</dl>
 					{#if keysDiffer}
-						<p class="small">{t('verdict.keys', { chosen: chosen.key!, right: work.key })}</p>
+						<p>{t('verdict.keys', { chosen: chosen.key!, right: work.key })}</p>
 					{/if}
 				{/if}
 
 				{#if result.movementRight !== null && excerpt?.movement}
-					<p class="small">
+					<p>
 						{result.movementRight
 							? t('verdict.movementRight')
 							: t('verdict.movementWrong', {
@@ -106,7 +106,7 @@
 
 			{#if onopening}
 				<button type="button" class="btn opening" onclick={onopening}>
-					<Icon name="play" size={16} />
+					<Icon name="play" size={20} />
 					{t('back.hearOpening')}
 				</button>
 			{/if}
@@ -138,7 +138,7 @@
 	.back {
 		display: grid;
 		align-content: start;
-		gap: var(--space-4);
+		gap: var(--space-6);
 		overflow-y: auto;
 		overscroll-behavior: contain;
 		transform: rotateY(-180deg);
@@ -169,33 +169,34 @@
 
 	.front-head {
 		display: flex;
-		align-items: center;
+		align-items: baseline;
 		justify-content: space-between;
 		gap: var(--space-3);
 	}
 
 	.listen {
 		display: inline-flex;
-		align-items: center;
+		align-items: baseline;
 		gap: var(--space-2);
-		font-weight: var(--weight-medium);
+		font-weight: var(--weight-bold);
 	}
 
 	.bars {
 		display: inline-flex;
 		align-items: end;
 		gap: 2px;
-		height: 14px;
+		height: 12px;
 	}
 
 	.bars i {
 		width: 3px;
 		height: 4px;
-		background: var(--text-muted);
+		background: var(--text);
 	}
 
+	/* White means sound is playing now. */
 	.playing .bars i {
-		background: var(--accent);
+		background: var(--signal);
 		animation: level 900ms var(--ease-in-out) infinite alternate;
 	}
 
@@ -209,7 +210,7 @@
 
 	@keyframes level {
 		to {
-			height: 14px;
+			height: 12px;
 		}
 	}
 
@@ -229,34 +230,24 @@
 
 	.roll-placeholder {
 		border-radius: var(--radius);
-		background: var(--surface-sunken);
+		background: var(--fill);
 	}
 
-	/* The verdict says in words what happened; the icon and the rule only repeat it. */
+	/* The verdict says in words what happened, at quiz size. The icon only repeats it. */
 	.verdict {
 		display: grid;
-		gap: var(--space-2);
-		padding-bottom: var(--space-4);
-		border-bottom: 1px solid var(--text);
+		gap: var(--space-3);
 	}
 
 	.verdict-title {
 		display: flex;
 		align-items: center;
 		gap: var(--space-2);
-		font-size: var(--text-xl);
-		font-weight: var(--weight-medium);
-		line-height: var(--leading-tight);
-		letter-spacing: var(--tracking-heading);
 	}
 
-	.verdict.wrong .verdict-title :global(svg) {
-		color: var(--accent);
-	}
-
+	/* What you chose against the right answer: two ruled rows, number in bold. */
 	.compare {
 		display: grid;
-		margin: var(--space-1) 0 0;
 		border-top: 1px solid var(--line);
 	}
 
@@ -265,23 +256,17 @@
 		grid-template-columns: 6.5rem 1fr;
 		align-items: baseline;
 		gap: var(--space-3);
-		padding: var(--space-2) 0;
+		padding: var(--space-3) 0;
 		border-bottom: 1px solid var(--line);
 	}
 
 	.compare dd {
 		display: grid;
-		margin: 0;
+		gap: 2px;
 	}
 
 	.pick {
-		font-weight: var(--weight-medium);
-	}
-
-	.pick-title {
-		color: var(--text-muted);
-		font-size: var(--text-sm);
-		line-height: var(--leading-tight);
+		font-weight: var(--weight-bold);
 	}
 
 	.opening {

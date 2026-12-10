@@ -95,9 +95,8 @@
 		justify-content: space-between;
 		gap: var(--space-3);
 		padding: calc(var(--safe-top) + var(--space-2)) var(--space-4) var(--space-2);
-		border-bottom: 1px solid var(--text);
+		border-bottom: 1px solid var(--line);
 		background: var(--bg);
-		font-size: var(--text-sm);
 	}
 
 	.toast-region {
@@ -124,7 +123,6 @@
 		border-radius: var(--radius);
 		background: var(--text);
 		color: var(--bg);
-		font-size: var(--text-sm);
 		pointer-events: auto;
 	}
 
@@ -132,10 +130,9 @@
 		min-height: var(--tap);
 		padding: 0 var(--space-4);
 		border: 1px solid var(--bg);
-		border-radius: var(--radius-pill);
+		border-radius: var(--radius);
 		background: transparent;
 		color: var(--bg);
-		font-weight: var(--weight-medium);
 		cursor: pointer;
 	}
 </style>

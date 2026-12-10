@@ -98,13 +98,19 @@ UI or routing. Do not report work as done if one of these fails.
 
 - All visible strings go through `t()` in `src/lib/i18n`. A unit test fails on unused keys
   and on em or en dashes.
-- Design tokens and the shared components live in `src/lib/ui/tokens.css`: one family
-  (Schibsted Grotesk, self-hosted in `src/lib/ui/fonts/`, no italic), ink on white, one accent
-  (`--accent`), 2 px corners, pill buttons, hairlines and no shadows. Use the shared classes
-  (`.btn`, `.btn-primary`, `.btn-icon`, `.field`, `.section`, `.rows`/`.row`, `.label`,
-  `.display`, `.surface`, `.level-0..3`) before you write local styles, and do not reuse their
-  names for scoped classes: global rules still apply. Tap targets are at least 44 px. The primary
-  action sits in the lower half of the screen.
+- Design rules live in the header of `src/lib/ui/tokens.css`; read it before any UI change.
+  Colour: orange paper (`--bg`), black ink (`--text`, all text: there is no grey), red (`--accent`)
+  only for the one forward action of a screen, white (`--signal`) only for sound that plays now and
+  the focus ring. Selected or pressed = ink and paper swapped. Lines are 1 px: `--line` for dividers,
+  `--text` for control borders. Type: Schibsted Grotesk (self-hosted, no italic), weights 400 and
+  700, four sizes. Every title, heading and body text is `--text-base` (titles in bold); `.quiz`
+  (28) is for quiz content and `.display` (64 to 96) for BWV numbers and scores. Do not size up
+  navigation or the app name. 2 px corners, no pills, no shadows. Fields have a `.label` above
+  them and no placeholder. Use the shared classes (`.page-head`, `.section`, `.rows`/`.row`,
+  `.btn`, `.btn-primary`, `.btn-icon`, `.field`, `.field-group`, `.label`, `.small`, `.surface`,
+  `.level-0..3`) before you write local styles, and do not reuse their names for scoped classes:
+  global rules still apply. Tap targets are at least 44 px. The primary action sits in the lower
+  half of the screen.
 - Icons: add Phosphor path data to `src/lib/ui/icons.ts`. Do not draw icons by hand. Phosphor
   has no instrument glyphs: those are in `instrumentIcons`, copied from IconOven and UIX Icons
   (both MIT) and listed in Credits.

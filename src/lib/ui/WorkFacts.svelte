@@ -16,15 +16,15 @@
 </script>
 
 <div class="facts-root">
-	<p class="number display-num"><span class="label">BWV</span> {work.number}</p>
-	<svelte:element this={titleTag} class="title">{work.title}</svelte:element>
-	{#if work.collection}<p class="muted">{work.collection}</p>{/if}
+	<p class="number display"><span class="label">BWV</span> {work.number}</p>
+	<svelte:element this={titleTag} class="quiz">{work.title}</svelte:element>
+	{#if work.collection}<p>{work.collection}</p>{/if}
 	{#each work.altNumbers ?? [] as alt (alt.number)}
-		<p class="note">
+		<p class="small">
 			{alt.note}
 		</p>
 	{/each}
-	{#if work.attributionNote}<p class="note">{work.attributionNote}</p>{/if}
+	{#if work.attributionNote}<p class="small">{work.attributionNote}</p>{/if}
 
 	<dl class="facts">
 		{#if excerpt?.movement}
@@ -62,7 +62,7 @@
 			<h3 class="label">{t('back.text')}</h3>
 			<p lang={work.text.language} class="incipit">{work.text.incipit}</p>
 			<p>{work.text.translation}</p>
-			<p class="muted small">{t('back.translationBy')}</p>
+			<p class="small">{t('back.translationBy')}</p>
 		</section>
 	{/if}
 	{#if work.whyItMatters}
@@ -80,9 +80,9 @@
 	{/if}
 
 	{#if section}
-		<section class="section-hint">
+		<section>
 			<h3 class="label">{t('back.section')}</h3>
-			<p><strong>{section.label}</strong>. {section.hint}</p>
+			<p>{section.label}. {section.hint}</p>
 		</section>
 	{/if}
 </div>
@@ -94,57 +94,34 @@
 		gap: var(--space-2);
 	}
 
+	/* The number is what the app teaches: nothing on the screen is larger. */
 	.number {
-		display: flex;
-		align-items: baseline;
+		display: grid;
 		gap: var(--space-2);
-		margin: 0;
 	}
 
 	.number .label {
-		font-size: var(--text-sm);
 		letter-spacing: 0;
 	}
 
-	.title {
-		font-size: var(--text-xl);
-		line-height: var(--leading-tight);
-	}
-
-	.note {
-		font-size: var(--text-sm);
-		color: var(--text-muted);
-	}
-
+	/* Facts as a two-column table of label over value, ruled like the rest of the app. */
 	.facts {
 		display: grid;
 		grid-template-columns: 1fr 1fr;
 		gap: var(--space-3) var(--space-4);
-		margin: var(--space-3) 0;
+		margin-top: var(--space-4);
 		padding: var(--space-3) 0;
 		border-block: 1px solid var(--line);
-	}
-
-	dd {
-		margin: 2px 0 0;
-		line-height: var(--leading-tight);
 	}
 
 	section {
 		display: grid;
 		gap: var(--space-1);
-		margin-top: var(--space-2);
+		margin-top: var(--space-3);
 	}
 
-	section p {
-		margin: 0;
-		max-width: 65ch;
-	}
-
-	/* The sung text in its own language: heavier, not slanted. */
+	/* The sung text in its own language: bold, not slanted. */
 	.incipit {
-		font-size: var(--text-lg);
-		font-weight: var(--weight-medium);
-		line-height: var(--leading-tight);
+		font-weight: var(--weight-bold);
 	}
 </style>

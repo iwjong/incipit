@@ -14,7 +14,7 @@
 
 <button
 	type="button"
-	class="play"
+	class="btn-icon outlined play"
 	class:loading
 	aria-label={label}
 	aria-pressed={playing}
@@ -27,54 +27,30 @@
 <style>
 	.play {
 		position: relative;
-		display: grid;
-		place-items: center;
-		flex: none;
 		width: var(--tap-primary);
 		height: var(--tap-primary);
-		border: 1px solid var(--text);
-		border-radius: var(--radius-pill);
-		background: var(--text);
-		color: var(--bg);
-		cursor: pointer;
-		transition: transform var(--dur-fast) var(--ease-out);
 	}
 
-	.play:active {
-		transform: scale(0.96);
-	}
-
-	.play[aria-pressed='true'] {
-		background: var(--bg);
-		color: var(--text);
-	}
-
-	.play:focus-visible {
-		outline-offset: 3px;
-		border-radius: var(--radius-pill);
-	}
-
-	/* A ring that turns while samples load. Static under reduced motion. */
+	/* A line under the button that moves while samples load. Static under reduced motion. */
 	.loading::after {
 		content: '';
 		position: absolute;
-		inset: -5px;
-		border: 2px solid transparent;
-		border-top-color: var(--accent);
-		border-radius: var(--radius-pill);
-		animation: spin 0.9s linear infinite;
+		inset: auto 0 -6px;
+		height: 2px;
+		background: var(--signal);
+		transform-origin: left;
+		animation: load 0.9s var(--ease-in-out) infinite alternate;
 	}
 
 	@media (prefers-reduced-motion: reduce) {
 		.loading::after {
 			animation: none;
-			border-color: var(--accent);
 		}
 	}
 
-	@keyframes spin {
-		to {
-			transform: rotate(1turn);
+	@keyframes load {
+		from {
+			transform: scaleX(0.1);
 		}
 	}
 </style>

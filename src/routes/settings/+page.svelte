@@ -104,15 +104,16 @@
 </svelte:head>
 
 <main class="page stack">
-	<a class="back-link" href={resolve('/')}>
-		<Icon name="arrow-left" size={20} />
-		{t('nav.today')}
-	</a>
-	<h1 class="display">{t('settings.title')}</h1>
+	<header class="page-head">
+		<a class="btn-icon" href={resolve('/')} aria-label={t('nav.today')}>
+			<Icon name="arrow-left" />
+		</a>
+		<h1>{t('settings.title')}</h1>
+	</header>
 
 	<section class="section" aria-labelledby="sound-title">
 		<h2 id="sound-title">{t('settings.sound')}</h2>
-		<p class="muted">{t('settings.soundBody')}</p>
+		<p>{t('settings.soundBody')}</p>
 		<ul class="rows" role="list">
 			{#each instrumentIds as id (id)}
 				{@const state = checking === id ? engine.state : 'idle'}
@@ -124,8 +125,8 @@
 					<!-- One fixed size in every state: only the icon changes. -->
 					<button
 						type="button"
-						class="btn-icon outlined test"
-						class:playing={state === 'playing'}
+						class="btn-icon outlined"
+						class:on={state === 'playing'}
 						aria-label={t('settings.testInstrument', { instrument: t(INSTRUMENTS[id].label) })}
 						aria-busy={state === 'loading'}
 						onclick={() => check(id)}
@@ -140,7 +141,7 @@
 			{/each}
 		</ul>
 		<p class="visually-hidden" role="status">{checkStatus}</p>
-		{#if soundError}<p role="alert" class="small">{t('audio.error')}</p>{/if}
+		{#if soundError}<p role="alert">{t('audio.error')}</p>{/if}
 	</section>
 
 	<section class="section" aria-labelledby="session-title">
@@ -177,7 +178,7 @@
 
 	<section class="section" aria-labelledby="progress-title">
 		<h2 id="progress-title">{t('settings.progress')}</h2>
-		<p class="muted">{t('settings.progressBody')}</p>
+		<p>{t('settings.progressBody')}</p>
 		<div class="actions">
 			<button type="button" class="btn" onclick={download}>{t('settings.export')}</button>
 			<button type="button" class="btn" onclick={() => fileInput?.click()}>
@@ -211,17 +212,15 @@
 				</div>
 			</div>
 		{/if}
-		<p role="status" class="small">{message}</p>
+		<p role="status">{message}</p>
 	</section>
 
 	<section class="section" aria-labelledby="about-title">
 		<h2 id="about-title">{t('settings.about')}</h2>
-		<div class="maker">
-			<p class="maker-name">{t('settings.maker')}</p>
-			<p>{t('settings.makerBody')}</p>
-		</div>
-		<p class="muted small">{t('settings.aboutBody')}</p>
-		<p class="muted small">{t('settings.aboutPrivacy')}</p>
+		<p>{t('settings.aboutBody')}</p>
+		<p>{t('settings.aboutPrivacy')}</p>
+		<h3>{t('settings.maker')}</h3>
+		<p>{t('settings.makerBody')}</p>
 		<a class="row link-row" href={resolve('/settings/credits')}>
 			{t('settings.credits')}
 			<Icon name="caret-right" size={16} />
@@ -230,18 +229,15 @@
 </main>
 
 <style>
+	.section:first-of-type {
+		margin-top: var(--space-4);
+	}
+
 	.instrument {
 		display: flex;
 		align-items: center;
 		gap: var(--space-3);
 		min-width: 0;
-		padding: var(--space-2) 0;
-		line-height: var(--leading-tight);
-	}
-
-	.test.playing {
-		background: var(--text);
-		color: var(--bg);
 	}
 
 	.spin {
@@ -278,22 +274,12 @@
 		padding: var(--space-4);
 	}
 
-	.maker {
-		display: grid;
-		gap: var(--space-2);
-		max-width: 60ch;
-		margin-bottom: var(--space-2);
-	}
-
-	.maker-name {
-		font-size: var(--text-xl);
-		font-weight: var(--weight-medium);
-		line-height: var(--leading-tight);
-		letter-spacing: var(--tracking-heading);
+	h3 {
+		margin-top: var(--space-3);
 	}
 
 	.link-row {
+		margin-top: var(--space-3);
 		border-top: 1px solid var(--line);
-		font-weight: var(--weight-medium);
 	}
 </style>
