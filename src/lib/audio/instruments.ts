@@ -62,7 +62,7 @@ export const INSTRUMENTS: Record<InstrumentId, InstrumentDef> = {
 		samples: 'cello',
 		label: 'instrument.cello',
 		substitute: false,
-		volume: 8,
+		volume: 20,
 		attack: 0.03,
 		release: 0.3
 	},
