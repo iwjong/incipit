@@ -80,38 +80,37 @@
 
 <section class="sheet" aria-labelledby="{uid}-q" aria-live="polite">
 	{#if step === 'work'}
-		<h2 id="{uid}-q" class="question">{t('answer.whichWork')}</h2>
+		<h2 id="{uid}-q">{t('answer.whichWork')}</h2>
 		<ul class="options" role="list">
 			{#each card.workOptions as id (id)}
 				{@const w = works.get(id)!}
 				<li>
 					<button type="button" class="option" onclick={() => chooseWork(id)}>
 						<span class="title">{w.title}</span>
-						{#if w.collection}<span class="sub">{w.collection}</span>{/if}
+						{#if w.collection}<span class="small">{w.collection}</span>{/if}
 					</button>
 				</li>
 			{/each}
 		</ul>
 	{:else if step === 'number'}
-		<h2 id="{uid}-q" class="question">{t('answer.whichNumber')}</h2>
+		<h2 id="{uid}-q">{t('answer.whichNumber')}</h2>
 		<ul class="options grid" role="list">
 			{#each card.numberOptions as n (n)}
 				<li>
 					<button type="button" class="option num-option" onclick={() => finishNumber(n, false)}>
 						<span class="label">BWV</span>
-						<span class="num">{n}</span>
+						<span class="quiz num">{n}</span>
 					</button>
 				</li>
 			{/each}
 		</ul>
-		<form class="type" onsubmit={submitTyped}>
+		<form class="field-group" onsubmit={submitTyped}>
 			<label for="{uid}-typed" class="label">{t('answer.typeNumber')}</label>
 			<div class="type-row">
 				<input
 					class="field"
 					id="{uid}-typed"
 					bind:value={typedValue}
-					placeholder={t('answer.typeLabel')}
 					autocomplete="off"
 					autocapitalize="off"
 					spellcheck="false"
@@ -123,7 +122,7 @@
 			</div>
 		</form>
 	{:else}
-		<h2 id="{uid}-q" class="question">{t('answer.whichMovement')}</h2>
+		<h2 id="{uid}-q">{t('answer.whichMovement')}</h2>
 		<ul class="options" role="list">
 			{#each card.movementOptions ?? [] as name (name)}
 				<li>
@@ -142,17 +141,15 @@
 		gap: var(--space-3);
 	}
 
-	.question {
-		font-size: var(--text-xl);
-	}
-
-	/* Options are rows of one bordered block, not separate cards. */
+	/* The choices are cells of one ruled table. A pressed cell turns to ink. */
 	.options {
 		display: grid;
 		margin: 0;
 		padding: 0;
 		list-style: none;
-		border-top: 1px solid var(--text);
+		border: 1px solid var(--line);
+		border-bottom: 0;
+		border-radius: var(--radius);
 	}
 
 	.options.grid {
@@ -166,25 +163,27 @@
 	.option {
 		display: grid;
 		align-content: center;
+		gap: 2px;
 		width: 100%;
-		min-height: 52px;
-		padding: var(--space-2) 0;
+		min-height: 56px;
+		padding: var(--space-2) var(--space-3);
 		border: 0;
 		border-bottom: 1px solid var(--line);
 		background: transparent;
 		color: var(--text);
 		text-align: left;
 		cursor: pointer;
-		transition: background-color var(--dur-fast) linear;
 	}
 
 	.option:active {
-		background: var(--surface-sunken);
+		background: var(--text);
+		color: var(--bg);
 	}
 
 	@media (hover: hover) {
 		.option:hover {
-			background: var(--surface-sunken);
+			background: var(--text);
+			color: var(--bg);
 		}
 	}
 
@@ -193,14 +192,8 @@
 	}
 
 	.title {
-		font-weight: var(--weight-medium);
-		line-height: var(--leading-tight);
-	}
-
-	.sub {
-		margin-top: 2px;
-		color: var(--text-muted);
-		font-size: var(--text-xs);
+		font-weight: var(--weight-bold);
+		line-height: var(--leading-small);
 	}
 
 	.num-option {
@@ -209,18 +202,6 @@
 		align-items: baseline;
 		gap: var(--space-2);
 		min-height: 64px;
-		text-align: center;
-	}
-
-	.num-option .num {
-		font-size: var(--text-xl);
-		font-weight: var(--weight-medium);
-		letter-spacing: var(--tracking-heading);
-	}
-
-	.type {
-		display: grid;
-		gap: var(--space-1);
 	}
 
 	.type-row {

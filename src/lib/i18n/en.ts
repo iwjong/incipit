@@ -16,8 +16,6 @@ export const en = {
 	'today.dueLabel': 'Due for review',
 	'today.streakLabel': 'Streak',
 	'today.newLabel': '{count} new works waiting',
-	'today.mapPreview': 'Catalog progress',
-	'today.openMap': 'Open the map',
 
 	'play.title': 'Session',
 	'play.progress': 'Card {n} of {total}',
@@ -40,7 +38,6 @@ export const en = {
 	'answer.whichWork': 'Which work is this?',
 	'answer.whichNumber': 'Which BWV number?',
 	'answer.typeNumber': 'Or type the number for a bonus',
-	'answer.typeLabel': 'BWV number',
 	'answer.check': 'Check',
 	'answer.whichMovement': 'Which movement?',
 

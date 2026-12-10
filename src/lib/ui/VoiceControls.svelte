@@ -58,7 +58,7 @@
 	}
 
 	.legend {
-		margin-bottom: var(--space-2);
+		margin-bottom: var(--space-1);
 		padding: 0;
 	}
 
@@ -69,33 +69,30 @@
 		gap: var(--space-3);
 	}
 
-	.name {
-		font-size: var(--text-sm);
-	}
-
+	/* Three joined cells with one border; the chosen one is ink. */
 	.segmented {
 		display: inline-flex;
-		padding: 2px;
 		border: 1px solid var(--text);
-		border-radius: var(--radius-pill);
+		border-radius: var(--radius);
 	}
 
 	label {
 		position: relative;
 		display: grid;
 		place-items: center;
-		min-width: 56px;
+		min-width: 60px;
 		min-height: var(--tap);
 		padding: 0 var(--space-3);
-		border-radius: var(--radius-pill);
-		font-size: var(--text-sm);
 		cursor: pointer;
+	}
+
+	label + label {
+		border-left: 1px solid var(--text);
 	}
 
 	label.checked {
 		background: var(--text);
 		color: var(--bg);
-		font-weight: var(--weight-medium);
 	}
 
 	input {

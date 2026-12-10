@@ -49,120 +49,70 @@
 </svelte:head>
 
 <main class="page today">
-	<header class="bar">
-		<h1 class="wordmark display">{APP_NAME}</h1>
-		<a class="btn-icon settings" href={resolve('/settings')} aria-label={t('nav.settings')}>
+	<header class="page-head">
+		<h1>{APP_NAME}</h1>
+		<a class="btn-icon" href={resolve('/settings')} aria-label={t('nav.settings')}>
 			<Icon name="gear-six" />
 		</a>
 	</header>
-
-	<p class="tagline muted">{t('app.tagline')}</p>
+	<p>{t('app.tagline')}</p>
 
 	<dl class="stats">
 		<div>
 			<dt class="label">{t('today.dueLabel')}</dt>
-			<dd class="display-num">{due}</dd>
+			<dd class="display">{due}</dd>
 		</div>
 		<div>
 			<dt class="label">{t('today.streakLabel')}</dt>
-			<dd class="display-num">{streak}</dd>
+			<dd class="display">{streak}</dd>
 		</div>
 	</dl>
 
-	<section class="section map-preview" aria-labelledby="map-preview-title">
-		<h2 id="map-preview-title">{t('today.mapPreview')}</h2>
+	<div class="progress">
 		<CatalogStrip progress={progressMap} />
-		<div class="map-foot">
-			{#if fresh > 0}<p class="muted small">{t('today.newLabel', { count: fresh })}</p>{/if}
-			<a class="map-link" href={resolve('/map')}>
-				{t('today.openMap')}
-				<Icon name="caret-right" size={16} />
-			</a>
-		</div>
-	</section>
-
-	<div class="cta">
-		<a class="btn-primary" href={resolve('/play')} onclick={start}>
-			<Icon name="play" size={20} />
-			{t('today.start', { count: size })}
-		</a>
+		{#if fresh > 0}<p class="small">{t('today.newLabel', { count: fresh })}</p>{/if}
 	</div>
+
+	<a class="btn-primary cta" href={resolve('/play')} onclick={start}>
+		<Icon name="play" size={20} />
+		{t('today.start', { count: size })}
+	</a>
 </main>
 
 <style>
 	.today {
 		display: flex;
 		flex-direction: column;
-		gap: var(--space-6);
 		min-height: 100dvh;
 	}
 
-	.bar {
-		display: flex;
-		align-items: flex-start;
-		justify-content: space-between;
-		gap: var(--space-4);
-	}
-
-	.wordmark {
-		font-size: var(--text-4xl);
-	}
-
-	.settings {
-		margin-right: calc(var(--space-2) * -1);
-		color: var(--text-muted);
-	}
-
-	.tagline {
-		margin-top: calc(var(--space-4) * -1);
-		max-width: 30ch;
-	}
-
+	/* The two numbers the user checks before a session, set as large as the screen allows. */
 	.stats {
 		display: grid;
 		grid-template-columns: 1fr 1fr;
-		margin: 0;
-		border-top: 1px solid var(--text);
+		margin-top: var(--space-6);
+		border-block: 1px solid var(--line);
 	}
 
 	.stats > div {
-		padding: var(--space-3) 0 var(--space-2);
+		display: grid;
+		gap: var(--space-3);
+		padding: var(--space-3) 0 var(--space-4);
 	}
 
 	.stats > div + div {
-		padding-left: var(--space-5);
+		padding-left: var(--space-4);
 		border-left: 1px solid var(--line);
 	}
 
-	dd {
-		margin: var(--space-2) 0 0;
-	}
-
-	.map-preview {
-		margin-top: 0;
-	}
-
-	.map-foot {
-		display: flex;
-		align-items: center;
-		justify-content: space-between;
-		gap: var(--space-3);
-	}
-
-	.map-link {
-		display: inline-flex;
-		align-items: center;
+	.progress {
+		display: grid;
 		gap: var(--space-1);
-		min-height: var(--tap);
-		margin-left: auto;
-		font-size: var(--text-sm);
-		font-weight: var(--weight-medium);
-		text-decoration: none;
+		margin-top: var(--space-6);
 	}
 
 	/* The one primary action sits low on the screen for one-handed use. */
 	.cta {
 		margin-top: auto;
-		display: grid;
 	}
 </style>

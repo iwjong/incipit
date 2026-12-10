@@ -1,17 +1,30 @@
 /*
- * Incipit design tokens and shared components.
+ * Incipit design rules. Every screen uses only what is in this file.
  *
- * Direction: a type specimen. One grotesk family carries the whole design: large, tight
- * display sizes for names and numbers, small quiet labels, black hairlines for structure.
- * Colour is ink on white with one accent red. No shadows, no second accent, no serif.
+ * COLOUR: four values, each with one job.
+ *   --bg      paper   orange. The whole app sits on it.
+ *   --text    ink     black. All text, all icons, all control borders. There is no grey text.
+ *   --accent  red     the one button that moves you forward (Start, Next, Replace). White text.
+ *   --signal  white   sound that plays now (lit notes, level bars) and the focus ring.
+ *   Selected or pressed = ink and paper swapped. Dark mode = ink and paper swapped for the app.
  *
- * Contrast (WCAG 2.2, measured):
- *   light  text 19.8:1, muted 6.4:1, accent text 4.9:1, on-accent 4.9:1, control line 3.5:1
- *   dark   text 18.2:1, muted 8.1:1, accent text 6.1:1, on-accent 6.1:1, control line 4.3:1
- * Accent-coloured text sits on --bg only (on --surface-sunken it drops to 4.3:1 in light).
+ * LINE: always 1 px.
+ *   --line    ink at 45 % on paper. Dividers between rows, section rules, frames.
+ *   --text    borders of things you can press or type into.
  *
- * Shape rule: surfaces, inputs and cells use --radius (2 px); buttons and tags are pills.
- * Structure rule: a hairline in --line separates rows; a rule in --text opens a section.
+ * TYPE: one family, two weights (400, 700), four sizes.
+ *   --text-sm       14  labels, captions, tab bar            1.35  tracking 0
+ *   --text-base     17  ALL titles, headings, body, buttons  1.4   tracking 0
+ *                       (a title is the same size as body, in bold)
+ *   --text-lg       28  the quiz itself: verdict, work title, number choices   1.1  -0.02em
+ *   --text-display  64 to 96  BWV numbers and scores         0.9   -0.04em
+ *   Size goes to what the user came to learn or to check, never to navigation or the app name.
+ *
+ * SHAPE: 2 px corners on everything. No pills, no shadows.
+ * SPACE: 4 px grid. 12 inside a group, 24 between groups, 40 before a section rule.
+ *
+ * Contrast (WCAG 2.2, measured): ink on paper 4.6:1, paper on ink 4.6:1, white on red 4.9:1,
+ * white on paper 4.3:1 (non-text only). Text never sits on --fill (3.7:1).
  *
  * Z-index scale: base 0, sticky 10 (tab bar, headers), sheet 20, toast 30.
  */
@@ -31,37 +44,32 @@
 :root {
 	color-scheme: light dark;
 
-	/* Colour: light */
-	--bg: #ffffff;
-	--surface-sunken: #f2f2f2;
-	--text: #0a0a0a;
-	--text-muted: #5f5f5f;
-	--line: #dcdcdc;
-	--line-control: #8a8a8a;
+	/* Colour */
+	--bg: #d83e03;
+	--text: #000000;
 	--accent: #e4001c;
-	--accent-soft: #e4001c14;
 	--on-accent: #ffffff;
-	--focus: #e4001c;
+	--signal: #ffffff;
+	--line: color-mix(in srgb, var(--text) 45%, var(--bg));
+	--fill: color-mix(in srgb, var(--text) 11%, var(--bg));
+	--focus: var(--signal);
 
-	/* Type: one family */
+	/* Type */
 	--font-sans: 'Schibsted Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif;
 
-	--text-xs: 0.8125rem; /* 13 */
-	--text-sm: 0.9375rem; /* 15 */
-	--text-base: 1.0625rem; /* 17, iOS body size */
-	--text-lg: 1.25rem; /* 20 */
-	--text-xl: 1.625rem; /* 26 */
-	--text-2xl: 2.125rem; /* 34 */
-	--text-3xl: 2.75rem; /* 44 */
-	--text-4xl: clamp(3rem, 15vw, 4rem); /* 48 to 64, display numbers */
+	--text-sm: 0.875rem; /* 14 */
+	--text-base: 1.0625rem; /* 17 */
+	--text-lg: 1.75rem; /* 28 */
+	--text-display: clamp(4rem, 22vw, 6rem); /* 64 to 96 */
 
 	--weight-regular: 400;
-	--weight-medium: 500;
+	--weight-bold: 700;
 
-	--leading-display: 1;
-	--leading-tight: 1.15;
-	--leading-body: 1.5;
-	--tracking-display: -0.035em;
+	--leading-display: 0.9;
+	--leading-tight: 1.1;
+	--leading-small: 1.35;
+	--leading-body: 1.4;
+	--tracking-display: -0.04em;
 	--tracking-heading: -0.02em;
 
 	/* Space: 4 px grid */
@@ -78,7 +86,6 @@
 
 	/* Shape */
 	--radius: 2px;
-	--radius-pill: 999px;
 
 	/* Size */
 	--tap: 44px; /* minimum tap target */
@@ -101,18 +108,11 @@
 	--z-toast: 30;
 }
 
+/* Dark: ink and paper swap. Lines and fills follow, red and white stay. */
 @media (prefers-color-scheme: dark) {
 	:root {
 		--bg: #0a0a0a;
-		--surface-sunken: #1a1a1a;
-		--text: #f5f5f5;
-		--text-muted: #a6a6a6;
-		--line: #2e2e2e;
-		--line-control: #757575;
-		--accent: #ff4d5e;
-		--accent-soft: #ff4d5e24;
-		--on-accent: #0a0a0a;
-		--focus: #ff4d5e;
+		--text: #f0500a;
 	}
 }
 
@@ -154,25 +154,33 @@ body {
 	text-rendering: optimizeLegibility;
 }
 
+/* Every heading is body size in bold. Larger type is a role (.quiz, .display), not a level. */
 h1,
 h2,
 h3 {
 	margin: 0;
-	font-weight: var(--weight-medium);
-	line-height: var(--leading-tight);
-	letter-spacing: var(--tracking-heading);
+	font-size: var(--text-base);
+	font-weight: var(--weight-bold);
+	line-height: var(--leading-body);
 	text-wrap: balance;
 }
 
-p {
+p,
+dl,
+dd,
+figure {
 	margin: 0;
+}
+
+p {
+	max-width: 60ch;
 	text-wrap: pretty;
 }
 
 a {
 	color: inherit;
-	text-underline-position: from-font;
-	text-decoration-thickness: from-font;
+	text-underline-offset: 0.15em;
+	text-decoration-thickness: 1px;
 }
 
 button,
@@ -183,7 +191,7 @@ select {
 }
 
 strong {
-	font-weight: var(--weight-medium);
+	font-weight: var(--weight-bold);
 }
 
 ::selection {
@@ -216,42 +224,30 @@ strong {
 
 /* Type roles */
 
-/* Screen title and other display lines. */
+/* A BWV number or a score: the largest thing on any screen. */
 .display {
-	font-size: var(--text-3xl);
-	font-weight: var(--weight-medium);
-	line-height: var(--leading-display);
-	letter-spacing: var(--tracking-display);
-}
-
-/* A BWV number set large: the thing the app teaches. */
-.display-num {
-	font-size: var(--text-4xl);
-	font-weight: var(--weight-medium);
+	font-size: var(--text-display);
+	font-weight: var(--weight-bold);
 	line-height: var(--leading-display);
 	letter-spacing: var(--tracking-display);
 	font-variant-numeric: tabular-nums lining-nums;
 }
 
-/* Small quiet label above a value or a group. */
-.label {
-	color: var(--text-muted);
-	font-size: var(--text-xs);
-	font-weight: var(--weight-regular);
-	letter-spacing: 0;
+/* Quiz content: the verdict, the name of the work, a number to choose. */
+.quiz {
+	font-size: var(--text-lg);
+	font-weight: var(--weight-bold);
 	line-height: var(--leading-tight);
+	letter-spacing: var(--tracking-heading);
+	text-wrap: balance;
 }
 
+/* Label above a value, caption under a figure. */
+.label,
 .small {
 	font-size: var(--text-sm);
-}
-
-.muted {
-	color: var(--text-muted);
-}
-
-.link {
-	color: var(--accent);
+	font-weight: var(--weight-regular);
+	line-height: var(--leading-small);
 }
 
 /* Layout */
@@ -260,7 +256,7 @@ strong {
 	width: 100%;
 	max-width: var(--content-max);
 	margin: 0 auto;
-	padding: calc(var(--space-6) + var(--safe-top)) var(--space-5)
+	padding: calc(var(--space-4) + var(--safe-top)) var(--space-4)
 		calc(var(--tabbar-h) + var(--safe-bottom) + var(--space-8));
 }
 
@@ -270,19 +266,32 @@ strong {
 	align-content: start;
 }
 
-/* A section opens with a rule in the text colour and a small heading. */
+/* Top of a page: its title (bold, body size) and at most one icon button, on one 44 px line. */
+.page-head {
+	display: flex;
+	align-items: center;
+	gap: var(--space-1);
+	min-height: var(--tap);
+}
+
+/* The icon sits in a 44 px box: pull it so its glyph lines up with the text edge. */
+.page-head > .btn-icon:first-child {
+	margin-left: -10px;
+}
+
+.page-head > .btn-icon:last-child:not(:first-child) {
+	margin-right: -10px;
+	margin-left: auto;
+}
+
+/* A section opens with a rule and a heading. */
 .section {
 	display: grid;
 	gap: var(--space-3);
 	align-content: start;
-	margin-top: var(--space-8);
+	margin-top: var(--space-10);
 	padding-top: var(--space-3);
-	border-top: 1px solid var(--text);
-}
-
-.section > h2 {
-	font-size: var(--text-base);
-	letter-spacing: 0;
+	border-top: 1px solid var(--line);
 }
 
 /* Hairline list: settings rows, works, credits. */
@@ -311,6 +320,7 @@ strong {
 	padding: 0;
 	list-style: none;
 	font-size: var(--text-sm);
+	line-height: var(--leading-small);
 	overflow-wrap: anywhere;
 }
 
@@ -323,54 +333,55 @@ strong {
 	justify-content: center;
 	gap: var(--space-2);
 	min-height: var(--tap);
-	padding: 0 var(--space-5);
+	padding: 0 var(--space-4);
 	border: 1px solid var(--text);
-	border-radius: var(--radius-pill);
+	border-radius: var(--radius);
 	background: transparent;
 	color: var(--text);
-	font-size: var(--text-sm);
-	font-weight: var(--weight-medium);
+	font-size: var(--text-base);
+	font-weight: var(--weight-regular);
 	line-height: 1;
 	text-decoration: none;
 	white-space: nowrap;
 	cursor: pointer;
 	transition:
-		transform var(--dur-fast) var(--ease-out),
 		background-color var(--dur-fast) linear,
 		color var(--dur-fast) linear;
 }
 
-.btn:active,
-.btn-primary:active {
-	transform: scale(0.98);
-}
-
-/* The one primary action of a screen: ink on paper, inverted. */
-.btn-primary {
-	min-height: var(--tap-primary);
-	padding: 0 var(--space-6);
-	background: var(--text);
-	color: var(--bg);
-	font-size: var(--text-base);
-}
-
+/* The one action that moves you forward: the only red on a screen. */
+.btn-primary,
 .btn-danger {
 	border-color: var(--accent);
 	background: var(--accent);
 	color: var(--on-accent);
+	font-weight: var(--weight-bold);
+}
+
+.btn-primary {
+	min-height: var(--tap-primary);
+}
+
+.btn:active,
+.btn-primary:active {
+	border-color: var(--text);
+	background: var(--text);
+	color: var(--bg);
 }
 
 .btn:disabled,
 .btn-primary:disabled,
 .btn-primary[aria-disabled='true'] {
 	border-color: var(--line);
-	background: var(--surface-sunken);
-	color: var(--text-muted);
+	background: transparent;
+	color: var(--line);
 	cursor: not-allowed;
 }
 
 @media (hover: hover) {
-	.btn:not(.btn-danger):hover:not(:disabled) {
+	.btn:hover:not(:disabled),
+	.btn-primary:hover:not(:disabled) {
+		border-color: var(--text);
 		background: var(--text);
 		color: var(--bg);
 	}
@@ -385,7 +396,7 @@ strong {
 	height: var(--tap);
 	padding: 0;
 	border: 0;
-	border-radius: var(--radius-pill);
+	border-radius: var(--radius);
 	background: transparent;
 	color: var(--text);
 	cursor: pointer;
@@ -395,67 +406,56 @@ strong {
 	border: 1px solid var(--text);
 }
 
+/* Selected or playing: ink and paper swap. */
+.btn-icon[aria-pressed='true'],
+.btn-icon.on {
+	background: var(--text);
+	color: var(--bg);
+}
+
+/* Text input and select. Always has a .label above it; no placeholder text. */
 .field {
 	width: 100%;
 	min-height: var(--tap);
 	padding: 0 var(--space-3);
-	border: 1px solid var(--line-control);
+	border: 1px solid var(--text);
 	border-radius: var(--radius);
-	background: var(--bg);
+	background: transparent;
 	color: var(--text);
 	/* 16 px or more stops iOS from zooming into the field. */
 	font-size: max(16px, var(--text-base));
 }
 
-.field::placeholder {
-	color: var(--text-muted);
-	opacity: 1;
+.field-group {
+	display: grid;
+	gap: var(--space-1);
+	min-width: 0;
 }
 
-.field:focus-visible {
-	border-color: var(--text);
-}
-
-.back-link {
-	display: inline-flex;
-	align-items: center;
-	gap: var(--space-2);
-	justify-self: start;
-	min-height: var(--tap);
-	margin-left: calc(var(--space-2) * -1);
-	padding: 0 var(--space-2);
-	color: var(--text-muted);
-	font-size: var(--text-sm);
-	text-decoration: none;
-}
-
-/* Bordered surface: the flash card, an excerpt, a confirmation. */
+/* Frame: the flash card, a confirmation. */
 .surface {
-	border: 1px solid var(--text);
+	border: 1px solid var(--line);
 	border-radius: var(--radius);
 	background: var(--bg);
 }
 
-/* Catalog fill levels, shared by the map, the strip and the library: one accent at three
-   strengths. The label always carries the meaning too. */
+/* Catalog fill levels, shared by the map, the strip and the library. Ink only: an empty
+   frame, a full frame, a frame with a base, a solid block. The label carries the meaning too. */
 .level-0 {
-	background: transparent;
-	box-shadow: inset 0 0 0 1px var(--line-control);
-	color: var(--text-muted);
+	box-shadow: inset 0 0 0 1px var(--line);
 }
 
 .level-1 {
-	background: var(--accent-soft);
-	box-shadow: inset 0 0 0 1px var(--accent);
-	color: var(--text);
+	box-shadow: inset 0 0 0 1px var(--text);
 }
 
 .level-2 {
-	background: color-mix(in srgb, var(--accent) 40%, var(--bg));
-	color: var(--text);
+	box-shadow:
+		inset 0 0 0 1px var(--text),
+		inset 0 -0.5em 0 0 var(--text);
 }
 
 .level-3 {
-	background: var(--accent);
-	color: var(--on-accent);
+	background: var(--text);
+	color: var(--bg);
 }

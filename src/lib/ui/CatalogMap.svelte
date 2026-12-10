@@ -39,10 +39,10 @@
 		<li class="group" class:empty={!works.length}>
 			<div class="head">
 				<h2>{section.label}</h2>
-				<span class="range label num">{range(section)}</span>
+				<span class="label num">{range(section)}</span>
 			</div>
 			{#if works.length}
-				<p class="counts muted small">
+				<p class="small">
 					{t('map.counts', { learned: counts.learned, total: counts.total })}
 				</p>
 				<ul class="cells" role="list">
@@ -81,13 +81,13 @@
 		margin: 0;
 		padding: 0;
 		list-style: none;
-		border-top: 1px solid var(--text);
+		border-top: 1px solid var(--line);
 	}
 
 	.group {
 		display: grid;
-		gap: var(--space-2);
-		padding: var(--space-4) 0;
+		gap: var(--space-1);
+		padding: var(--space-3) 0 var(--space-4);
 		border-bottom: 1px solid var(--line);
 	}
 
@@ -98,35 +98,25 @@
 		gap: var(--space-3);
 	}
 
-	h2 {
-		font-size: var(--text-lg);
+	.head span {
+		flex: none;
 	}
 
-	/* Sections without works stay in the strip, as one quiet line, so the catalog reads whole. */
+	/* Sections without works stay in the list, as one regular line, so the catalog reads whole. */
 	.group.empty {
 		padding: var(--space-2) 0;
 	}
 
 	.empty h2 {
-		font-size: var(--text-sm);
 		font-weight: var(--weight-regular);
-		letter-spacing: 0;
-		color: var(--text-muted);
 	}
 
-	.range {
-		flex: none;
-	}
-
-	.counts {
-		margin: 0;
-	}
-
+	/* The works of a section, as a grid of BWV numbers. */
 	.cells {
 		display: flex;
 		flex-wrap: wrap;
 		gap: var(--space-2);
-		margin: 0;
+		margin: var(--space-2) 0 0;
 		padding: 0;
 		list-style: none;
 	}
@@ -134,13 +124,17 @@
 	.cell {
 		display: grid;
 		place-items: center;
-		min-width: 56px;
-		height: var(--tap);
+		min-width: 64px;
+		height: 56px;
 		padding: 0 var(--space-2);
 		border-radius: var(--radius);
-		font-size: var(--text-sm);
-		font-weight: var(--weight-medium);
+		font-weight: var(--weight-bold);
 		text-decoration: none;
+	}
+
+	/* The base bar of "learned" must not run under the number. */
+	.cell.level-2 {
+		padding-bottom: var(--space-2);
 	}
 
 	.legend {
@@ -150,8 +144,8 @@
 		margin: var(--space-4) 0 0;
 		padding: 0;
 		list-style: none;
-		color: var(--text-muted);
-		font-size: var(--text-xs);
+		font-size: var(--text-sm);
+		line-height: var(--leading-small);
 	}
 
 	.legend li {
@@ -164,5 +158,6 @@
 		width: 16px;
 		height: 16px;
 		border-radius: var(--radius);
+		font-size: 12px;
 	}
 </style>
