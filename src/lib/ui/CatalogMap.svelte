@@ -57,7 +57,7 @@
 									level: t(LEVEL_LABEL[level])
 								})}
 							>
-								<span class="num">{work.number}</span>
+								<span class="num">BWV {work.number}</span>
 							</a>
 						</li>
 					{/each}
@@ -126,7 +126,8 @@
 		place-items: center;
 		min-width: 64px;
 		height: 56px;
-		padding: 0 var(--space-2);
+		padding: 0 var(--space-3);
+		white-space: nowrap;
 		border-radius: var(--radius);
 		font-weight: var(--weight-bold);
 		text-decoration: none;

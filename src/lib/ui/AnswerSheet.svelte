@@ -98,8 +98,7 @@
 			{#each card.numberOptions as n (n)}
 				<li>
 					<button type="button" class="option num-option" onclick={() => finishNumber(n, false)}>
-						<span class="label">BWV</span>
-						<span class="quiz num">{n}</span>
+						<span class="quiz num">BWV {n}</span>
 					</button>
 				</li>
 			{/each}
@@ -138,7 +137,7 @@
 <style>
 	.sheet {
 		display: grid;
-		gap: var(--space-3);
+		gap: var(--space-4);
 	}
 
 	/* The choices are cells of one ruled table. A pressed cell turns to ink. */
@@ -197,11 +196,10 @@
 	}
 
 	.num-option {
-		grid-auto-flow: column;
 		justify-content: center;
-		align-items: baseline;
-		gap: var(--space-2);
-		min-height: 64px;
+		min-height: 72px;
+		padding-inline: var(--space-1);
+		text-align: center;
 	}
 
 	.type-row {

@@ -13,7 +13,13 @@ export interface InstrumentDef {
 	label: MessageKey;
 	/** Played on another instrument's samples; the card says so. */
 	substitute: boolean;
-	/** Decibels, to balance instruments against each other. */
+	/**
+	 * Decibels, to balance instruments against each other. The sample sets are recorded at very
+	 * different levels, so each value brings its set to about -28 LUFS. Measured over the first
+	 * second of every file (ffmpeg ebur128), mean per set: harpsichord -31.1, organ -36.4,
+	 * piano -20.7, violin -23.9, cello -35.8, flute -22.6. "voice" sits 4 dB under the organ.
+	 * Measure again when a sample set changes.
+	 */
 	volume: number;
 	attack: number;
 	release: number;
@@ -24,7 +30,7 @@ export const INSTRUMENTS: Record<InstrumentId, InstrumentDef> = {
 		samples: 'harpsichord',
 		label: 'instrument.harpsichord',
 		substitute: false,
-		volume: -4,
+		volume: 3,
 		attack: 0,
 		release: 0.4
 	},
@@ -32,7 +38,7 @@ export const INSTRUMENTS: Record<InstrumentId, InstrumentDef> = {
 		samples: 'organ',
 		label: 'instrument.organ',
 		substitute: false,
-		volume: -8,
+		volume: 8,
 		attack: 0.02,
 		release: 0.25
 	},
@@ -40,7 +46,7 @@ export const INSTRUMENTS: Record<InstrumentId, InstrumentDef> = {
 		samples: 'piano',
 		label: 'instrument.piano',
 		substitute: false,
-		volume: -6,
+		volume: -7,
 		attack: 0,
 		release: 0.6
 	},
@@ -48,7 +54,7 @@ export const INSTRUMENTS: Record<InstrumentId, InstrumentDef> = {
 		samples: 'violin',
 		label: 'instrument.violin',
 		substitute: false,
-		volume: -6,
+		volume: -4,
 		attack: 0.03,
 		release: 0.3
 	},
@@ -56,7 +62,7 @@ export const INSTRUMENTS: Record<InstrumentId, InstrumentDef> = {
 		samples: 'cello',
 		label: 'instrument.cello',
 		substitute: false,
-		volume: -5,
+		volume: 8,
 		attack: 0.03,
 		release: 0.3
 	},
@@ -64,7 +70,7 @@ export const INSTRUMENTS: Record<InstrumentId, InstrumentDef> = {
 		samples: 'flute',
 		label: 'instrument.flute',
 		substitute: false,
-		volume: -7,
+		volume: -5,
 		attack: 0.03,
 		release: 0.25
 	},
@@ -72,7 +78,7 @@ export const INSTRUMENTS: Record<InstrumentId, InstrumentDef> = {
 		samples: 'organ',
 		label: 'instrument.voice',
 		substitute: true,
-		volume: -12,
+		volume: 4,
 		attack: 0.08,
 		release: 0.4
 	}
