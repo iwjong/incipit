@@ -45,10 +45,18 @@ UI or routing. Do not report work as done if one of these fails.
   (`DEFAULT_TEMPO` in config). The report lists every default.
 - `validate.ts` errors fail CI. A work that fails a content rule (notes, key check, excerpts)
   is excluded and listed in `content/PIPELINE_REPORT.md`. Do not tune a check to make a work pass.
+- When the only edition is a transposition or an arrangement, the work says so in `editionNote`
+  (shown on the work page) and needs the owner's waiver too (BWV 997, 999). Never add one yourself.
 - Only the owner can waive the key check for a work: `keyCheckWaiver` in the work file holds the
   reason, and the report then shows "waived" and a warning. Never add one yourself.
-- The organ range goes down to C1 for editions that write a 16-foot pedal stop an octave low;
-  those notes play from the lowest samples shifted down (owner's decision, one test exception).
+- The organ range runs from C1 to C8 for editions that write a 16-foot pedal stop an octave low
+  or 4-foot and 2-foot stops above C7; those notes play from the nearest samples shifted up to an
+  octave (owner's decision, the only exception in the sample test).
+- A work below `EXCERPT.minPerWork` gets filler excerpts from plain bar lines (role `other`),
+  under the same length and overlap rules. This is for short pieces with no structural point
+  beside the opening.
+- A source may name any instrument the edition allows: BWV 878 plays on the piano because its
+  edition goes one key past the harpsichord range at both ends.
 
 ## Excerpts (M2)
 

@@ -1,0 +1,40 @@
+{
+	"id": "bwv-0568",
+	"catalog": "BWV",
+	"number": "568",
+	"numberEdition": "BWV2a",
+	"title": "Prelude in G major",
+	"movements": ["Prelude"],
+	"key": "G major",
+	"scoring": "Organ",
+	"section": "Organ",
+	"whyItMatters": "The catalog places this work among the organ pieces in the form of a prelude, toccata, fantasia or fugue, BWV 531 to 582. They stand after the six organ sonatas. The list marks it as doubtful: it is not certain that Bach wrote it.",
+	"listenFor": "The parts start together.",
+	"factSources": [
+		{
+			"fields": ["title", "key"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 568",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements"],
+			"source": "Mutopia Project record Mutopia-2017/10/17-2197 (titles; only the movements the app has are listed)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2197"
+		},
+		{
+			"fields": ["scoring"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis: BWV 525-771 is the chapter Werke für Orgel (works for organ)",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#History"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2017/10/17-2197): upbeat and the order of the voice entries, read from the ingested data on 2026-12-09",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2197"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"List of organ compositions by Johann Sebastian Bach\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/List_of_organ_compositions_by_Johann_Sebastian_Bach"
+		}
+	]
+}

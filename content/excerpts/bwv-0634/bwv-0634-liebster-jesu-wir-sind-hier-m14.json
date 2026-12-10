@@ -1,0 +1,264 @@
+{
+	"id": "bwv-0634-liebster-jesu-wir-sind-hier-m14",
+	"workId": "bwv-0634",
+	"movement": "Liebster Jesu, wir sind hier",
+	"measures": [
+		14,
+		15
+	],
+	"role": "climax",
+	"difficulty": 3,
+	"tempoBpm": 54,
+	"timeSig": [
+		4,
+		4
+	],
+	"keyAtStart": "A major",
+	"durationSec": 11.72,
+	"instrument": "organ",
+	"voices": [
+		{
+			"name": "right 1",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 64,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 1,
+					"midi": 64,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 1,
+					"midi": 66,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 0.5,
+					"midi": 68,
+					"v": 1
+				},
+				{
+					"t": 3.5,
+					"d": 0.25,
+					"midi": 69,
+					"v": 1
+				},
+				{
+					"t": 3.75,
+					"d": 0.25,
+					"midi": 66,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 2,
+					"midi": 66,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "right 2",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 0.5,
+					"midi": 73,
+					"v": 1
+				},
+				{
+					"t": 1.5,
+					"d": 0.25,
+					"midi": 74,
+					"v": 1
+				},
+				{
+					"t": 1.75,
+					"d": 0.25,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 2,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 4,
+					"midi": 69,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "left 1",
+			"notes": [
+				{
+					"t": 0,
+					"d": 0.5,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 0.5,
+					"d": 0.25,
+					"midi": 61,
+					"v": 1
+				},
+				{
+					"t": 0.75,
+					"d": 0.25,
+					"midi": 59,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 1,
+					"midi": 64,
+					"v": 1
+				},
+				{
+					"t": 2.5,
+					"d": 0.5,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 0.5,
+					"midi": 61,
+					"v": 1
+				},
+				{
+					"t": 3.5,
+					"d": 0.5,
+					"midi": 59,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 0.5,
+					"midi": 61,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "left 2",
+			"notes": [
+				{
+					"t": 0,
+					"d": 0.5,
+					"midi": 52,
+					"v": 1
+				},
+				{
+					"t": 0.5,
+					"d": 0.5,
+					"midi": 56,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 2,
+					"midi": 57,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 1,
+					"midi": 56,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 0.5,
+					"midi": 57,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "Part 2",
+			"notes": [
+				{
+					"t": 0,
+					"d": 0.5,
+					"midi": 44,
+					"v": 1
+				},
+				{
+					"t": 0.5,
+					"d": 0.5,
+					"midi": 40,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 0.5,
+					"midi": 38,
+					"v": 1
+				},
+				{
+					"t": 1.5,
+					"d": 0.5,
+					"midi": 37,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 0.5,
+					"midi": 38,
+					"v": 1
+				},
+				{
+					"t": 2.5,
+					"d": 0.5,
+					"midi": 35,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 0.5,
+					"midi": 40,
+					"v": 1
+				},
+				{
+					"t": 3.5,
+					"d": 0.5,
+					"midi": 28,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 4,
+					"midi": 33,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV634/bwv634/bwv634.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1172",
+		"license": "Creative Commons Attribution-ShareAlike 3.0",
+		"editor": "Urs Metzger"
+	},
+	"score": 1.681
+}

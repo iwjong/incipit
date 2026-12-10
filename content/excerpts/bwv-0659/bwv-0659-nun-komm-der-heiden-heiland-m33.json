@@ -1,0 +1,107 @@
+{
+	"id": "bwv-0659-nun-komm-der-heiden-heiland-m33",
+	"workId": "bwv-0659",
+	"movement": "Nun komm, der Heiden Heiland",
+	"measures": [
+		33,
+		34
+	],
+	"role": "section-start",
+	"difficulty": 3,
+	"tempoBpm": 28,
+	"timeSig": [
+		4,
+		4
+	],
+	"keyAtStart": "G minor",
+	"durationSec": 11.13,
+	"instrument": "organ",
+	"voices": [
+		{
+			"name": "Part 0 2",
+			"notes": [
+				{
+					"t": 0,
+					"d": 0.25,
+					"midi": 69,
+					"v": 1
+				},
+				{
+					"t": 0.25,
+					"d": 4,
+					"midi": 67,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "Part 1 2",
+			"notes": [
+				{
+					"t": 0,
+					"d": 0.25,
+					"midi": 93,
+					"v": 1
+				},
+				{
+					"t": 0.25,
+					"d": 4,
+					"midi": 91,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "Part 2 1",
+			"notes": [
+				{
+					"t": 0,
+					"d": 0.5,
+					"midi": 60,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "Part 2 4",
+			"notes": [
+				{
+					"t": 0.25,
+					"d": 1.75,
+					"midi": 55,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "Part 3",
+			"notes": [
+				{
+					"t": 0.25,
+					"d": 4,
+					"midi": 43,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "Part 4",
+			"notes": [
+				{
+					"t": 0.25,
+					"d": 4,
+					"midi": 31,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV659/bwv659/bwv659.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1189",
+		"license": "Creative Commons Attribution-ShareAlike 3.0",
+		"editor": "Urs Metzger"
+	},
+	"score": 2.7
+}

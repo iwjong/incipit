@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:mp="http://www.mutopiaproject.org/piece-data/0.1/">
+
+<rdf:Description rdf:about=".">
+    <mp:title>Fuge Es-Dur BWV 998</mp:title>
+    <mp:composer>BachJS</mp:composer>
+    <mp:opus>BWV 998</mp:opus>
+    <mp:lyricist/>
+    <mp:for>Clavier</mp:for>
+    <mp:date/>
+    <mp:style>Baroque</mp:style>
+    <mp:metre>4/4</mp:metre>
+    <mp:arranger/>
+    <mp:source>Bach-Gesellschaft Edition 1853 Band 3</mp:source>
+    <mp:licence>Creative Commons Attribution-ShareAlike 3.0</mp:licence>
+
+    <mp:lyFile>bwv0998-2.ly</mp:lyFile>
+    <mp:midFile>bwv0998-2.mid</mp:midFile>
+    <mp:psFileA4>bwv0998-2-a4.ps.gz</mp:psFileA4>
+    <mp:pdfFileA4>bwv0998-2-a4.pdf</mp:pdfFileA4>
+    <mp:psFileLet>bwv0998-2-let.ps.gz</mp:psFileLet>
+    <mp:pdfFileLet>bwv0998-2-let.pdf</mp:pdfFileLet>
+    <mp:pngFile>bwv0998-2-preview.png</mp:pngFile>
+    <mp:pngHeight>95</mp:pngHeight>
+    <mp:pngWidth>515</mp:pngWidth>
+
+    <mp:id>Mutopia-2009/02/10-1627</mp:id>
+    <mp:maintainer>Hajo Dezelski</mp:maintainer>
+    <mp:maintainerEmail>dl1sdz (at) gmail.com</mp:maintainerEmail>
+    <mp:maintainerWeb>www.roxele.de</mp:maintainerWeb>
+    <mp:moreInfo/>
+    <mp:lilypondVersion>2.12.2</mp:lilypondVersion>
+</rdf:Description>
+
+</rdf:RDF>

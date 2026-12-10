@@ -30,7 +30,7 @@
 	})}
 >
 	{#each segments as s (s.label)}
-		<span class="segment" title={s.label}>
+		<span class="segment" title={s.label} style:--n={s.levels.length}>
 			{#each s.levels as level, i (i)}<i class="mark-{level}"></i>{/each}
 		</span>
 	{/each}
@@ -40,25 +40,30 @@
 </p>
 
 <style>
-	/* One tick per work, grouped by catalog section. A tick grows as the work is learned. */
+	/* One tick per work, grouped by catalog section. A tick grows as the work is learned. The
+	   ticks share the width, so the strip fits the screen however many works there are. */
 	.strip {
 		display: flex;
-		gap: var(--space-2);
+		gap: 3px;
 		height: 24px;
 		padding-bottom: var(--space-1);
 		border-bottom: 1px solid var(--line);
+		overflow: hidden;
 	}
 
 	.segment {
 		display: flex;
-		flex: 1;
+		flex: var(--n) 1 0;
 		align-items: flex-end;
 		justify-content: flex-start;
-		gap: 2px;
+		gap: 1px;
+		min-width: 3px;
 	}
 
 	i {
-		width: 4px;
+		flex: 1 1 0;
+		min-width: 1px;
+		max-width: 4px;
 		background: var(--text);
 	}
 

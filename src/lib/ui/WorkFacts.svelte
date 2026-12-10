@@ -25,6 +25,7 @@
 		</p>
 	{/each}
 	{#if work.attributionNote}<p class="small">{work.attributionNote}</p>{/if}
+	{#if work.editionNote}<p class="small">{work.editionNote}</p>{/if}
 
 	<dl class="facts">
 		{#if excerpt?.movement}

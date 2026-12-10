@@ -79,6 +79,11 @@ export const Work = z.strictObject({
 	listenFor: z.string(),
 	attributionNote: z.string().optional(),
 	/**
+	 * Says so when the edition the app plays is not the piece as written (a transposition, an
+	 * arrangement). Shown with the work. Such a work also needs the owner's `keyCheckWaiver`.
+	 */
+	editionNote: z.string().optional(),
+	/**
 	 * The owner's reason for shipping the work although the key check reads its opening as another
 	 * key. Only the owner grants this; the stated key must have a fact source. The report lists it.
 	 */

@@ -1,0 +1,46 @@
+{
+	"id": "bwv-0936",
+	"catalog": "BWV",
+	"number": "936",
+	"numberEdition": "BWV2a",
+	"title": "Little Prelude No. 4 in D major",
+	"collection": "Six Little Preludes",
+	"movements": ["Prelude"],
+	"key": "D major",
+	"scoring": "Keyboard",
+	"section": "Keyboard",
+	"whyItMatters": "The Six Little Preludes, BWV 933 to 938, are short keyboard pieces. Short preludes like these were printed for teaching from the nineteenth century on. In the twentieth century Ferruccio Busoni joined the six with the Twelve Little Preludes into a set of eighteen.",
+	"listenFor": "The parts start together.",
+	"factSources": [
+		{
+			"fields": ["title", "collection", "key"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 936",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements"],
+			"source": "Mutopia Project record Mutopia-2008/10/29-1576 (titles; only the movements the app has are listed)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1576"
+		},
+		{
+			"fields": ["scoring"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis: BWV 772-994 is the chapter Werke für Klavier (keyboard compositions)",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#History"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2008/10/29-1576): upbeat and the order of the voice entries, read from the ingested data on 2026-12-09",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1576"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Twelve Little Preludes\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Twelve_Little_Preludes"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"List of keyboard and lute compositions by Johann Sebastian Bach\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/List_of_keyboard_and_lute_compositions_by_Johann_Sebastian_Bach"
+		}
+	]
+}

@@ -1,0 +1,254 @@
+{
+	"id": "bwv-0799-sinfonia-13-m13",
+	"workId": "bwv-0799",
+	"movement": "Sinfonia 13",
+	"measures": [
+		13,
+		16
+	],
+	"role": "theme",
+	"difficulty": 2,
+	"tempoBpm": 55,
+	"timeSig": [
+		3,
+		8
+	],
+	"keyAtStart": "A minor",
+	"durationSec": 6.55,
+	"instrument": "harpsichord",
+	"voices": [
+		{
+			"name": "up 1",
+			"notes": [
+				{
+					"t": 0,
+					"d": 2.25,
+					"midi": 69,
+					"v": 1
+				},
+				{
+					"t": 2.25,
+					"d": 0.25,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 2.5,
+					"d": 0.25,
+					"midi": 72,
+					"v": 1
+				},
+				{
+					"t": 2.75,
+					"d": 0.25,
+					"midi": 74,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 0.25,
+					"midi": 76,
+					"v": 1
+				},
+				{
+					"t": 3.25,
+					"d": 0.25,
+					"midi": 77,
+					"v": 1
+				},
+				{
+					"t": 3.5,
+					"d": 0.25,
+					"midi": 76,
+					"v": 1
+				},
+				{
+					"t": 3.75,
+					"d": 0.25,
+					"midi": 74,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 0.25,
+					"midi": 72,
+					"v": 1
+				},
+				{
+					"t": 4.25,
+					"d": 0.25,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 4.5,
+					"d": 1.5,
+					"midi": 72,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "up 2",
+			"notes": [
+				{
+					"t": 0,
+					"d": 0.25,
+					"midi": 60,
+					"v": 1
+				},
+				{
+					"t": 0.25,
+					"d": 0.25,
+					"midi": 59,
+					"v": 1
+				},
+				{
+					"t": 0.5,
+					"d": 0.25,
+					"midi": 60,
+					"v": 1
+				},
+				{
+					"t": 0.75,
+					"d": 0.25,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 0.25,
+					"midi": 64,
+					"v": 1
+				},
+				{
+					"t": 1.25,
+					"d": 0.25,
+					"midi": 65,
+					"v": 1
+				},
+				{
+					"t": 1.5,
+					"d": 0.25,
+					"midi": 64,
+					"v": 1
+				},
+				{
+					"t": 1.75,
+					"d": 0.25,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 0.25,
+					"midi": 60,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "down 1",
+			"notes": [
+				{
+					"t": 2.25,
+					"d": 0.25,
+					"midi": 59,
+					"v": 1
+				},
+				{
+					"t": 2.5,
+					"d": 0.25,
+					"midi": 57,
+					"v": 1
+				},
+				{
+					"t": 2.75,
+					"d": 0.25,
+					"midi": 56,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 0.25,
+					"midi": 57,
+					"v": 1
+				},
+				{
+					"t": 3.25,
+					"d": 0.25,
+					"midi": 59,
+					"v": 1
+				},
+				{
+					"t": 3.5,
+					"d": 1,
+					"midi": 56,
+					"v": 1
+				},
+				{
+					"t": 4.5,
+					"d": 0.5,
+					"midi": 57,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "down 2",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 45,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 0.5,
+					"midi": 47,
+					"v": 1
+				},
+				{
+					"t": 1.5,
+					"d": 1,
+					"midi": 48,
+					"v": 1
+				},
+				{
+					"t": 2.5,
+					"d": 0.5,
+					"midi": 50,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 0.5,
+					"midi": 48,
+					"v": 1
+				},
+				{
+					"t": 3.5,
+					"d": 1,
+					"midi": 47,
+					"v": 1
+				},
+				{
+					"t": 4.5,
+					"d": 0.25,
+					"midi": 45,
+					"v": 1
+				}
+			]
+		}
+	],
+	"listenFor": "The opening theme returns in the lowest voice.",
+	"source": {
+		"file": "mutopia/BachJS/BWV799/bwv799/bwv799.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=206",
+		"license": "Public Domain",
+		"editor": "Olivier Vermersch"
+	},
+	"score": 0.419
+}

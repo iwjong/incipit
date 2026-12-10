@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:mp="http://www.mutopiaproject.org/piece-data/0.1/">
+
+<rdf:Description rdf:about=".">
+    <mp:title>Prelude in D Minor</mp:title>
+    <mp:composer>BachJS</mp:composer>
+    <mp:opus>BWV 999</mp:opus>
+    <mp:lyricist/>
+    <mp:for>Lute, Guitar</mp:for>
+    <mp:date/>
+    <mp:style>Baroque</mp:style>
+    <mp:metre/>
+    <mp:arranger/>
+    <mp:source>Unknown</mp:source>
+    <mp:licence>Public Domain</mp:licence>
+
+    <mp:lyFile>Bach_Prelude_BWV999.ly</mp:lyFile>
+    <mp:midFile>Bach_Prelude_BWV999.mid</mp:midFile>
+    <mp:psFileA4>Bach_Prelude_BWV999-a4.ps.gz</mp:psFileA4>
+    <mp:pdfFileA4>Bach_Prelude_BWV999-a4.pdf</mp:pdfFileA4>
+    <mp:psFileLet>Bach_Prelude_BWV999-let.ps.gz</mp:psFileLet>
+    <mp:pdfFileLet>Bach_Prelude_BWV999-let.pdf</mp:pdfFileLet>
+    <mp:pngFile>Bach_Prelude_BWV999-preview.png</mp:pngFile>
+    <mp:pngHeight>66</mp:pngHeight>
+    <mp:pngWidth>539</mp:pngWidth>
+
+    <mp:id>Mutopia-2013/01/22-60</mp:id>
+    <mp:maintainer>Jakob Bagterp</mp:maintainer>
+    <mp:maintainerEmail>jakob_bagterp@hotmail.com</mp:maintainerEmail>
+    <mp:maintainerWeb/>
+    <mp:moreInfo/>
+    <mp:lilypondVersion>2.16.1</mp:lilypondVersion>
+</rdf:Description>
+
+</rdf:RDF>

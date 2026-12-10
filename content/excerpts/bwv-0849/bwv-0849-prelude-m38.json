@@ -1,0 +1,221 @@
+{
+	"id": "bwv-0849-prelude-m38",
+	"workId": "bwv-0849",
+	"movement": "Prelude",
+	"measures": [
+		38,
+		39
+	],
+	"role": "climax",
+	"difficulty": 3,
+	"tempoBpm": 108,
+	"timeSig": [
+		3,
+		2
+	],
+	"keyAtStart": "C-sharp minor",
+	"durationSec": 6.67,
+	"instrument": "harpsichord",
+	"voices": [
+		{
+			"name": "one 2",
+			"notes": [
+				{
+					"t": 0,
+					"d": 4.5,
+					"midi": 73,
+					"v": 1
+				},
+				{
+					"t": 4.5,
+					"d": 0.5,
+					"midi": 75,
+					"v": 1
+				},
+				{
+					"t": 5,
+					"d": 1,
+					"midi": 72,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 2.5,
+					"midi": 73,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "one 3",
+			"notes": [
+				{
+					"t": 0.5,
+					"d": 0.5,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 0.5,
+					"midi": 69,
+					"v": 1
+				},
+				{
+					"t": 1.5,
+					"d": 0.5,
+					"midi": 68,
+					"v": 1
+				},
+				{
+					"t": 2.5,
+					"d": 0.5,
+					"midi": 69,
+					"v": 1
+				},
+				{
+					"t": 5.5,
+					"d": 1,
+					"midi": 66,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "one 4",
+			"notes": [
+				{
+					"t": 0,
+					"d": 0.5,
+					"midi": 65,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 0.5,
+					"midi": 66,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 1.5,
+					"midi": 64,
+					"v": 1
+				},
+				{
+					"t": 4.5,
+					"d": 0.5,
+					"midi": 66,
+					"v": 1
+				},
+				{
+					"t": 5,
+					"d": 1,
+					"midi": 63,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 2,
+					"midi": 61,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "two 1",
+			"notes": [
+				{
+					"t": 0.5,
+					"d": 0.5,
+					"midi": 63,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 0.5,
+					"midi": 61,
+					"v": 1
+				},
+				{
+					"t": 1.5,
+					"d": 0.5,
+					"midi": 59,
+					"v": 1
+				},
+				{
+					"t": 5.5,
+					"d": 1.5,
+					"midi": 56,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "two 2",
+			"notes": [
+				{
+					"t": 2,
+					"d": 0.5,
+					"midi": 57,
+					"v": 1
+				},
+				{
+					"t": 2.5,
+					"d": 0.5,
+					"midi": 54,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 0.5,
+					"midi": 56,
+					"v": 1
+				},
+				{
+					"t": 3.5,
+					"d": 0.5,
+					"midi": 51,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 0.5,
+					"midi": 52,
+					"v": 1
+				},
+				{
+					"t": 4.5,
+					"d": 0.5,
+					"midi": 49,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 6,
+					"midi": 49,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "two 3",
+			"notes": [
+				{
+					"t": 5,
+					"d": 1,
+					"midi": 44,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV849/bwv849a/bwv849a.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=562",
+		"license": "Public Domain",
+		"editor": "Davide Castellone"
+	},
+	"score": 0.775
+}

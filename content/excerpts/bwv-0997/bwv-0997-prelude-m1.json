@@ -1,0 +1,207 @@
+{
+	"id": "bwv-0997-prelude-m1",
+	"workId": "bwv-0997",
+	"movement": "Prelude",
+	"measures": [
+		1,
+		4
+	],
+	"role": "opening",
+	"difficulty": 1,
+	"tempoBpm": 60,
+	"timeSig": [
+		4,
+		4
+	],
+	"keyAtStart": "A minor",
+	"durationSec": 13,
+	"instrument": "harpsichord",
+	"voices": [
+		{
+			"name": "GuitarStaff 1",
+			"notes": [
+				{
+					"t": 0.5,
+					"d": 0.25,
+					"midi": 57,
+					"v": 0.71
+				},
+				{
+					"t": 0.75,
+					"d": 0.25,
+					"midi": 59,
+					"v": 0.71
+				},
+				{
+					"t": 1,
+					"d": 0.5,
+					"midi": 60,
+					"v": 0.71
+				},
+				{
+					"t": 1.5,
+					"d": 0.5,
+					"midi": 64,
+					"v": 0.71
+				},
+				{
+					"t": 2,
+					"d": 0.5,
+					"midi": 68,
+					"v": 0.71
+				},
+				{
+					"t": 2.5,
+					"d": 0.5,
+					"midi": 69,
+					"v": 0.71
+				},
+				{
+					"t": 3.5,
+					"d": 0.5,
+					"midi": 69,
+					"v": 0.71
+				},
+				{
+					"t": 4.5,
+					"d": 0.25,
+					"midi": 57,
+					"v": 0.71
+				},
+				{
+					"t": 4.75,
+					"d": 0.25,
+					"midi": 59,
+					"v": 0.71
+				},
+				{
+					"t": 5,
+					"d": 0.5,
+					"midi": 60,
+					"v": 0.71
+				},
+				{
+					"t": 5.5,
+					"d": 0.5,
+					"midi": 64,
+					"v": 0.71
+				},
+				{
+					"t": 6,
+					"d": 0.5,
+					"midi": 68,
+					"v": 0.71
+				},
+				{
+					"t": 6.5,
+					"d": 0.5,
+					"midi": 69,
+					"v": 0.71
+				},
+				{
+					"t": 7.5,
+					"d": 0.5,
+					"midi": 69,
+					"v": 0.71
+				},
+				{
+					"t": 8.5,
+					"d": 0.25,
+					"midi": 57,
+					"v": 0.71
+				},
+				{
+					"t": 8.75,
+					"d": 0.25,
+					"midi": 59,
+					"v": 0.71
+				},
+				{
+					"t": 9,
+					"d": 0.5,
+					"midi": 60,
+					"v": 0.71
+				},
+				{
+					"t": 9.5,
+					"d": 0.5,
+					"midi": 64,
+					"v": 0.71
+				},
+				{
+					"t": 10,
+					"d": 0.5,
+					"midi": 68,
+					"v": 0.71
+				},
+				{
+					"t": 10.5,
+					"d": 0.5,
+					"midi": 69,
+					"v": 0.71
+				},
+				{
+					"t": 11.5,
+					"d": 0.5,
+					"midi": 69,
+					"v": 0.71
+				}
+			]
+		},
+		{
+			"name": "GuitarStaff 3",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 45,
+					"v": 0.71
+				},
+				{
+					"t": 3,
+					"d": 1,
+					"midi": 55,
+					"v": 0.71
+				},
+				{
+					"t": 4,
+					"d": 1,
+					"midi": 53,
+					"v": 0.71
+				},
+				{
+					"t": 7,
+					"d": 1,
+					"midi": 52,
+					"v": 0.71
+				},
+				{
+					"t": 8,
+					"d": 1,
+					"midi": 50,
+					"v": 0.71
+				},
+				{
+					"t": 11,
+					"d": 1,
+					"midi": 48,
+					"v": 0.71
+				},
+				{
+					"t": 12,
+					"d": 1,
+					"midi": 50,
+					"v": 0.71
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV997/bwv997-01prelude/bwv997-01prelude.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=50",
+		"license": "Public Domain",
+		"editor": "David Megginson"
+	},
+	"score": 4.001
+}

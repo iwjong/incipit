@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rdf:RDF xmlns:mp="http://www.mutopiaproject.org/piece-data/0.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=".">
+    <mp:title>Das Wohltemperierte Clavier II, Praeludium I</mp:title>
+    <mp:composer>BachJS</mp:composer>
+    <mp:opus>BWV 870</mp:opus>
+    <mp:lyricist />
+    <mp:for>Harpsichord, Piano</mp:for>
+    <mp:date />
+    <mp:style>Baroque</mp:style>
+    <mp:metre />
+    <mp:arranger />
+    <mp:source>Bach-Gesellschaft, Leipzig: Breitkopf und Härtel, 1866</mp:source>
+    <mp:licence>Public Domain</mp:licence>
+    <mp:lyFile>wtk2prelude1.ly</mp:lyFile>
+    <mp:midFile>wtk2prelude1.mid</mp:midFile>
+    <mp:psFileA4>wtk2prelude1-a4.ps.gz</mp:psFileA4>
+    <mp:pdfFileA4>wtk2prelude1-a4.pdf</mp:pdfFileA4>
+    <mp:psFileLet>wtk2prelude1-let.ps.gz</mp:psFileLet>
+    <mp:pdfFileLet>wtk2prelude1-let.pdf</mp:pdfFileLet>
+    <mp:pngFile>wtk2prelude1-preview.svg</mp:pngFile>
+    <mp:pngHeight>0</mp:pngHeight>
+    <mp:pngWidth>0</mp:pngWidth>
+    <mp:id>Mutopia-2018/06/01-2223</mp:id>
+    <mp:maintainer>Urs Metzger</mp:maintainer>
+    <mp:maintainerEmail>urs@ursmetzger.de</mp:maintainerEmail>
+    <mp:maintainerWeb />
+    <mp:moreInfo />
+    <mp:lilypondVersion>2.18.2</mp:lilypondVersion>
+  </rdf:Description>
+</rdf:RDF>

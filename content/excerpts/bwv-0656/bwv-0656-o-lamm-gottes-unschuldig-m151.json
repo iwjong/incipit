@@ -1,0 +1,92 @@
+{
+	"id": "bwv-0656-o-lamm-gottes-unschuldig-m151",
+	"workId": "bwv-0656",
+	"movement": "O Lamm Gottes, unschuldig",
+	"measures": [
+		151,
+		152
+	],
+	"role": "section-start",
+	"difficulty": 3,
+	"tempoBpm": 140,
+	"timeSig": [
+		3,
+		2
+	],
+	"keyAtStart": "A major",
+	"durationSec": 6.05,
+	"instrument": "organ",
+	"voices": [
+		{
+			"name": "right 1",
+			"notes": [
+				{
+					"t": 0,
+					"d": 0.5,
+					"midi": 74,
+					"v": 1
+				},
+				{
+					"t": 0.5,
+					"d": 0.5,
+					"midi": 76,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 0.5,
+					"midi": 78,
+					"v": 1
+				},
+				{
+					"t": 1.5,
+					"d": 0.5,
+					"midi": 80,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 6,
+					"midi": 81,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "right 2",
+			"notes": [
+				{
+					"t": 0,
+					"d": 2,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 6,
+					"midi": 73,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "right 3",
+			"notes": [
+				{
+					"t": 2,
+					"d": 6,
+					"midi": 64,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV656/bwv656/bwv656.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1188",
+		"license": "Creative Commons Attribution-ShareAlike 3.0",
+		"editor": "Urs Metzger"
+	},
+	"score": 0.163
+}

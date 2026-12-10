@@ -1,0 +1,157 @@
+{
+	"id": "bwv-0661-nun-komm-der-heiden-heiland-m91",
+	"workId": "bwv-0661",
+	"movement": "Nun komm, der Heiden Heiland",
+	"measures": [
+		91,
+		92
+	],
+	"role": "section-start",
+	"difficulty": 3,
+	"tempoBpm": 140,
+	"timeSig": [
+		2,
+		2
+	],
+	"keyAtStart": "G minor",
+	"durationSec": 6.07,
+	"instrument": "organ",
+	"voices": [
+		{
+			"name": "right 1",
+			"notes": [
+				{
+					"t": 0,
+					"d": 0.5,
+					"midi": 75,
+					"v": 1
+				},
+				{
+					"t": 0.5,
+					"d": 0.5,
+					"midi": 69,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 0.5,
+					"midi": 70,
+					"v": 1
+				},
+				{
+					"t": 1.5,
+					"d": 0.5,
+					"midi": 70,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 0.5,
+					"midi": 72,
+					"v": 1
+				},
+				{
+					"t": 2.5,
+					"d": 0.5,
+					"midi": 81,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 0.5,
+					"midi": 69,
+					"v": 1
+				},
+				{
+					"t": 3.5,
+					"d": 0.5,
+					"midi": 72,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 4,
+					"midi": 71,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "right 2",
+			"notes": [
+				{
+					"t": 0.5,
+					"d": 0.5,
+					"midi": 78,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 0.5,
+					"midi": 79,
+					"v": 1
+				},
+				{
+					"t": 1.5,
+					"d": 0.5,
+					"midi": 67,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 2,
+					"midi": 66,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 4,
+					"midi": 67,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "left 1",
+			"notes": [
+				{
+					"t": 1,
+					"d": 1,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 2,
+					"midi": 63,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 4,
+					"midi": 62,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "left 2",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 60,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV661/bwv661/bwv661.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1191",
+		"license": "Creative Commons Attribution-ShareAlike 3.0",
+		"editor": "Urs Metzger"
+	},
+	"score": 1.944
+}

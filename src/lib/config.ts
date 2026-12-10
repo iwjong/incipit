@@ -107,7 +107,10 @@ export const INSTRUMENT_RANGES = {
 	// The lowest pedal and manual key is C2 (MIDI 36). Editions that add a 16-foot pedal stop
 	// write that line an octave lower, down to C1 (MIDI 24): it plays from the lowest samples,
 	// shifted down (owner's decision, 2026-12-09; see the exception in instruments.spec.ts).
-	organ: [24, 96],
+	// At the top, editions that add 4-foot or 2-foot stops write above C7, up to C8 (MIDI 108):
+	// those notes play from the highest samples, shifted up (owner's decision, 2026-12-10; same
+	// exception in instruments.spec.ts).
+	organ: [24, 108],
 	piano: [21, 108],
 	violin: [55, 102],
 	cello: [36, 83],

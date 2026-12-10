@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:mp="http://www.mutopiaproject.org/piece-data/0.1/">
+
+<rdf:Description rdf:about=".">
+    <mp:title>Fugue in C major</mp:title>
+    <mp:composer>BachJS</mp:composer>
+    <mp:opus>BWV 952</mp:opus>
+    <mp:lyricist/>
+    <mp:for>Harpsichord, Piano, Clavichord</mp:for>
+    <mp:date/>
+    <mp:style>Baroque</mp:style>
+    <mp:metre/>
+    <mp:arranger/>
+    <mp:source>Unknown</mp:source>
+    <mp:licence>Public Domain</mp:licence>
+
+    <mp:lyFile>fugue-c-major.ly</mp:lyFile>
+    <mp:midFile>fugue-c-major.mid</mp:midFile>
+    <mp:psFileA4>fugue-c-major-a4.ps.gz</mp:psFileA4>
+    <mp:pdfFileA4>fugue-c-major-a4.pdf</mp:pdfFileA4>
+    <mp:psFileLet>fugue-c-major-let.ps.gz</mp:psFileLet>
+    <mp:pdfFileLet>fugue-c-major-let.pdf</mp:pdfFileLet>
+    <mp:pngFile>fugue-c-major-preview.png</mp:pngFile>
+    <mp:pngHeight>81</mp:pngHeight>
+    <mp:pngWidth>503</mp:pngWidth>
+
+    <mp:id>Mutopia-2013/03/03-254</mp:id>
+    <mp:maintainer>Jacob Lee</mp:maintainer>
+    <mp:maintainerEmail>alphac@flashmail.com</mp:maintainerEmail>
+    <mp:maintainerWeb/>
+    <mp:moreInfo/>
+    <mp:lilypondVersion>2.16.1</mp:lilypondVersion>
+</rdf:Description>
+
+</rdf:RDF>

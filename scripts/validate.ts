@@ -395,7 +395,11 @@ export function selectionSection(sel: SelectionReport): string[] {
 		'5. The selection kept candidates that overlap the opening, and end-of-movement candidates',
 		'   too short to cut to 6-20 s. The validator then excluded the whole work (seven of the',
 		'   works added on 2026-12-09). Selection now drops both kinds first. No check and no',
-		'   threshold changed; the excerpts of works that passed before are the same.'
+		'   threshold changed; the excerpts of works that passed before are the same.',
+		'6. Short pieces (chorale preludes, little preludes) had one structural candidate, the',
+		'   opening, and failed the two-excerpt minimum. When a work is below the minimum, selection',
+		'   now fills up from plain bar lines (role "other"), under the same length and overlap',
+		'   rules. Works that already had enough excerpts are not touched.'
 	];
 	for (const work of sel.works) {
 		lines.push('', `### ${work.workId} (${work.candidates} candidates)`, '');

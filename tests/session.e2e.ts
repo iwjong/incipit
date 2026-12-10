@@ -96,7 +96,7 @@ test('a session plays each card on arrival and moves on by swipe', async ({ page
 	// Today now reads progress from IndexedDB.
 	const streak = page.locator('dt', { hasText: 'Streak' }).locator('+ dd');
 	await expect(streak).toHaveText('1');
-	await expect(page.getByText('28 new works waiting')).toBeVisible();
+	await expect(page.getByText('187 new works waiting')).toBeVisible();
 });
 
 test('a swipe that starts on a play button still brings the next card', async ({ page }) => {

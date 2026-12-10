@@ -1,0 +1,41 @@
+{
+	"id": "bwv-0645",
+	"catalog": "BWV",
+	"number": "645",
+	"numberEdition": "BWV2a",
+	"title": "Wachet auf, ruft uns die Stimme",
+	"collection": "Schübler Chorales",
+	"movements": ["Wachet auf, ruft uns die Stimme"],
+	"key": "",
+	"scoring": "Organ",
+	"section": "Organ",
+	"whyItMatters": "The Schübler Chorales are six chorale preludes for an organ with two manuals and pedal. Johann Georg Schübler published them in 1747 or 1748, and the set is named after him. At least five of the six are transcriptions of movements from Bach's church cantatas.",
+	"listenFor": "The piece starts on an upbeat. The parts start together.",
+	"factSources": [
+		{
+			"fields": ["title", "collection"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 645",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements"],
+			"source": "Mutopia Project record Mutopia-2006/06/29-601 (titles; only the movements the app has are listed)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=601"
+		},
+		{
+			"fields": ["scoring"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis: BWV 525-771 is the chapter Werke für Orgel (works for organ)",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#History"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Schübler Chorales\", read on 2026-12-09",
+			"url": "https://en.wikipedia.org/wiki/Sch%C3%BCbler_Chorales"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2006/06/29-601): upbeat and the order of the voice entries, read from the ingested data on 2026-12-09",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=601"
+		}
+	]
+}

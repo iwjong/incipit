@@ -13,6 +13,234 @@ from this machine and from a separate fetch. Every item below should be checked 
 - `bwv-0772` **year**: no date in the Mutopia record or the BWV list.
 - `bwv-0846` **year**: no date in the Mutopia record or the BWV list.
 - `bwv-1007` **year**: no date in the Mutopia record or the BWV list.
+- `bwv-0999` **year**: not checked; the Mutopia record has no date with a second source.
+- `bwv-0814` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0817` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0826` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0827` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0828` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0829` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0830` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0895` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0528` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0529` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0536` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0542` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0544` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0776` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0777` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0778` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0779` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0780` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0781` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0782` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0783` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0784` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0785` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0786` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0788` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0789` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0790` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0791` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0792` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0793` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0794` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0795` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0796` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0797` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0798` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0799` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0800` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0801` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0802` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0803` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0804` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0805` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0806` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0807` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0849` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0850` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0851` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0853` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0854` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0855` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0856` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0857` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0860` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0861` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0862` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0865` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0869` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0870` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0871` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0875` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0878` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0910` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0924` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0926` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0928` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0933` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0934` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0935` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0936` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0937` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0938` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0939` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0940` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0941` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0942` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0943` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0944` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0952` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0994` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0996` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0997` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0998` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0533` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0549` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0568` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0599` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0600` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0601` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0602` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0603` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0604` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0605` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0606` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0607` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0608` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0609` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0610` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0611` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0612` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0613` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0614` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0615` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0616` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0617` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0618` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0619` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0620` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0621` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0622` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0623` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0624` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0625` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0626` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0627` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0628` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0629` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0630` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0632` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0633` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0634` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0635` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0636` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0637` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0638` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0639` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0640` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0641` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0642` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0643` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0644` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0645` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0646` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0647` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0648` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0649` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0650` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0651` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0652` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0653` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0654` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0655` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0656` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0657` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0658` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0659` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0660` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0661` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0662` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0663` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0664` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0665` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0666` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0667` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0668` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-anh-0113` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-anh-0115` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-anh-0116` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-anh-0126` **year**: not checked; the Mutopia date field, where there is one, has no second source.
+- `bwv-0599` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0600` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0601` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0602` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0603` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0604` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0605` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0606` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0607` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0608` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0609` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0610` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0611` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0612` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0613` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0614` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0615` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0616` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0617` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0618` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0619` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0620` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0621` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0622` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0623` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0624` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0625` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0626` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0627` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0628` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0629` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0630` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0632` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0633` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0634` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0635` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0636` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0637` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0638` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0639` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0640` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0641` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0642` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0643` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0644` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0645` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0646` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0647` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0648` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0649` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0650` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0651` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0652` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0653` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0654` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0655` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0656` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0657` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0658` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0659` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0660` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0661` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0662` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0663` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0664` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0665` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0666` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0667` **key**: the BWV list entry for this chorale prelude gives no key.
+- `bwv-0668` **key**: the BWV list entry for this chorale prelude gives no key.
 - `bwv-0582` **year**: no date in the Mutopia record or the BWV list.
 - `bwv-0773` **year**: no date in the Mutopia record or the BWV list.
 - `bwv-0774` **year**: no date in the Mutopia record or the BWV list.
@@ -64,6 +292,9 @@ from this machine and from a separate fetch. Every item below should be checked 
 
 ## Works without a usable source
 
+- **BWV 997** and **BWV 999**: the app plays guitar transpositions (A minor and D minor), by the
+  owner's decision of 2026-12-10, and says so on the work page. Editions in the original key of
+  C minor would replace them.
 - **BWV 147** (Herz und Mund und Tat und Leben): not in the Mutopia Project. ChoralWiki's
   edition of movement 10 is CC BY-NC-ND (not allowed). IMSLP editions need a per-file license
   check. Skipped.

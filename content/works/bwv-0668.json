@@ -1,0 +1,41 @@
+{
+	"id": "bwv-0668",
+	"catalog": "BWV",
+	"number": "668",
+	"numberEdition": "BWV2a",
+	"title": "Vor deinen Thron tret' ich",
+	"collection": "Great Eighteen Chorale Preludes",
+	"movements": ["Vor deinen Thron tret' ich"],
+	"key": "",
+	"scoring": "Organ",
+	"section": "Organ",
+	"whyItMatters": "The Great Eighteen are large chorale preludes for organ. Bach prepared the set in Leipzig in his last ten years from works he had written earlier in Weimar, where he was court organist.",
+	"listenFor": "The piece starts with one voice alone; a second voice enters in bar 2.",
+	"factSources": [
+		{
+			"fields": ["title", "collection"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 668",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements"],
+			"source": "Mutopia Project record Mutopia-2006/03/29-712 (titles; only the movements the app has are listed)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=712"
+		},
+		{
+			"fields": ["scoring"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis: BWV 525-771 is the chapter Werke für Orgel (works for organ)",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#History"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Great Eighteen Chorale Preludes\", read on 2026-12-09",
+			"url": "https://en.wikipedia.org/wiki/Great_Eighteen_Chorale_Preludes"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2006/03/29-712): upbeat and the order of the voice entries, read from the ingested data on 2026-12-09",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=712"
+		}
+	]
+}

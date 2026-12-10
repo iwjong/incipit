@@ -20,17 +20,17 @@ test('the BWV tab lists every catalog section; a work opens from the Library', a
 test('the Library searches and filters by section and key', async ({ page }) => {
 	await page.goto('library');
 	const rows = page.locator('.works li');
-	await expect(rows).toHaveCount(31);
+	await expect(rows).toHaveCount(190);
 	await page.getByRole('searchbox').fill('bwv 1007');
 	await expect(rows).toHaveCount(1);
 	await expect(rows.first()).toContainText('Cello Suite No. 1');
 	await page.getByRole('searchbox').fill('');
 	await page.getByLabel('Section').selectOption('Keyboard');
-	await expect(rows).toHaveCount(13);
+	await expect(rows).toHaveCount(87);
 	await page.getByLabel('Key', { exact: true }).selectOption('G major');
-	await expect(rows).toHaveCount(2);
+	await expect(rows).toHaveCount(7);
 	await expect(rows.last()).toContainText('988');
-	await page.getByLabel('Key', { exact: true }).selectOption('E major');
+	await page.getByLabel('Section').selectOption('Lute');
 	await expect(page.getByText('No works match.')).toBeVisible();
 });
 
