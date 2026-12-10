@@ -108,12 +108,23 @@
 	--z-toast: 30;
 }
 
-/* Dark: ink and paper swap. Lines and fills follow, red and white stay. */
+/* Dark: ink and paper swap. Lines and fills follow, red and white stay. The system setting
+   decides until the user picks a theme in the app (data-theme on <html>). */
 @media (prefers-color-scheme: dark) {
-	:root {
+	:root:not([data-theme='light']) {
 		--bg: #0a0a0a;
 		--text: #f0500a;
 	}
+}
+
+:root[data-theme='dark'] {
+	color-scheme: dark;
+	--bg: #0a0a0a;
+	--text: #f0500a;
+}
+
+:root[data-theme='light'] {
+	color-scheme: light;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -279,9 +290,12 @@ strong {
 	margin-left: -10px;
 }
 
+.page-head > h1 {
+	margin-right: auto;
+}
+
 .page-head > .btn-icon:last-child:not(:first-child) {
 	margin-right: -10px;
-	margin-left: auto;
 }
 
 /* A section opens with a rule and a heading. */

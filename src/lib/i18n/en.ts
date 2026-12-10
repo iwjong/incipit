@@ -11,6 +11,9 @@ export const en = {
 	'nav.library': 'Library',
 	'nav.settings': 'Settings',
 
+	'theme.toLight': 'Switch to light mode',
+	'theme.toDark': 'Switch to dark mode',
+
 	'today.title': 'Today',
 	'today.start': 'Start session · {count} cards',
 	'today.dueLabel': 'Due for review',
