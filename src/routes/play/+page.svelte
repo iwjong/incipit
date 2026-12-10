@@ -6,14 +6,13 @@
 	import { APP_NAME, SWIPE_THRESHOLD_PX } from '#lib/config.ts';
 	import { loadExcerpt } from '#lib/content/loader.ts';
 	import type { Excerpt, InstrumentId } from '#lib/content/types.ts';
-	import { openingOf, sections, sessionWorks, workById } from '#lib/content/works.ts';
+	import { openingOf, sessionWorks, workById } from '#lib/content/works.ts';
 	import { t } from '#lib/i18n/index.ts';
 	import {
 		buildSession,
-		workByNumber,
 		type AnswerResult,
 		type Card as SessionCard,
-		type Chosen
+		type Heard
 	} from '#lib/srs/session.ts';
 	import { currentStreak, loadProgress, recordAnswer, recordSession } from '#lib/store/progress.ts';
 	import { loadSettings } from '#lib/store/settings.ts';
@@ -23,7 +22,8 @@
 
 	/*
 	 * The session as a deck of flash cards: each card plays its excerpt the moment it arrives
-	 * (no play button, no voice controls), the user names the work, the card turns over, and a
+	 * (no play button, no voice controls), the user answers one question with one tap, the card
+	 * turns over, and a
 	 * swipe brings the next card, which starts playing at once. Browsers allow sound only after a
 	 * tap; the swipe or "Next" tap that brings a card is that tap. The very first card needs one
 	 * only when the page was opened directly, without the tap on "Start session".
@@ -38,31 +38,20 @@
 	let audioError = $state(false);
 	let correct = $state(0);
 	let streakDays = $state(0);
+	let hearing = $state<Heard | null>(null);
 
 	const card = $derived(cards[index]);
 	const work = $derived(card ? workById.get(card.workId) : undefined);
-	const sessionWork = $derived(sessionWorks.find((w) => w.id === card?.workId));
 	const opening = $derived(
 		card && card.excerpt.difficulty !== 1 ? openingOf(card.workId) : undefined
 	);
 	const last = $derived(index === cards.length - 1);
 
-	/** What the user picked, for the card back: the wrong work, or the work a wrong number names. */
-	const chosen = $derived.by((): Chosen | null => {
-		if (!result) return null;
-		if (result.grade === 'wrong') {
-			const w = workById.get(result.chosenWorkId);
-			return w ? { number: `BWV ${w.number}`, title: w.title, key: w.key } : null;
-		}
-		if (result.grade !== 'work' || result.chosenNumber === null) return null;
-		const match = workByNumber(sessionWorks, result.chosenNumber);
-		if (match) return { number: `BWV ${match.number}`, title: match.title };
-		// A typed answer may be no number at all: show it as typed.
-		return {
-			number: result.typed ? result.chosenNumber : `BWV ${result.chosenNumber}`,
-			title: ''
-		};
-	});
+	/** The work the user chose, when it was the wrong one, and its opening to play back. */
+	const chosen = $derived(
+		result?.grade === 'wrong' ? (workById.get(result.chosenWorkId) ?? null) : null
+	);
+	const chosenOpening = $derived(chosen ? openingOf(chosen.id) : undefined);
 
 	const reduceMotion =
 		typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -96,6 +85,7 @@
 		untrack(() => engine.stop());
 		index = i;
 		result = null;
+		hearing = null;
 		excerpt = null;
 		loadError = false;
 		try {
@@ -112,7 +102,7 @@
 	onMount(() => {
 		void (async () => {
 			const [settings, progress] = await Promise.all([loadSettings(), loadProgress()]);
-			cards = buildSession(sessionWorks, sections, progress, settings, Date.now());
+			cards = buildSession(sessionWorks, progress, settings, Date.now());
 			if (!cards.length) {
 				status = 'empty';
 				return;
@@ -138,7 +128,7 @@
 			await recordAnswer(card.workId, card.excerpt.id, {
 				grade: r.grade,
 				difficulty: card.excerpt.difficulty,
-				typed: r.typed && r.grade === 'full'
+				typed: false
 			});
 		} catch (error) {
 			console.error(error);
@@ -162,10 +152,18 @@
 		else void show(index + 1, true);
 	}
 
-	async function hearOpening() {
-		if (!opening) return;
+	/** Play from the back of the card; a second tap on the same button stops it. */
+	async function hear(what: Heard) {
+		if (hearing === what && engine.state !== 'idle') {
+			hearing = null;
+			untrack(() => engine.stop());
+			return;
+		}
+		const id = what === 'answer' ? card.excerpt.id : what === 'chosen' ? chosenOpening : opening;
+		if (!id) return;
+		hearing = what;
 		try {
-			await play(await loadExcerpt(opening));
+			await play(await loadExcerpt(id));
 		} catch {
 			audioError = true;
 		}
@@ -243,7 +241,7 @@
 			{/if}
 			<a class="btn-primary done" href={resolve('/')}>{t('summary.done')}</a>
 		</section>
-	{:else if card && work && sessionWork}
+	{:else if card && work}
 		<h1 class="visually-hidden">{t('play.title')}</h1>
 		{#key index}
 			<div
@@ -258,7 +256,15 @@
 				onpointercancel={cancel}
 				in:fly={{ x: reduceMotion ? 0 : 48, duration: reduceMotion ? 0 : 260 }}
 			>
-				<Card {work} {excerpt} {result} {chosen} onopening={opening ? hearOpening : undefined} />
+				<Card
+					{work}
+					{excerpt}
+					{result}
+					{chosen}
+					canHear={{ chosen: !!chosenOpening, answer: true, opening: !!opening }}
+					{hearing}
+					onhear={hear}
+				/>
 			</div>
 		{/key}
 
@@ -282,7 +288,7 @@
 				<p class="small center">{t('play.swipeHint')}</p>
 			{:else}
 				{#key index}
-					<AnswerSheet {card} works={workById} {sessionWork} onanswer={answer} />
+					<AnswerSheet {card} works={workById} onanswer={answer} />
 				{/key}
 			{/if}
 		</div>

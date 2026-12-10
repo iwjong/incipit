@@ -5,18 +5,20 @@
 	interface Props {
 		playing: boolean;
 		loading?: boolean;
+		/** What the button plays, when the page has more than one. */
+		label?: string;
 		onclick: () => void;
 	}
-	let { playing, loading = false, onclick }: Props = $props();
+	let { playing, loading = false, label = t('play.play'), onclick }: Props = $props();
 
-	const label = $derived(loading ? t('play.loading') : playing ? t('play.stop') : t('play.play'));
+	const name = $derived(loading ? t('play.loading') : playing ? t('play.stop') : label);
 </script>
 
 <button
 	type="button"
 	class="btn-icon outlined play"
 	class:loading
-	aria-label={label}
+	aria-label={name}
 	aria-pressed={playing}
 	aria-busy={loading}
 	{onclick}

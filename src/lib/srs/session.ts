@@ -1,7 +1,7 @@
 /**
  * Builds a session (brief section 8): up to N cards mixing due reviews and new works (at most M
  * new), one card per work. Each card carries its excerpt, chosen by the user's level on the work,
- * and the answer options. Pure: pass `now` and `random` so tests are deterministic.
+ * and one question with its options. Pure: pass `now` and `random` so tests are deterministic.
  */
 import { SRS } from '../config.ts';
 import {
@@ -48,40 +48,28 @@ export interface WorkProgress {
 	best: 0 | Difficulty;
 }
 
+/** What a card asks: the name of the work, or its catalog number. */
+export type QuestionKind = 'work' | 'number';
+
 export interface Card {
 	workId: string;
 	excerpt: SessionExcerpt;
 	level: Level;
-	/** Four work ids, shuffled, one of them right. */
-	workOptions: string[];
-	/** Four catalog numbers, shuffled, one of them right. */
-	numberOptions: string[];
-	/** Movement step for deep excerpts of multi-movement works; null when not asked. */
-	movementOptions: string[] | null;
+	/** One question per card, answered with one tap. */
+	kind: QuestionKind;
+	/** Work ids, shuffled, one of them right. Shown as titles or as numbers, by `kind`. */
+	options: string[];
 }
 
 /** What the user answered on one card. */
 export interface AnswerResult {
 	grade: Grade;
-	/** The number was typed, not chosen. */
-	typed: boolean;
+	kind: QuestionKind;
 	chosenWorkId: string;
-	/** The number the user chose or typed, as entered; null when the number step was not reached. */
-	chosenNumber: string | null;
-	/** Null when the movement step was not asked. */
-	movementRight: boolean | null;
-	/** The movement the user chose; null when the movement step was not asked. */
-	chosenMovement: string | null;
 }
 
-/** What the user picked, shown beside the right answer when the two differ. */
-export interface Chosen {
-	/** As shown: "BWV 847", or the raw text the user typed when it is no catalog number. */
-	number: string;
-	/** Title of the work that number belongs to; empty when the app has no such work. */
-	title: string;
-	key?: string;
-}
+/** What can be played on the back of a card: the wrong choice, the excerpt heard, the opening. */
+export type Heard = 'chosen' | 'answer' | 'opening';
 
 export interface SessionSettings {
 	cardsPerSession: number;
@@ -97,36 +85,6 @@ export function shuffle<T>(items: readonly T[], random: Random): T[] {
 		[out[i], out[j]] = [out[j], out[i]];
 	}
 	return out;
-}
-
-/** Split "Anh. 114" into its series and number. */
-export function parseNumber(value: string): { series: string; n: number } | null {
-	const m = /^\s*(Anh\.)?\s*(\d+)/i.exec(value);
-	return m ? { series: m[1] ? 'Anh.' : '', n: Number(m[2]) } : null;
-}
-
-/** Normalise a typed catalog number: "BWV 846", "bwv846", "anh 114". */
-export function normalizeNumber(value: string): string {
-	return value
-		.toLowerCase()
-		.replace(/bwv/g, '')
-		.replace(/anh\.?/g, 'anh')
-		.replace(/\s+/g, '');
-}
-
-export function numberMatches(work: SessionWork, typed: string): boolean {
-	const answer = normalizeNumber(typed);
-	return (
-		answer !== '' && [work.number, ...work.altNumbers].some((n) => normalizeNumber(n) === answer)
-	);
-}
-
-/** The work a catalog number belongs to, if the app has it. For feedback on a wrong number. */
-export function workByNumber<W extends SessionWork>(
-	all: readonly W[],
-	value: string
-): W | undefined {
-	return all.find((w) => numberMatches(w, value));
 }
 
 /**
@@ -150,7 +108,7 @@ export function pickExcerpt(
 	return [...pool].sort((a, b) => (heard[a.id] ?? -1) - (heard[b.id] ?? -1))[0];
 }
 
-/** Three wrong works: same catalog section first, then the rest. */
+/** The wrong options: works of the same catalog section first, then the rest. */
 export function workDistractors(
 	work: SessionWork,
 	all: readonly SessionWork[],
@@ -169,78 +127,34 @@ export function workDistractors(
 }
 
 /**
- * Three wrong numbers: other works' numbers in the same section first, then numbers near the
- * right one inside the section's range. A distractor never equals a number that counts as right.
+ * A new or missed work is asked by name, a well-known one by number, and one being learned
+ * by either. Every option is a work of the app, so a wrong choice can be played back.
  */
-export function numberDistractors(
-	work: SessionWork,
-	all: readonly SessionWork[],
-	sections: readonly SectionRange[],
-	random: Random
-): string[] {
-	const right = new Set([work.number, ...work.altNumbers].map(normalizeNumber));
-	const picked: string[] = [];
-	const add = (n: string) => {
-		if (!right.has(normalizeNumber(n)) && !picked.includes(n)) picked.push(n);
-	};
-	for (const w of shuffle(
-		all.filter((w) => w.section === work.section && w.id !== work.id),
-		random
-	))
-		add(w.number);
-
-	const parsed = parseNumber(work.number);
-	if (parsed) {
-		const range = sections.find(
-			(s) => (s.series ?? '') === parsed.series && parsed.n >= s.from && parsed.n <= s.to
-		);
-		const from = range?.from ?? 1;
-		const to = range?.to ?? parsed.n + 20;
-		const near: number[] = [];
-		for (let d = 1; d <= 20; d++) near.push(parsed.n - d, parsed.n + d);
-		for (const n of shuffle(
-			near.filter((n) => n >= from && n <= to),
-			random
-		))
-			add(parsed.series ? `${parsed.series} ${n}` : String(n));
-	}
-	return picked.slice(0, SRS.options - 1);
+export function questionKind(level: Level, random: Random): QuestionKind {
+	if (level === 'known') return 'number';
+	if (level === 'learning') return random() < 0.5 ? 'work' : 'number';
+	return 'work';
 }
 
-export function movementOptions(
-	work: SessionWork,
-	excerpt: SessionExcerpt,
-	random: Random
-): string[] | null {
-	if (excerpt.difficulty < 2) return null;
-	const names = [...new Set([...work.movements, ...work.excerpts.map((e) => e.movement)])];
-	if (names.length < 2) return null;
-	const wrong = shuffle(
-		names.filter((n) => n !== excerpt.movement),
-		random
-	).slice(0, SRS.options - 1);
-	return shuffle([excerpt.movement, ...wrong], random);
+/** One tap answers the card: right on the number is the full grade, right on the name the work grade. */
+export function gradeOf(card: Card, chosenWorkId: string): Grade {
+	if (chosenWorkId !== card.workId) return 'wrong';
+	return card.kind === 'number' ? 'full' : 'work';
 }
 
 export function buildCard(
 	work: SessionWork,
 	all: readonly SessionWork[],
-	sections: readonly SectionRange[],
 	progress: WorkProgress | undefined,
 	random: Random
 ): Card {
 	const level = levelOf(progress?.card);
-	const excerpt = pickExcerpt(work.excerpts, level, progress?.heard);
 	return {
 		workId: work.id,
-		excerpt,
+		excerpt: pickExcerpt(work.excerpts, level, progress?.heard),
 		level,
-		workOptions: shuffle([work.id, ...workDistractors(work, all, random)], random),
-		numberOptions: shuffle(
-			[work.number, ...numberDistractors(work, all, sections, random)],
-			random
-		),
-		movementOptions: movementOptions(work, excerpt, random)
+		kind: questionKind(level, random),
+		options: shuffle([work.id, ...workDistractors(work, all, random)], random)
 	};
 }
 
@@ -286,12 +200,11 @@ export function chooseWorks(
 
 export function buildSession(
 	works: readonly SessionWork[],
-	sections: readonly SectionRange[],
 	progress: ReadonlyMap<string, WorkProgress>,
 	settings: SessionSettings,
 	now: number,
 	random: Random = Math.random
 ): Card[] {
 	const chosen = shuffle(chooseWorks(works, progress, settings, now, random), random);
-	return chosen.map((w) => buildCard(w, works, sections, progress.get(w.id), random));
+	return chosen.map((w) => buildCard(w, works, progress.get(w.id), random));
 }
