@@ -30,7 +30,7 @@ export const INSTRUMENTS: Record<InstrumentId, InstrumentDef> = {
 		samples: 'harpsichord',
 		label: 'instrument.harpsichord',
 		substitute: false,
-		volume: 3,
+		volume: 5,
 		attack: 0,
 		release: 0.4
 	},
@@ -38,7 +38,7 @@ export const INSTRUMENTS: Record<InstrumentId, InstrumentDef> = {
 		samples: 'organ',
 		label: 'instrument.organ',
 		substitute: false,
-		volume: 8,
+		volume: 14,
 		attack: 0.02,
 		release: 0.25
 	},
