@@ -72,7 +72,6 @@
 
 <style>
 	.roll {
-		margin: 0;
 		height: clamp(150px, 34vh, 240px);
 		padding: var(--space-3) 0;
 		border-block: 1px solid var(--line);
@@ -90,20 +89,17 @@
 		vector-effect: non-scaling-stroke;
 	}
 
+	/* Notes are ink. The note that sounds now is white: the only white on the screen. */
 	rect {
 		fill: var(--text);
-		opacity: 0.28;
-		transition:
-			fill var(--dur-fast) linear,
-			opacity var(--dur-fast) linear;
+		transition: fill var(--dur-fast) linear;
 	}
 
 	rect.lit {
-		fill: var(--accent);
-		opacity: 1;
+		fill: var(--signal);
 	}
 
 	.silent rect {
-		opacity: 0.08;
+		opacity: 0.2;
 	}
 </style>

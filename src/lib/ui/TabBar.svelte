@@ -42,7 +42,7 @@
 		z-index: var(--z-sticky);
 		padding-bottom: var(--safe-bottom);
 		background: var(--bg);
-		border-top: 1px solid var(--text);
+		border-top: 1px solid var(--line);
 	}
 
 	ul {
@@ -61,17 +61,14 @@
 		justify-content: center;
 		gap: 2px;
 		min-height: var(--tabbar-h);
-		color: var(--text-muted);
-		font-size: var(--text-xs);
-		line-height: var(--leading-tight);
+		font-size: var(--text-sm);
+		line-height: var(--leading-small);
 		text-decoration: none;
-		transition: color var(--dur-fast) var(--ease-out);
 	}
 
-	/* The current tab: ink, a filled icon and a heavier label. Not colour alone. */
+	/* The current tab: a filled icon and a bold label. */
 	a[aria-current='page'] {
-		color: var(--text);
-		font-weight: var(--weight-medium);
+		font-weight: var(--weight-bold);
 	}
 
 	a:focus-visible {

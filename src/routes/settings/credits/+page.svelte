@@ -49,11 +49,12 @@
 </svelte:head>
 
 <main class="page stack">
-	<a class="back-link" href={resolve('/settings')}>
-		<Icon name="arrow-left" size={20} />
-		{t('nav.settings')}
-	</a>
-	<h1 class="display">{t('credits.title')}</h1>
+	<header class="page-head">
+		<a class="btn-icon" href={resolve('/settings')} aria-label={t('nav.settings')}>
+			<Icon name="arrow-left" />
+		</a>
+		<h1>{t('credits.title')}</h1>
+	</header>
 
 	<section class="section" aria-labelledby="licenses-title">
 		<h2 id="licenses-title">{t('credits.licenses')}</h2>
@@ -67,21 +68,21 @@
 
 	<section class="section" aria-labelledby="scores-title">
 		<h2 id="scores-title">{t('credits.scores')}</h2>
-		<p class="muted small">{t('credits.scoresBody')}</p>
+		<p>{t('credits.scoresBody')}</p>
 		{#each workList as work (work.id)}
 			<div class="group">
 				<h3>BWV {work.number} · {work.title}</h3>
 				<ul class="list" role="list">
 					{#each creditsByWork.get(work.id) ?? [] as c (c.pieceId + c.movement)}
 						<li>
-							<strong>{c.movement}</strong>:
+							{c.movement}:
 							{t('library.sourceLine', {
 								origin: c.origin,
 								editor: c.editor || t('library.editorUnknown'),
 								license: c.license
 							})}
 							{#if c.edition}{t('library.edition', { edition: c.edition })}{/if}
-							<a href={c.page} rel="external noopener" target="_blank" class="link">
+							<a href={c.page} rel="external noopener" target="_blank">
 								{c.pieceId || c.page}
 							</a>
 						</li>
@@ -96,13 +97,13 @@
 		<ul class="list" role="list">
 			{#each instruments as { id, def, set } (id)}
 				<li>
-					<strong>{t(def.label)}</strong>:
+					{t(def.label)}:
 					{set.label}, {set.library}, {set.license}.
 					<a
 						href="{set.repository}/tree/{set.commit}"
 						rel="external noopener"
 						target="_blank"
-						class="link"
+						class=""
 					>
 						{t('credits.commit', { commit: set.commit.slice(0, 7) })}
 					</a>
@@ -116,7 +117,7 @@
 		<ul class="list" role="list">
 			{#each SOFTWARE as s (s.name)}
 				<li>
-					<a href={s.url} rel="external noopener" target="_blank" class="link">{s.name}</a>, {s.license}
+					<a href={s.url} rel="external noopener" target="_blank">{s.name}</a>, {s.license}
 				</li>
 			{/each}
 		</ul>
@@ -124,9 +125,8 @@
 </main>
 
 <style>
-	h3 {
-		font-size: var(--text-base);
-		letter-spacing: 0;
+	.section:first-of-type {
+		margin-top: var(--space-4);
 	}
 
 	.group {

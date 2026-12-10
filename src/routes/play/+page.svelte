@@ -228,15 +228,16 @@
 	</header>
 
 	{#if status === 'loading'}
-		<p class="muted center">{t('play.preparing')}</p>
+		<p class="center">{t('play.preparing')}</p>
 	{:else if status === 'empty'}
-		<p class="muted center">{t('play.empty')}</p>
+		<p class="center">{t('play.empty')}</p>
 	{:else if status === 'done'}
 		<section class="summary" aria-labelledby="summary-title">
-			<h1 id="summary-title" class="label">{t('summary.title')}</h1>
-			<p class="display num">{t('summary.score', { correct, total: cards.length })}</p>
+			<h1 id="summary-title">{t('summary.title')}</h1>
+			<p class="display" aria-hidden="true">{correct}/{cards.length}</p>
+			<p>{t('summary.score', { correct, total: cards.length })}</p>
 			{#if streakDays > 0}
-				<p class="muted">
+				<p>
 					{streakDays === 1 ? t('summary.streakOne') : t('summary.streak', { days: streakDays })}
 				</p>
 			{/if}
@@ -268,7 +269,7 @@
 			{#if audioError}
 				<p role="alert" class="small">
 					{t('audio.error')}
-					<button type="button" class="retry link" onclick={() => excerpt && play(excerpt)}>
+					<button type="button" class="retry" onclick={() => excerpt && play(excerpt)}>
 						{t('audio.retry')}
 					</button>
 				</p>
@@ -278,7 +279,7 @@
 					{last ? t('play.finish') : t('play.next')}
 					<Icon name="caret-right" size={20} />
 				</button>
-				<p class="muted small center">{t('play.swipeHint')}</p>
+				<p class="small center">{t('play.swipeHint')}</p>
 			{:else}
 				{#key index}
 					<AnswerSheet {card} works={workById} {sessionWork} onanswer={answer} />
@@ -288,9 +289,9 @@
 
 		{#if needsTap}
 			<button type="button" class="tap" onclick={startListening}>
-				<span class="tap-icon"><Icon name="play" size={28} /></span>
-				<span class="tap-title">{t('play.tapToStart')}</span>
-				<span class="muted small">{t('play.tapToStartHint')}</span>
+				<span class="tap-icon"><Icon name="play" size={32} /></span>
+				<span class="quiz">{t('play.tapToStart')}</span>
+				<span>{t('play.tapToStartHint')}</span>
 			</button>
 		{/if}
 	{/if}
@@ -300,13 +301,12 @@
 	.session {
 		display: flex;
 		flex-direction: column;
-		gap: var(--space-4);
+		gap: var(--space-3);
 		width: 100%;
 		max-width: var(--content-max);
 		height: 100dvh;
 		margin: 0 auto;
-		padding: calc(var(--safe-top) + var(--space-2)) var(--space-4)
-			calc(var(--safe-bottom) + var(--space-4));
+		padding: var(--safe-top) var(--space-4) calc(var(--safe-bottom) + var(--space-4));
 		overflow: hidden;
 	}
 
@@ -315,19 +315,20 @@
 		grid-template-columns: var(--tap) 1fr;
 		grid-template-rows: auto auto;
 		align-items: center;
-		column-gap: var(--space-2);
+		column-gap: var(--space-1);
+		min-height: var(--tap);
 	}
 
 	.close {
 		grid-row: 1 / 3;
-		margin-left: calc(var(--space-2) * -1);
+		margin-left: -10px;
 	}
 
 	.count {
-		margin: 0 0 var(--space-1);
+		margin-bottom: var(--space-1);
 	}
 
-	/* A hairline that fills with the accent as the session goes on. */
+	/* A hairline that turns to ink as the session goes on. */
 	.meter {
 		height: 2px;
 		background: var(--line);
@@ -337,7 +338,7 @@
 	.meter span {
 		display: block;
 		height: 100%;
-		background: var(--accent);
+		background: var(--text);
 		transition: width var(--dur-base) var(--ease-out);
 	}
 
@@ -359,11 +360,8 @@
 		gap: var(--space-2);
 	}
 
-	.lower .btn-primary {
-		width: 100%;
-	}
-
 	.center {
+		justify-self: center;
 		text-align: center;
 	}
 
@@ -372,7 +370,6 @@
 		padding: 0 var(--space-2);
 		border: 0;
 		background: none;
-		font-weight: var(--weight-medium);
 		text-decoration: underline;
 		cursor: pointer;
 	}
@@ -399,32 +396,25 @@
 		place-items: center;
 		width: 72px;
 		height: 72px;
-		margin-bottom: var(--space-3);
-		border-radius: var(--radius-pill);
-		background: var(--text);
-		color: var(--bg);
+		margin-bottom: var(--space-4);
+		border-radius: var(--radius);
+		background: var(--accent);
+		color: var(--on-accent);
 	}
 
-	.tap-title {
-		font-size: var(--text-2xl);
-		font-weight: var(--weight-medium);
-		line-height: var(--leading-tight);
-		letter-spacing: var(--tracking-heading);
-	}
-
+	/* The score is the result of the session: the largest thing on the screen. */
 	.summary {
 		display: grid;
 		align-content: center;
-		gap: var(--space-3);
+		gap: var(--space-2);
 		flex: 1;
 	}
 
 	.summary .display {
-		margin: 0;
-		text-wrap: balance;
+		margin: var(--space-4) 0 var(--space-2);
 	}
 
 	.done {
-		margin-top: var(--space-6);
+		margin-top: var(--space-8);
 	}
 </style>

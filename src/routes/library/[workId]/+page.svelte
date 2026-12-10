@@ -79,10 +79,11 @@
 </svelte:head>
 
 <main class="page stack">
-	<a class="back-link" href={resolve('/library')}>
-		<Icon name="arrow-left" size={20} />
-		{t('nav.library')}
-	</a>
+	<header class="page-head">
+		<a class="btn-icon" href={resolve('/library')} aria-label={t('nav.library')}>
+			<Icon name="arrow-left" />
+		</a>
+	</header>
 
 	<WorkFacts {work} titleTag="h1" />
 
@@ -117,7 +118,7 @@
 					</div>
 					{#if e}
 						<PianoRoll excerpt={e} modes={modes[e.id] ?? []} live={active === e.id} />
-						{#if e.listenFor}<p class="small">{e.listenFor}</p>{/if}
+						{#if e.listenFor}<p>{e.listenFor}</p>{/if}
 						{#if active === e.id && e.voices.length > 1}
 							<VoiceControls
 								count={e.voices.length}
@@ -136,14 +137,14 @@
 		<ul class="list" role="list">
 			{#each credits as c (c.pieceId + c.movement)}
 				<li>
-					<strong>{c.movement}</strong>:
+					{c.movement}:
 					{t('library.sourceLine', {
 						origin: c.origin,
 						editor: c.editor || t('library.editorUnknown'),
 						license: c.license
 					})}
 					{#if c.edition}{t('library.edition', { edition: c.edition })}{/if}
-					<a href={c.page} rel="external noopener" target="_blank" class="link">
+					<a href={c.page} rel="external noopener" target="_blank">
 						{c.pieceId || c.page}
 					</a>
 				</li>
@@ -153,8 +154,8 @@
 		<ul class="list" role="list">
 			{#each work.factSources as f, i (i)}
 				<li>
-					<span class="muted">{f.fields.join(', ')}:</span>
-					{#if f.url}<a href={f.url} rel="external noopener" target="_blank" class="link">
+					<span>{f.fields.join(', ')}:</span>
+					{#if f.url}<a href={f.url} rel="external noopener" target="_blank">
 							{f.source}
 						</a>{:else}{f.source}{/if}
 				</li>
@@ -175,11 +176,10 @@
 		display: grid;
 		gap: var(--space-3);
 		padding: var(--space-4) 0;
-		border-bottom: 1px solid var(--line);
 	}
 
 	.excerpt:first-child {
-		padding-top: var(--space-1);
+		padding-top: 0;
 	}
 
 	.excerpt-head {
@@ -187,14 +187,6 @@
 		align-items: center;
 		justify-content: space-between;
 		gap: var(--space-3);
-	}
-
-	.excerpt-head h3 {
-		font-size: var(--text-lg);
-	}
-
-	.excerpt-head p {
-		margin: var(--space-1) 0 0;
 	}
 
 	.excerpt :global(.roll) {

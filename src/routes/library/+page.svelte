@@ -8,7 +8,6 @@
 	import { mapLevel, type MapLevel } from '#lib/srs/levels.ts';
 	import type { WorkProgress } from '#lib/srs/session.ts';
 	import { loadProgress } from '#lib/store/progress.ts';
-	import Icon from '#lib/ui/Icon.svelte';
 
 	let progress = $state.raw<ReadonlyMap<string, WorkProgress>>(new Map());
 	let query = $state('');
@@ -56,29 +55,29 @@
 </svelte:head>
 
 <main class="page stack">
-	<h1 class="display">{t('library.title')}</h1>
+	<header class="page-head"><h1>{t('library.title')}</h1></header>
 
 	<div class="filters">
-		<label class="search">
-			<span class="visually-hidden">{t('library.search')}</span>
+		<div class="field-group">
+			<label class="label" for="search">{t('library.search')}</label>
 			<input
 				class="field"
+				id="search"
 				type="search"
 				bind:value={query}
-				placeholder={t('library.search')}
 				autocomplete="off"
 				enterkeyhint="search"
 			/>
-		</label>
+		</div>
 		<div class="selects">
-			<div class="group">
+			<div class="field-group">
 				<label class="label" for="section">{t('library.section')}</label>
 				<select class="field" id="section" bind:value={section}>
 					<option value="">{t('library.all')}</option>
 					{#each sectionOptions as label (label)}<option value={label}>{label}</option>{/each}
 				</select>
 			</div>
-			<div class="group">
+			<div class="field-group">
 				<label class="label" for="key">{t('library.key')}</label>
 				<select class="field" id="key" bind:value={key}>
 					<option value="">{t('library.all')}</option>
@@ -88,7 +87,7 @@
 		</div>
 	</div>
 
-	<p class="muted small count" role="status">{t('library.count', { count: shown.length })}</p>
+	<p class="small count" role="status">{t('library.count', { count: shown.length })}</p>
 
 	{#if shown.length}
 		<ul class="rows works" role="list">
@@ -96,15 +95,17 @@
 				{@const level = mapLevel(progress.get(w.id))}
 				<li>
 					<a class="row work" href={resolve('/library/[workId]', { workId: w.id })}>
-						<span class="num number">{w.number}</span>
+						<span class="quiz num">{w.number}</span>
 						<span class="text">
 							<span class="title">{w.title}</span>
 							<span class="label">
 								{[w.collection, w.key].filter(Boolean).join(' · ')}
 							</span>
 						</span>
-						<span class="level level-{level}">{t(LEVEL[level])}</span>
-						<Icon name="caret-right" size={16} />
+						<span class="level label">
+							<i class="swatch level-{level}" aria-hidden="true"></i>
+							{t(LEVEL[level])}
+						</span>
 					</a>
 				</li>
 			{/each}
@@ -118,7 +119,6 @@
 	.filters {
 		display: grid;
 		gap: var(--space-3);
-		margin-top: var(--space-2);
 	}
 
 	.selects {
@@ -127,32 +127,18 @@
 		gap: var(--space-3);
 	}
 
-	.group {
-		display: grid;
-		gap: var(--space-1);
-		min-width: 0;
-	}
-
 	.count {
-		margin: 0;
+		margin-top: var(--space-3);
 	}
 
-	.works {
-		border-top-color: var(--text);
-	}
-
+	/* One work per row: the number at quiz size, then its name, then how well it is known. */
 	.work {
 		display: grid;
-		grid-template-columns: 4.75rem 1fr auto auto;
+		grid-template-columns: minmax(4.75rem, auto) 1fr;
+		align-items: baseline;
+		gap: var(--space-1) var(--space-3);
 		min-height: 64px;
-		padding: var(--space-2) 0;
-	}
-
-	.number {
-		font-size: var(--text-xl);
-		font-weight: var(--weight-medium);
-		letter-spacing: var(--tracking-heading);
-		line-height: 1;
+		padding: var(--space-3) 0;
 	}
 
 	.text {
@@ -162,21 +148,21 @@
 	}
 
 	.title {
-		font-weight: var(--weight-medium);
-		line-height: var(--leading-tight);
+		font-weight: var(--weight-bold);
+		line-height: var(--leading-small);
 	}
 
 	.level {
-		padding: 3px var(--space-2);
-		border-radius: var(--radius-pill);
-		font-size: var(--text-xs);
-		line-height: var(--leading-tight);
-		white-space: nowrap;
+		display: inline-flex;
+		align-items: center;
+		gap: var(--space-2);
+		grid-column: 2;
 	}
 
-	/* "Not heard yet" needs no badge: plain muted text. */
-	.level.level-0 {
-		padding-inline: 0;
-		box-shadow: none;
+	.swatch {
+		width: 12px;
+		height: 12px;
+		border-radius: var(--radius);
+		font-size: 9px;
 	}
 </style>

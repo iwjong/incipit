@@ -35,50 +35,47 @@
 		</span>
 	{/each}
 </div>
-<p class="caption muted small">
+<p class="small">
 	{t('map.counts', { learned: counts.learned, total: counts.total })}
 </p>
 
 <style>
+	/* One tick per work, grouped by catalog section. A tick grows as the work is learned. */
 	.strip {
 		display: flex;
-		gap: 2px;
-		height: 32px;
+		gap: var(--space-2);
+		height: 24px;
+		padding-bottom: var(--space-1);
+		border-bottom: 1px solid var(--line);
 	}
 
 	.segment {
 		display: flex;
 		flex: 1;
-		align-items: stretch;
-		justify-content: center;
+		align-items: flex-end;
+		justify-content: flex-start;
 		gap: 2px;
-		padding: 3px;
-		border-radius: var(--radius);
-		background: var(--surface-sunken);
 	}
 
 	i {
 		width: 4px;
+		background: var(--text);
 	}
 
 	.mark-0 {
-		background: var(--line-control);
-		opacity: 0.5;
+		height: 100%;
+		background: var(--line);
 	}
 
 	.mark-1 {
-		background: color-mix(in srgb, var(--accent) 35%, transparent);
+		height: 34%;
 	}
 
 	.mark-2 {
-		background: color-mix(in srgb, var(--accent) 65%, transparent);
+		height: 67%;
 	}
 
 	.mark-3 {
-		background: var(--accent);
-	}
-
-	.caption {
-		margin: var(--space-1) 0 0;
+		height: 100%;
 	}
 </style>
