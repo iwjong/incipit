@@ -398,8 +398,8 @@
 		height: 72px;
 		margin-bottom: var(--space-4);
 		border-radius: var(--radius);
-		background: var(--accent);
-		color: var(--on-accent);
+		background: var(--text);
+		color: var(--bg);
 	}
 
 	/* The score is the result of the session: the largest thing on the screen. */
