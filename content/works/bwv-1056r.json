@@ -1,0 +1,36 @@
+{
+	"id": "bwv-1056r",
+	"catalog": "BWV",
+	"number": "1056R",
+	"numberEdition": "BWV2a",
+	"title": "Concerto in G minor",
+	"movements": ["Largo"],
+	"key": "",
+	"scoring": "Violin, viola, basso continuo and string ensemble",
+	"section": "Orchestral",
+	"whyItMatters": "The Harpsichord Concerto in F minor, BWV 1056, probably goes back to older concertos that are lost: its outer movements to a violin concerto in G minor, its slow movement to an oboe concerto. This edition rebuilds a violin concerto from it. Bach also used the slow movement to open the cantata Ich steh mit einem Fuß im Grabe, BWV 156.",
+	"listenFor": "The solo violin has the melody from the first bar. The other strings play even notes under it.",
+	"editionNote": "This is not a work as Bach left it. It is a reconstruction by G. Schreck, published about 1904, of the violin concerto in G minor from which the Harpsichord Concerto in F minor, BWV 1056, probably comes. The app has its Largo. The continuo line plays on the cello samples.",
+	"factSources": [
+		{
+			"fields": ["title", "scoring", "movements", "editionNote"],
+			"source": "Mutopia Project record Mutopia-2016/05/11-2116 (title, instrumentation field, movement heading; source field: Schreck G., ca. 1904 (reconstruction), Leipzig: C.F. Peters). Added by the owner's decision of 2026-12-10.",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2116"
+		},
+		{
+			"fields": ["editionNote"],
+			"source": "Wikipedia, \"Keyboard concertos by Johann Sebastian Bach\", Concerto No. 5 in F minor, BWV 1056: the outer movements probably come from a violin concerto in G minor",
+			"url": "https://en.wikipedia.org/wiki/Keyboard_concertos_by_Johann_Sebastian_Bach"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Keyboard concertos by Johann Sebastian Bach\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Keyboard_concertos_by_Johann_Sebastian_Bach"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2016/05/11-2116): meter, upbeat, the first notes and the note values of the parts, read from the ingested data on 2026-12-10",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2116"
+		}
+	]
+}

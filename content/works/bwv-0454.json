@@ -1,0 +1,35 @@
+{
+	"id": "bwv-0454",
+	"catalog": "BWV",
+	"number": "454",
+	"numberEdition": "BWV2a",
+	"title": "Ermuntre dich, mein schwacher Geist",
+	"movements": ["Song"],
+	"key": "",
+	"scoring": "",
+	"section": "Songs and arias",
+	"whyItMatters": "This song is from the hymn book that Georg Christian Schemelli published in Leipzig in 1736. The book has 954 sacred songs; only 69 of them have music, a melody and a bass line. Bach contributed to the book, but scholars debate how much of the music is his.",
+	"listenFor": "There are two lines, a melody and a bass, and they start together.",
+	"factSources": [
+		{
+			"fields": ["title"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 454",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements"],
+			"source": "Mutopia Project record Mutopia-2016/04/09-2106 (title, instrumentation field and the staves of the score; movements named as the edition names them)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2106"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Schemellis Gesangbuch\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Schemellis_Gesangbuch"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2016/04/09-2106): which parts start and in which bar, upbeat and meter, read from the ingested data on 2026-12-10",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2106"
+		}
+	]
+}

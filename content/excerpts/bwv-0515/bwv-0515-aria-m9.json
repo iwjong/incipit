@@ -1,0 +1,160 @@
+{
+	"id": "bwv-0515-aria-m9",
+	"workId": "bwv-0515",
+	"movement": "Aria",
+	"measures": [
+		9,
+		12
+	],
+	"role": "section-start",
+	"difficulty": 3,
+	"tempoBpm": 105,
+	"timeSig": [
+		3,
+		4
+	],
+	"keyAtStart": "F major",
+	"durationSec": 6.86,
+	"instrument": "voice",
+	"voices": [
+		{
+			"name": "one",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 67,
+					"v": 0.71
+				},
+				{
+					"t": 1,
+					"d": 1,
+					"midi": 67,
+					"v": 0.71
+				},
+				{
+					"t": 2,
+					"d": 1,
+					"midi": 67,
+					"v": 0.71
+				},
+				{
+					"t": 3,
+					"d": 2,
+					"midi": 67,
+					"v": 0.71
+				},
+				{
+					"t": 5,
+					"d": 1,
+					"midi": 64,
+					"v": 0.71
+				},
+				{
+					"t": 6,
+					"d": 1,
+					"midi": 69,
+					"v": 0.71
+				},
+				{
+					"t": 7,
+					"d": 0.5,
+					"midi": 67,
+					"v": 0.71
+				},
+				{
+					"t": 7.5,
+					"d": 0.5,
+					"midi": 65,
+					"v": 0.71
+				},
+				{
+					"t": 8,
+					"d": 0.5,
+					"midi": 64,
+					"v": 0.71
+				},
+				{
+					"t": 8.5,
+					"d": 0.5,
+					"midi": 62,
+					"v": 0.71
+				},
+				{
+					"t": 9,
+					"d": 3,
+					"midi": 61,
+					"v": 0.71
+				}
+			]
+		},
+		{
+			"name": "two",
+			"instrument": "harpsichord",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 60,
+					"v": 0.71
+				},
+				{
+					"t": 1,
+					"d": 1,
+					"midi": 52,
+					"v": 0.71
+				},
+				{
+					"t": 2,
+					"d": 1,
+					"midi": 55,
+					"v": 0.71
+				},
+				{
+					"t": 3,
+					"d": 1,
+					"midi": 59,
+					"v": 0.71
+				},
+				{
+					"t": 4,
+					"d": 1,
+					"midi": 55,
+					"v": 0.71
+				},
+				{
+					"t": 5,
+					"d": 1,
+					"midi": 60,
+					"v": 0.71
+				},
+				{
+					"t": 6,
+					"d": 2,
+					"midi": 53,
+					"v": 0.71
+				},
+				{
+					"t": 8,
+					"d": 1,
+					"midi": 55,
+					"v": 0.71
+				},
+				{
+					"t": 9,
+					"d": 1,
+					"midi": 57,
+					"v": 0.71
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV515/anna-magdalena-20a/anna-magdalena-20a.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=78",
+		"license": "Public Domain",
+		"editor": "Allen Garvin"
+	},
+	"score": 0.344
+}

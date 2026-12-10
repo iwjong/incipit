@@ -115,6 +115,12 @@ export const INSTRUMENT_RANGES = {
 	violin: [55, 102],
 	cello: [36, 83],
 	flute: [59, 98],
+	viola: [48, 88],
+	// Down to G3 for the oboe d'amore and oboe da caccia parts, which the oboe samples play.
+	oboe: [55, 91],
+	bassoon: [34, 75],
+	trumpet: [52, 90],
+	horn: [34, 80],
 	voice: [36, 84]
 } as const satisfies Record<string, readonly [number, number]>;
 

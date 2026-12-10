@@ -13,7 +13,12 @@ export const InstrumentId = z.enum([
 	'violin',
 	'cello',
 	'flute',
-	'voice'
+	'voice',
+	'viola',
+	'oboe',
+	'bassoon',
+	'trumpet',
+	'horn'
 ]);
 
 /** A named source for one or more facts. `fields` are Work field names. */
@@ -79,8 +84,9 @@ export const Work = z.strictObject({
 	listenFor: z.string(),
 	attributionNote: z.string().optional(),
 	/**
-	 * Says so when the edition the app plays is not the piece as written (a transposition, an
-	 * arrangement). Shown with the work. Such a work also needs the owner's `keyCheckWaiver`.
+	 * Says so when what the app plays is not the piece as written: a transposition or an
+	 * arrangement (such a work also needs the owner's `keyCheckWaiver`), a part played on another
+	 * instrument's samples, or only one movement of a large work. Shown with the work.
 	 */
 	editionNote: z.string().optional(),
 	/**
@@ -115,6 +121,12 @@ export const Source = z.strictObject({
 	/** For archives: the LilyPond file of this movement, read for pickups, tempo marks and repeats. */
 	lilypondEntry: z.string().optional(),
 	instrument: InstrumentId,
+	/**
+	 * For ensembles: the instrument of a MIDI track when it is not `instrument`, by track name as
+	 * ingest reports it. An instrument the app has no samples for is given the nearest one, and
+	 * the work says so in `editionNote`.
+	 */
+	tracks: z.record(z.string(), InstrumentId).optional(),
 	origin: z.string().min(1),
 	/** Human page for the source, shown on the Credits page. */
 	page: z.url(),

@@ -17,7 +17,8 @@ export interface InstrumentDef {
 	 * Decibels, to balance instruments against each other. The sample sets are recorded at very
 	 * different levels, so each value brings its set to about -28 LUFS. Measured over the first
 	 * second of every file (ffmpeg ebur128), mean per set: harpsichord -31.1, organ -36.4,
-	 * piano -20.7, violin -23.9, cello -35.8, flute -22.6. "voice" sits 4 dB under the organ.
+	 * piano -20.7, violin -23.9, cello -35.8, flute -22.6, viola -41.5, oboe -33.4, bassoon -22.8,
+	 * trumpet -29.0, horn -30.0 (the horn notes are levelled when the set is built). "voice" sits 4 dB under the organ.
 	 * Measure again when a sample set changes.
 	 */
 	volume: number;
@@ -73,6 +74,46 @@ export const INSTRUMENTS: Record<InstrumentId, InstrumentDef> = {
 		volume: -5,
 		attack: 0.03,
 		release: 0.25
+	},
+	viola: {
+		samples: 'viola',
+		label: 'instrument.viola',
+		substitute: false,
+		volume: 14,
+		attack: 0.03,
+		release: 0.3
+	},
+	oboe: {
+		samples: 'oboe',
+		label: 'instrument.oboe',
+		substitute: false,
+		volume: 5,
+		attack: 0.03,
+		release: 0.3
+	},
+	bassoon: {
+		samples: 'bassoon',
+		label: 'instrument.bassoon',
+		substitute: false,
+		volume: -5,
+		attack: 0.03,
+		release: 0.3
+	},
+	trumpet: {
+		samples: 'trumpet',
+		label: 'instrument.trumpet',
+		substitute: false,
+		volume: 1,
+		attack: 0.03,
+		release: 0.3
+	},
+	horn: {
+		samples: 'horn',
+		label: 'instrument.horn',
+		substitute: false,
+		volume: 2,
+		attack: 0.03,
+		release: 0.3
 	},
 	voice: {
 		samples: 'organ',

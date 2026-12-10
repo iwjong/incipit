@@ -1,0 +1,38 @@
+{
+	"id": "bwv-0508",
+	"catalog": "BWV",
+	"number": "508",
+	"numberEdition": "BWV2a",
+	"title": "Bist du bei mir",
+	"collection": "Notebook for Anna Magdalena Bach",
+	"movements": ["Aria"],
+	"key": "",
+	"scoring": "",
+	"section": "Songs and arias",
+	"whyItMatters": "The aria comes from Gottfried Heinrich Stölzel's opera Diomedes, first staged in 1718. It is best known in the version for voice and continuo that stands as No. 25 in the 1725 Notebook for Anna Magdalena Bach. Bach's wife copied it into the notebook in the mid-1730s.",
+	"listenFor": "The edition has the melody alone. It is in 3/4.",
+	"attributionNote": "After an aria by Gottfried Heinrich Stölzel.",
+	"editionNote": "The app plays only the melody of the aria, from an edition for trumpet that is written in C major.",
+	"factSources": [
+		{
+			"fields": ["title", "collection", "attributionNote"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 508 and its notes",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements", "editionNote"],
+			"source": "Mutopia Project record Mutopia-2007/07/08-257 (title, instrumentation and arranger fields, key in the LilyPond source file). Added by the owner's decision of 2026-12-10 although the edition is an arrangement.",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=257"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Bist du bei mir\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Bist_du_bei_mir"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2007/07/08-257): which parts start and in which bar, meter and the notes of the first canon, read from the ingested data on 2026-12-10",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=257"
+		}
+	]
+}

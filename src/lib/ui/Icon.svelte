@@ -10,10 +10,16 @@
 		size?: number;
 	}
 	let { name, instrument, size = 24 }: Props = $props();
+
+	const glyph = $derived(
+		instrument ? (instrumentIcons as Partial<Record<InstrumentId, string>>)[instrument] : undefined
+	);
+	/** The Phosphor icon to draw: the one named, or the stand-in for an instrument with no glyph. */
+	const phosphor = $derived(name ?? (instrument ? 'music-notes' : undefined));
 </script>
 
 <!-- Decorative: every control that uses an icon carries its own text label. -->
-{#if instrument}
+{#if instrument && glyph}
 	<svg
 		xmlns="http://www.w3.org/2000/svg"
 		viewBox="0 0 24 24"
@@ -27,9 +33,9 @@
 		focusable="false"
 	>
 		<!-- eslint-disable-next-line svelte/no-at-html-tags -- static, vendored path data -->
-		{@html instrumentIcons[instrument]}
+		{@html glyph}
 	</svg>
-{:else if name}
+{:else if phosphor}
 	<svg
 		xmlns="http://www.w3.org/2000/svg"
 		viewBox="0 0 256 256"
@@ -40,7 +46,7 @@
 		focusable="false"
 	>
 		<!-- eslint-disable-next-line svelte/no-at-html-tags -- static, vendored path data -->
-		{@html icons[name]}
+		{@html icons[phosphor]}
 	</svg>
 {/if}
 

@@ -1,0 +1,250 @@
+{
+	"id": "bwv-1055-larghetto-m0",
+	"workId": "bwv-1055",
+	"movement": "Larghetto",
+	"measures": [
+		0,
+		2
+	],
+	"role": "opening",
+	"difficulty": 2,
+	"tempoBpm": 40,
+	"timeSig": [
+		12,
+		8
+	],
+	"keyAtStart": "F-sharp minor",
+	"durationSec": 10.5,
+	"instrument": "harpsichord",
+	"voices": [
+		{
+			"name": "Staff_violinI",
+			"instrument": "violin",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 78,
+					"v": 0.52
+				},
+				{
+					"t": 1,
+					"d": 0.5,
+					"midi": 73,
+					"v": 0.52
+				},
+				{
+					"t": 1.5,
+					"d": 1,
+					"midi": 66,
+					"v": 0.52
+				},
+				{
+					"t": 2.5,
+					"d": 0.5,
+					"midi": 81,
+					"v": 0.52
+				},
+				{
+					"t": 3,
+					"d": 1,
+					"midi": 80,
+					"v": 0.52
+				},
+				{
+					"t": 4,
+					"d": 0.5,
+					"midi": 73,
+					"v": 0.52
+				},
+				{
+					"t": 4.5,
+					"d": 1,
+					"midi": 64,
+					"v": 0.52
+				},
+				{
+					"t": 5.5,
+					"d": 0.5,
+					"midi": 80,
+					"v": 0.52
+				},
+				{
+					"t": 6,
+					"d": 1,
+					"midi": 78,
+					"v": 0.52
+				}
+			]
+		},
+		{
+			"name": "Staff_violinII",
+			"instrument": "violin",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1.5,
+					"midi": 73,
+					"v": 0.42
+				},
+				{
+					"t": 2.5,
+					"d": 0.5,
+					"midi": 74,
+					"v": 0.42
+				},
+				{
+					"t": 3,
+					"d": 0.5,
+					"midi": 74,
+					"v": 0.42
+				},
+				{
+					"t": 3.5,
+					"d": 0.5,
+					"midi": 73,
+					"v": 0.42
+				},
+				{
+					"t": 5.5,
+					"d": 0.5,
+					"midi": 73,
+					"v": 0.42
+				},
+				{
+					"t": 6,
+					"d": 0.5,
+					"midi": 73,
+					"v": 0.42
+				},
+				{
+					"t": 6.5,
+					"d": 0.5,
+					"midi": 71,
+					"v": 0.42
+				}
+			]
+		},
+		{
+			"name": "Staff_viola",
+			"instrument": "viola",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1.5,
+					"midi": 69,
+					"v": 0.42
+				},
+				{
+					"t": 2.5,
+					"d": 0.5,
+					"midi": 66,
+					"v": 0.42
+				},
+				{
+					"t": 3,
+					"d": 1,
+					"midi": 68,
+					"v": 0.42
+				},
+				{
+					"t": 5.5,
+					"d": 0.5,
+					"midi": 68,
+					"v": 0.42
+				},
+				{
+					"t": 6,
+					"d": 0.5,
+					"midi": 69,
+					"v": 0.42
+				},
+				{
+					"t": 6.5,
+					"d": 0.5,
+					"midi": 66,
+					"v": 0.42
+				}
+			]
+		},
+		{
+			"name": "Staff_continuo",
+			"instrument": "cello",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1.5,
+					"midi": 42,
+					"v": 0.61
+				},
+				{
+					"t": 2.5,
+					"d": 0.5,
+					"midi": 54,
+					"v": 0.61
+				},
+				{
+					"t": 3,
+					"d": 1.5,
+					"midi": 53,
+					"v": 0.61
+				},
+				{
+					"t": 5.5,
+					"d": 0.5,
+					"midi": 52,
+					"v": 0.61
+				},
+				{
+					"t": 6,
+					"d": 1,
+					"midi": 51,
+					"v": 0.61
+				}
+			]
+		},
+		{
+			"name": "lower 1",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1.5,
+					"midi": 42,
+					"v": 0.61
+				},
+				{
+					"t": 2.5,
+					"d": 0.5,
+					"midi": 54,
+					"v": 0.61
+				},
+				{
+					"t": 3,
+					"d": 1.5,
+					"midi": 53,
+					"v": 0.61
+				},
+				{
+					"t": 5.5,
+					"d": 0.5,
+					"midi": 52,
+					"v": 0.61
+				},
+				{
+					"t": 6,
+					"d": 1,
+					"midi": 51,
+					"v": 0.61
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV1055/bwv1055/bwv1055-mids.zip#bwv1055-mov2-larghetto.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2050",
+		"license": "Creative Commons Attribution-ShareAlike 4.0",
+		"editor": "Javier Ruiz-Alma"
+	},
+	"score": 3.1
+}

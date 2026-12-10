@@ -1,0 +1,43 @@
+{
+	"id": "bwv-0036b",
+	"catalog": "BWV",
+	"number": "36b",
+	"numberEdition": "BWV2a",
+	"altNumbers": [
+		{
+			"edition": "BWV3",
+			"number": "36.3",
+			"note": "BWV3 numbers this secular cantata 36.3."
+		}
+	],
+	"title": "Die Freude reget sich",
+	"movements": ["First movement"],
+	"key": "",
+	"scoring": "Flute, oboe, violins, viola, choir and continuo",
+	"section": "Cantatas",
+	"whyItMatters": "This is a secular cantata that Bach appears to have written between 1738 and 1740 in Leipzig. Its text honours Johann Florenz Rivinius, a professor of law at Leipzig University. Bach took the music from a cantata he had written more than ten years earlier, Schwingt freudig euch empor.",
+	"listenFor": "The instruments start together, on an upbeat. The choir enters in bar 12.",
+	"editionNote": "The app has the first movement. The continuo line plays on the cello samples.",
+	"factSources": [
+		{
+			"fields": ["title", "altNumbers"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 36b (BWV3 number per Bach Digital)",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements", "scoring", "editionNote"],
+			"source": "Mutopia Project record Mutopia-2016/11/09-2145 (title, instrumentation field and the staves of the score)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2145"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Die Freude reget sich, BWV 36b\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Die_Freude_reget_sich,_BWV_36b"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2016/11/09-2145): which parts start and in which bar, and the upbeat, read from the ingested data on 2026-12-10",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2145"
+		}
+	]
+}

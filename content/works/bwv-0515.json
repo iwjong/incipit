@@ -1,0 +1,35 @@
+{
+	"id": "bwv-0515",
+	"catalog": "BWV",
+	"number": "515",
+	"numberEdition": "BWV2a",
+	"title": "So oft ich meine Tobackspfeife",
+	"movements": ["Aria"],
+	"key": "",
+	"scoring": "",
+	"section": "Songs and arias",
+	"whyItMatters": "This aria is in the second Notebook for Anna Magdalena Bach, the manuscript book of 1725 that Bach gave to his second wife. Its text is about a tobacco pipe. The notebook has the aria in two keys, D minor and G minor.",
+	"listenFor": "There are two lines, a melody and a bass, and they start together.",
+	"factSources": [
+		{
+			"fields": ["title"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 515",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements"],
+			"source": "Mutopia Project record Mutopia-2013/01/22-78 (title, instrumentation field and the staves of the score; movements named as the edition names them)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=78"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Notebook for Anna Magdalena Bach\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Notebook_for_Anna_Magdalena_Bach"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2013/01/22-78): which parts start and in which bar, upbeat and meter, read from the ingested data on 2026-12-10",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=78"
+		}
+	]
+}

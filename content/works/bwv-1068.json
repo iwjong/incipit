@@ -1,0 +1,42 @@
+{
+	"id": "bwv-1068",
+	"catalog": "BWV",
+	"number": "1068",
+	"numberEdition": "BWV2a",
+	"title": "Orchestral Suite No. 3 in D major",
+	"collection": "Orchestral Suites",
+	"movements": ["Air"],
+	"key": "D major",
+	"scoring": "Oboes, trumpets, timpani, strings and continuo",
+	"section": "Orchestral",
+	"whyItMatters": "The Air is the second movement of the third orchestral suite. Only the strings and the continuo play in it; the oboes, trumpets and timpani of the suite are silent. In 1871 the violinist August Wilhelmj arranged it so that the first violin part can be played on the lowest string of the violin, and it became known as the Air on the G String.",
+	"listenFor": "All four parts start together, in 4/4.",
+	"editionNote": "The app has the Air, which is for strings and continuo only. The continuo line plays on the cello samples.",
+	"factSources": [
+		{
+			"fields": ["title", "collection", "key", "scoring"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 1068 and the group it stands in",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements", "editionNote"],
+			"source": "Mutopia Project record Mutopia-2008/10/28-242 (title, instrumentation field and the staves of the score; movements named as the edition names them)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=242"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Orchestral suites (Bach)\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Orchestral_suites_(Bach)"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Air on the G String\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Air_on_the_G_String"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2008/10/28-242): which parts start and in which bar, upbeat and meter, read from the ingested data on 2026-12-10",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=242"
+		}
+	]
+}

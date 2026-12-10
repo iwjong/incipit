@@ -1,0 +1,37 @@
+{
+	"id": "bwv-1043",
+	"catalog": "BWV",
+	"number": "1043",
+	"numberEdition": "BWV2a",
+	"title": "Concerto for 2 violins in D minor",
+	"movements": ["Vivace", "Largo ma non tanto", "Allegro"],
+	"key": "D minor",
+	"scoring": "Two violins and strings",
+	"section": "Orchestral",
+	"whyItMatters": "The Double Concerto is one of Bach's most successful works. He wrote it around 1730 for the concerts of the Collegium Musicum in Leipzig, which he directed, and later arranged it for two harpsichords as BWV 1062. The music is built on fugal imitation.",
+	"listenFor": "The Vivace starts on an upbeat with the second violins and the bass. The first violins enter in bar 4.",
+	"editionNote": "The continuo line plays on the cello samples.",
+	"keyCheckWaiver": "Waived by the owner on 2026-12-10. The key is the one in the BWV list (see factSources), and the key signature of the edition agrees with it. The check reads only the first bars; PIPELINE_REPORT.md shows what it found.",
+	"factSources": [
+		{
+			"fields": ["title", "key"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 1043",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements", "scoring", "editionNote"],
+			"source": "Mutopia Project record Mutopia-2015/09/02-3 (title, instrumentation field and the staves of the score; movements named as the edition names them)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=3"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Concerto for Two Violins (Bach)\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Concerto_for_Two_Violins_(Bach)"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2015/09/02-3): which parts start and in which bar, upbeat and meter, read from the ingested data on 2026-12-10",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=3"
+		}
+	]
+}

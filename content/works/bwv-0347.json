@@ -1,0 +1,35 @@
+{
+	"id": "bwv-0347",
+	"catalog": "BWV",
+	"number": "347",
+	"numberEdition": "BWV2a",
+	"title": "Ich dank dir, lieber Herre",
+	"movements": ["Chorale"],
+	"key": "",
+	"scoring": "Four voices",
+	"section": "Four-part chorales",
+	"whyItMatters": "Bach's four-part chorales are settings of Lutheran hymn tunes for soprano, alto, tenor and bass, with the tune in the soprano. About 400 of them survive. About half come from larger works such as cantatas and Passions; the others are known only from collections of short pieces.",
+	"listenFor": "The four voices start together and move together; the hymn tune is in the top voice. The piece starts on an upbeat.",
+	"factSources": [
+		{
+			"fields": ["title", "scoring"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 347",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements"],
+			"source": "Mutopia Project record Mutopia-2016/04/25-379 (title, instrumentation field and the staves of the score; movements named as the edition names them)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=379"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"List of chorale harmonisations by Johann Sebastian Bach\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/List_of_chorale_harmonisations_by_Johann_Sebastian_Bach"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2016/04/25-379): which parts start and in which bar, upbeat and meter, read from the ingested data on 2026-12-10; the tune in the soprano from the Wikipedia article above",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=379"
+		}
+	]
+}

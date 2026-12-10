@@ -6,9 +6,10 @@
  * per-instrument size budget, and write static/samples/LICENSE.json and the note map used by
  * the engine (src/lib/audio/samples.generated.ts).
  *
- * Usage: node scripts/samples.ts   (needs ffmpeg on PATH; downloads are cached in .cache/)
+ * Usage: node scripts/samples.ts [instrument ...]   (needs ffmpeg on PATH; downloads are cached
+ * in .cache/). With names, only those sets are built and the others keep their files.
  */
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
 import { mkdir, readFile, rm, stat, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -56,6 +57,8 @@ interface SampleSet {
 	maxSec: number;
 	/** Description for the Credits page. */
 	label: string;
+	/** When the notes of a set differ much in level: the loudness every note is brought to. */
+	levelLufs?: number;
 	/**
 	 * Semitones from the note in the file name to the pitch the file sounds. Some libraries
 	 * name octaves one lower (C3 = middle C). Measured with YIN and checked on every build.
@@ -118,8 +121,59 @@ const SETS: Record<Exclude<keyof typeof INSTRUMENT_RANGES, 'voice'>, SampleSet> 
 		pattern: /^LDFlute_susvib_([A-G]#?-?\d)_v1_1\.wav$/,
 		maxSec: 4,
 		label: 'Flute, sustained with vibrato'
+	},
+	viola: {
+		library: 'vsco',
+		octaveShift: 12,
+		dirs: ['Strings/Viola Section/susvib'],
+		pattern: /^ViolaEns_susvib_([A-G]#?-?\d)_v1_1\.wav$/,
+		maxSec: 4,
+		label: 'Viola section, sustained with vibrato',
+		note: 'A viola section, not a solo viola.'
+	},
+	oboe: {
+		library: 'vsco',
+		octaveShift: 12,
+		dirs: ['Woodwinds/Oboe/Sus'],
+		pattern: /^Oboe_Sus_([A-G]#?-?\d)_v1_Main\.wav$/,
+		maxSec: 4,
+		label: 'Oboe, sustained'
+	},
+	bassoon: {
+		library: 'vsco',
+		octaveShift: 12,
+		dirs: ['Woodwinds/Bassoon/sus'],
+		pattern: /^PSBassoon_([A-G]#?-?\d)_v1_1\.wav$/,
+		maxSec: 4,
+		label: 'Bassoon, sustained'
+	},
+	trumpet: {
+		library: 'vsco',
+		octaveShift: 12,
+		dirs: ['Brass/Trumpet/sus'],
+		pattern: /^Sum_SHTrumpet_sus_([A-G]#?-?\d)_v1_rr1\.wav$/,
+		maxSec: 4,
+		label: 'Trumpet, sustained'
+	},
+	horn: {
+		library: 'vsco',
+		octaveShift: 12,
+		dirs: ['Brass/F Horn/sus', 'Brass/F Horn/mute'],
+		pattern: /^MOHorn_(?:sus|mute)_([A-G]#?-?\d)_v1_1\.wav$/,
+		maxSec: 4,
+		label: 'Horn in F, sustained',
+		levelLufs: -30,
+		note: 'The library has no sustained notes between C4 and D5: muted notes fill that gap.'
 	}
 };
+
+/** Build only the instruments named on the command line; the others keep their files. */
+const only = process.argv.slice(2);
+const previous = existsSync(join(ROOT, 'static', 'samples', 'LICENSE.json'))
+	? (JSON.parse(await readFile(join(ROOT, 'static', 'samples', 'LICENSE.json'), 'utf8')) as {
+			instruments: Record<string, { files?: { midi: number }[] }>;
+		})
+	: null;
 
 const CACHE = join(ROOT, '.cache', 'samples');
 const OUT = join(ROOT, 'static', 'samples');
@@ -139,7 +193,18 @@ async function listTree(lib: Library): Promise<string[]> {
 	return json.tree.filter((t) => t.type === 'blob').map((t) => t.path);
 }
 
-function ffmpeg(input: string, output: string, maxSec: number): void {
+/** Loudness of the first second of a file, in LUFS (ffmpeg ebur128). */
+function loudness(file: string): number {
+	const out = spawnSync(
+		'ffmpeg',
+		['-hide_banner', '-nostats', '-t', '1', '-i', file, '-af', 'ebur128', '-f', 'null', '-'],
+		{ encoding: 'utf8' }
+	).stderr;
+	const all = [...out.matchAll(/^\s+I:\s+(-?[\d.]+) LUFS/gm)];
+	return Number(all.at(-1)?.[1] ?? NaN);
+}
+
+function ffmpeg(input: string, output: string, maxSec: number, gainDb = 0): void {
 	const fade = 0.25;
 	execFileSync(
 		'ffmpeg',
@@ -150,7 +215,7 @@ function ffmpeg(input: string, output: string, maxSec: number): void {
 			'-i',
 			input,
 			'-af',
-			`silenceremove=start_periods=1:start_threshold=-55dB,atrim=0:${maxSec},afade=t=out:st=${maxSec - fade}:d=${fade}`,
+			`silenceremove=start_periods=1:start_threshold=-55dB,atrim=0:${maxSec},afade=t=out:st=${maxSec - fade}:d=${fade}${gainDb ? `,volume=${gainDb.toFixed(1)}dB` : ''}`,
 			'-ac',
 			'1',
 			'-ar',
@@ -170,6 +235,12 @@ const license: Record<string, unknown> = {};
 const notesByInstrument: Record<string, number[]> = {};
 
 for (const [instrument, set] of Object.entries(SETS)) {
+	const kept = previous?.instruments[instrument];
+	if (only.length && !only.includes(instrument) && kept?.files) {
+		license[instrument] = kept;
+		notesByInstrument[instrument] = kept.files.map((f) => f.midi);
+		continue;
+	}
 	const lib: Library = LIBRARIES[set.library];
 	if (!trees.has(lib.repo)) trees.set(lib.repo, await listTree(lib));
 	const [lo, hi] = INSTRUMENT_RANGES[instrument as keyof typeof SETS];
@@ -208,6 +279,11 @@ for (const [instrument, set] of Object.entries(SETS)) {
 		}
 		const out = join(dir, `${midi}.mp3`);
 		ffmpeg(cached, out, set.maxSec);
+		if (set.levelLufs !== undefined) {
+			// A set recorded at very uneven levels: bring each note to one loudness.
+			const gain = set.levelLufs - loudness(out);
+			if (Number.isFinite(gain) && Math.abs(gain) > 0.5) ffmpeg(cached, out, set.maxSec, gain);
+		}
 		bytes += (await stat(out)).size;
 		files.push({
 			midi,
@@ -240,7 +316,7 @@ for (const [instrument, set] of Object.entries(SETS)) {
 		license: lib.license,
 		licenseUrl: lib.licenseUrl,
 		...(lib.note || set.note ? { notes: [lib.note, set.note].filter(Boolean) } : {}),
-		processing: `Trimmed leading silence, cut to ${set.maxSec} s with a fade, mono MP3 96 kbit/s (ffmpeg).${set.octaveShift ? ' File names in the library are one octave below the sounding pitch (checked with a pitch detector); files here are named by sounding MIDI note.' : ''}`,
+		processing: `Trimmed leading silence, cut to ${set.maxSec} s with a fade, mono MP3 96 kbit/s (ffmpeg).${set.levelLufs !== undefined ? ` Each note is brought to ${set.levelLufs} LUFS: the library records them at very different levels.` : ''}${set.octaveShift ? ' File names in the library are one octave below the sounding pitch (checked with a pitch detector); files here are named by sounding MIDI note.' : ''}`,
 		bytes,
 		files
 	};

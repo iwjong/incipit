@@ -1,0 +1,82 @@
+{
+	"id": "bwv-0508-aria-m1",
+	"workId": "bwv-0508",
+	"movement": "Aria",
+	"measures": [
+		1,
+		4
+	],
+	"role": "opening",
+	"difficulty": 1,
+	"tempoBpm": 108,
+	"timeSig": [
+		3,
+		4
+	],
+	"keyAtStart": "C major",
+	"durationSec": 6.11,
+	"instrument": "trumpet",
+	"voices": [
+		{
+			"name": "staffA",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 67,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 1.5,
+					"midi": 72,
+					"v": 1
+				},
+				{
+					"t": 2.5,
+					"d": 0.5,
+					"midi": 74,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 2,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 1,
+					"midi": 72,
+					"v": 1
+				},
+				{
+					"t": 7,
+					"d": 1,
+					"midi": 65,
+					"v": 1
+				},
+				{
+					"t": 8,
+					"d": 1,
+					"midi": 65,
+					"v": 1
+				},
+				{
+					"t": 9,
+					"d": 2,
+					"midi": 65,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV508/BistDuBeiMir/BistDuBeiMir.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=257",
+		"license": "Public Domain",
+		"editor": "Shamim Mohamed"
+	},
+	"score": 5.568
+}

@@ -1,0 +1,83 @@
+{
+	"id": "bwv-1087-canon-1-m1",
+	"workId": "bwv-1087",
+	"movement": "Canon 1",
+	"measures": [
+		1,
+		5
+	],
+	"role": "opening",
+	"difficulty": 1,
+	"tempoBpm": 72,
+	"timeSig": [
+		2,
+		4
+	],
+	"keyAtStart": "G major",
+	"durationSec": 7.5,
+	"instrument": "violin",
+	"voices": [
+		{
+			"name": "Part 0",
+			"instrument": "viola",
+			"notes": [
+				{
+					"t": 1,
+					"d": 1,
+					"midi": 67,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 1,
+					"midi": 66,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 1,
+					"midi": 64,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 1,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 5,
+					"d": 1,
+					"midi": 59,
+					"v": 1
+				},
+				{
+					"t": 6,
+					"d": 1,
+					"midi": 60,
+					"v": 1
+				},
+				{
+					"t": 7,
+					"d": 1,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 8,
+					"d": 1,
+					"midi": 55,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV1087/bwv-1087-01/bwv-1087-01.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1451",
+		"license": "Creative Commons Attribution-ShareAlike 3.0",
+		"editor": "Hajo Dezelski"
+	},
+	"score": 4.968
+}

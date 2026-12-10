@@ -46,7 +46,9 @@ UI or routing. Do not report work as done if one of these fails.
 - `validate.ts` errors fail CI. A work that fails a content rule (notes, key check, excerpts)
   is excluded and listed in `content/PIPELINE_REPORT.md`. Do not tune a check to make a work pass.
 - When the only edition is a transposition or an arrangement, the work says so in `editionNote`
-  (shown on the work page) and needs the owner's waiver too (BWV 997, 999). Never add one yourself.
+  (shown on the work page) and needs the owner's go-ahead: BWV 997, 999 (transposed, with a
+  `keyCheckWaiver`), BWV 508, 1031, 1056, 1087 (arranged; no key stated), BWV 1041 (solo part
+  only) and BWV 1056R (a reconstruction). Never add one yourself.
 - Only the owner can waive the key check for a work: `keyCheckWaiver` in the work file holds the
   reason, and the report then shows "waived" and a warning. Never add one yourself.
 - The organ range runs from C1 to C8 for editions that write a 16-foot pedal stop an octave low
@@ -55,6 +57,16 @@ UI or routing. Do not report work as done if one of these fails.
 - A work below `EXCERPT.minPerWork` gets filler excerpts from plain bar lines (role `other`),
   under the same length and overlap rules. This is for short pieces with no structural point
   beside the opening.
+- Ensembles: a source names its main `instrument` and, in `tracks`, the instrument of each MIDI
+  track that differs (`add-source.ts --track "Track name=instrument"`, repeatable). Track names
+  differ between movements of one edition: check them in `content/ingested/` after ingest.
+- Instruments: harpsichord, organ, piano, violin, viola, cello, flute, oboe, bassoon, trumpet,
+  horn, and voice (the organ samples as a stand-in). Continuo lines play on the cello; recorder on
+  the flute; oboe d'amore and oboe da caccia on the oboe or viola. A work says so in `editionNote`.
+- `node scripts/samples.ts <instrument ...>` builds only the named sets. A set with very uneven
+  notes can set `levelLufs` (the horn does). The horn set mixes sustained and muted notes: the
+  library has no sustained horn notes between C4 and D5. New instruments have no glyph: `Icon`
+  shows Phosphor's music-notes for them.
 - A source may name any instrument the edition allows: BWV 878 plays on the piano because its
   edition goes one key past the harpsichord range at both ends.
 

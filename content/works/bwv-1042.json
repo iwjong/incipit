@@ -1,0 +1,36 @@
+{
+	"id": "bwv-1042",
+	"catalog": "BWV",
+	"number": "1042",
+	"numberEdition": "BWV2a",
+	"title": "Violin Concerto in E major",
+	"movements": ["First movement", "Second movement", "Third movement"],
+	"key": "E major",
+	"scoring": "Violin and strings",
+	"section": "Orchestral",
+	"whyItMatters": "This concerto for violin and strings has three movements, on the model of the Venetian concerto. No score in Bach's hand survives, but Bach used the piece again as his Harpsichord Concerto in D major, BWV 1054. He is thought to have written it in Köthen or in Leipzig.",
+	"listenFor": "In the first movement the soloist and the strings start together.",
+	"editionNote": "The continuo line plays on the cello samples.",
+	"factSources": [
+		{
+			"fields": ["title", "key"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 1042",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements", "scoring", "editionNote"],
+			"source": "Mutopia Project record Mutopia-2013/01/06-29 (title, instrumentation field and the staves of the score; movements named as the edition names them)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=29"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Violin Concerto in E major (Bach)\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Violin_Concerto_in_E_major_(Bach)"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2013/01/06-29): which parts start and in which bar, upbeat and meter, read from the ingested data on 2026-12-10",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=29"
+		}
+	]
+}

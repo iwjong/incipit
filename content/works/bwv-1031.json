@@ -1,0 +1,37 @@
+{
+	"id": "bwv-1031",
+	"catalog": "BWV",
+	"number": "1031",
+	"numberEdition": "BWV2a",
+	"title": "Sonata in E-flat major for flute and harpsichord",
+	"movements": ["Siciliano"],
+	"key": "",
+	"scoring": "Flute and harpsichord",
+	"section": "Chamber music",
+	"whyItMatters": "This sonata for flute and harpsichord has three movements. Whether Bach wrote it is debated. Two sources from his circle name him, his son Carl Philipp Emanuel and his last pupil, Christian Friedrich Penzel; it has also been suggested that the piece is modelled on a flute work by Johann Joachim Quantz.",
+	"listenFor": "The Siciliano is in 6/8. The flute and the accompaniment start together.",
+	"attributionNote": "Listed as doubtful in Appendix II of the 1998 catalog (BWV2a): it is not certain that Bach wrote it.",
+	"editionNote": "The app has one movement, the Siciliano, in an arrangement for flute and guitar. The guitar part plays on the harpsichord samples.",
+	"factSources": [
+		{
+			"fields": ["title", "scoring", "attributionNote"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 1031 and its notes",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements", "editionNote"],
+			"source": "Mutopia Project record Mutopia-2008/09/01-1535 (title, instrumentation and arranger fields, key in the LilyPond source file). Added by the owner's decision of 2026-12-10 although the edition is an arrangement.",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1535"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Flute Sonata in E-flat major, BWV 1031\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Flute_Sonata_in_E-flat_major,_BWV_1031"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2008/09/01-1535): which parts start and in which bar, meter and the notes of the first canon, read from the ingested data on 2026-12-10",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1535"
+		}
+	]
+}

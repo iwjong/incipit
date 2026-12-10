@@ -13,6 +13,72 @@ from this machine and from a separate fetch. Every item below should be checked 
 - `bwv-0772` **year**: no date in the Mutopia record or the BWV list.
 - `bwv-0846` **year**: no date in the Mutopia record or the BWV list.
 - `bwv-1007` **year**: no date in the Mutopia record or the BWV list.
+- `bwv-1041` **year**: Mutopia gives 1730, unchecked against a second source.
+- `bwv-1041` **scoring**: the BWV list names no instruments, and the edition has the solo part only.
+- `bwv-1056r` **year**: the reconstruction is from about 1904; the lost concerto has no known date.
+- `bwv-1056r` **key**: the concerto is named in G minor; the app has only its Largo, so no key is stated.
+- `bwv-0508` **year**: not checked; no date with a second source.
+- `bwv-1031` **year**: not checked; no date with a second source.
+- `bwv-1056` **year**: not checked; no date with a second source.
+- `bwv-1087` **year**: not checked; no date with a second source.
+- `bwv-0508` **key**: the BWV list gives none; the edition is in C major, which may not be the original key.
+- `bwv-1031` **key**: the sonata is named in E-flat major; the app has only its Siciliano, in another key, so no key is stated.
+- `bwv-1056` **key**: the concerto is named in F minor; the app has only its slow movement, arranged and in G major, so no key is stated.
+- `bwv-1087` **key**: the BWV list gives none.
+- `bwv-0508` **scoring**: the BWV list says aria and names no instruments.
+- `bwv-1087` **scoring**: the canons name no instruments.
+- `bwv-0232` **key**: the Mass is named in B minor, but its movements are in several keys and the app has one aria in D major; no single key is stated.
+- `bwv-0016` **year**: not checked; no date with a second source.
+- `bwv-0036b` **year**: not checked; no date with a second source.
+- `bwv-0232` **year**: not checked; no date with a second source.
+- `bwv-1046` **year**: not checked; no date with a second source.
+- `bwv-1047` **year**: not checked; no date with a second source.
+- `bwv-0016` **key**: the BWV list entry gives no key for this work.
+- `bwv-0036b` **key**: the BWV list entry gives no key for this work.
+- `bwv-0208` **year**: not checked; no date with a second source.
+- `bwv-0230` **year**: not checked; no date with a second source.
+- `bwv-0248` **year**: not checked; no date with a second source.
+- `bwv-0259` **year**: not checked; no date with a second source.
+- `bwv-0264` **year**: not checked; no date with a second source.
+- `bwv-0269` **year**: not checked; no date with a second source.
+- `bwv-0277` **year**: not checked; no date with a second source.
+- `bwv-0347` **year**: not checked; no date with a second source.
+- `bwv-0454` **year**: not checked; no date with a second source.
+- `bwv-0462` **year**: not checked; no date with a second source.
+- `bwv-0510` **year**: not checked; no date with a second source.
+- `bwv-0511` **year**: not checked; no date with a second source.
+- `bwv-0512` **year**: not checked; no date with a second source.
+- `bwv-0515` **year**: not checked; no date with a second source.
+- `bwv-0516` **year**: not checked; no date with a second source.
+- `bwv-1017` **year**: not checked; no date with a second source.
+- `bwv-1030` **year**: not checked; no date with a second source.
+- `bwv-1042` **year**: not checked; no date with a second source.
+- `bwv-1043` **year**: not checked; no date with a second source.
+- `bwv-1050` **year**: not checked; no date with a second source.
+- `bwv-1055` **year**: not checked; no date with a second source.
+- `bwv-1068` **year**: not checked; no date with a second source.
+- `bwv-0208` **key**: the BWV list entry gives no key for this work.
+- `bwv-0230` **key**: the BWV list entry gives no key for this work.
+- `bwv-0248` **key**: the BWV list entry gives no key for this work.
+- `bwv-0259` **key**: the BWV list entry gives no key for this work.
+- `bwv-0264` **key**: the BWV list entry gives no key for this work.
+- `bwv-0269` **key**: the BWV list entry gives no key for this work.
+- `bwv-0277` **key**: the BWV list entry gives no key for this work.
+- `bwv-0347` **key**: the BWV list entry gives no key for this work.
+- `bwv-0454` **key**: the BWV list entry gives no key for this work.
+- `bwv-0462` **key**: the BWV list entry gives no key for this work.
+- `bwv-0510` **key**: the BWV list entry gives no key for this work.
+- `bwv-0511` **key**: the BWV list entry gives no key for this work.
+- `bwv-0512` **key**: the BWV list entry gives no key for this work.
+- `bwv-0515` **key**: the BWV list entry gives no key for this work.
+- `bwv-0516` **key**: the BWV list entry gives no key for this work.
+- `bwv-0454` **scoring**: the BWV list entry says song, aria or chorale and names no instruments; the edition is a keyboard score.
+- `bwv-0462` **scoring**: the BWV list entry says song, aria or chorale and names no instruments; the edition is a keyboard score.
+- `bwv-0510` **scoring**: the BWV list entry says song, aria or chorale and names no instruments; the edition is a keyboard score.
+- `bwv-0511` **scoring**: the BWV list entry says song, aria or chorale and names no instruments; the edition is a keyboard score.
+- `bwv-0512` **scoring**: the BWV list entry says song, aria or chorale and names no instruments; the edition is a keyboard score.
+- `bwv-0515` **scoring**: the BWV list entry says song, aria or chorale and names no instruments; the edition is a keyboard score.
+- `bwv-0516` **scoring**: the BWV list entry says song, aria or chorale and names no instruments; the edition is a keyboard score.
 - `bwv-0999` **year**: not checked; the Mutopia record has no date with a second source.
 - `bwv-0814` **year**: not checked; the Mutopia date field, where there is one, has no second source.
 - `bwv-0817` **year**: not checked; the Mutopia date field, where there is one, has no second source.
@@ -292,6 +358,13 @@ from this machine and from a separate fetch. Every item below should be checked 
 
 ## Works without a usable source
 
+- **BWV 508, 1031, 1056, 1087**: the app plays arrangements, by the owner's decision of 2026-12-10,
+  and says so on the work page. Editions of the pieces as written would replace them.
+- **BWV 1041** (solo part only) and **BWV 1056R** (a reconstruction): in the app by the owner's
+  decision of 2026-12-10, each with a note on the work page. A full score of BWV 1041 would replace
+  the solo part.
+- Not registered: two more editions of the Air of BWV 1068, arrangements of a movement the app
+  already has.
 - **BWV 997** and **BWV 999**: the app plays guitar transpositions (A minor and D minor), by the
   owner's decision of 2026-12-10, and says so on the work page. Editions in the original key of
   C minor would replace them.

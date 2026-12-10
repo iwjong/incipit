@@ -1,0 +1,124 @@
+{
+	"id": "bwv-0516-aria-m0",
+	"workId": "bwv-0516",
+	"movement": "Aria",
+	"measures": [
+		0,
+		2
+	],
+	"role": "opening",
+	"difficulty": 1,
+	"tempoBpm": 60,
+	"timeSig": [
+		4,
+		4
+	],
+	"keyAtStart": "F minor",
+	"durationSec": 8,
+	"instrument": "voice",
+	"voices": [
+		{
+			"name": "upper",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 77,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 1,
+					"midi": 72,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 1,
+					"midi": 73,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 1,
+					"midi": 73,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 0.5,
+					"midi": 72,
+					"v": 1
+				},
+				{
+					"t": 4.5,
+					"d": 0.5,
+					"midi": 70,
+					"v": 1
+				},
+				{
+					"t": 5,
+					"d": 3,
+					"midi": 68,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "lowerstaff",
+			"instrument": "harpsichord",
+			"notes": [
+				{
+					"t": 0,
+					"d": 0.5,
+					"midi": 53,
+					"v": 1
+				},
+				{
+					"t": 0.5,
+					"d": 0.5,
+					"midi": 55,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 1,
+					"midi": 56,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 1,
+					"midi": 58,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 1.5,
+					"midi": 52,
+					"v": 1
+				},
+				{
+					"t": 4.5,
+					"d": 0.5,
+					"midi": 48,
+					"v": 1
+				},
+				{
+					"t": 5,
+					"d": 3,
+					"midi": 53,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV516/BWV-516/BWV-516.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1622",
+		"license": "Public Domain",
+		"editor": "Steven McDougall"
+	},
+	"score": 5.093
+}
