@@ -183,9 +183,11 @@ function ingest(source: Source, files: SourceFiles): Movement {
 			warnings.push(
 				`Track "${name}" holds ${parts.length} overlapping lines; split into voices by onset and pitch.`
 			);
+		const own = source.tracks?.[name];
 		parts.forEach((part, k) =>
 			voices.push({
 				name: parts.length > 1 ? `${name} ${k + 1}` : name,
+				...(own && own !== source.instrument ? { instrument: own } : {}),
 				notes: part.sort((a, b) => a.t - b.t || b.midi - a.midi)
 			})
 		);

@@ -1,0 +1,37 @@
+{
+	"id": "bwv-1047",
+	"catalog": "BWV",
+	"number": "1047",
+	"numberEdition": "BWV2a",
+	"title": "Brandenburg Concerto No. 2 in F major",
+	"collection": "Brandenburg Concertos",
+	"movements": ["First movement", "Second movement", "Third movement"],
+	"key": "F major",
+	"scoring": "Trumpet, oboe, recorder, violin, strings and continuo",
+	"section": "Orchestral",
+	"whyItMatters": "Bach presented the six Brandenburg Concertos to Christian Ludwig, Margrave of Brandenburg-Schwedt, in 1721. The second has four soloists: trumpet, recorder, oboe and violin. Its trumpet part is still held to be one of the hardest in the whole repertoire; Bach wrote it for a specialist in the high clarino register.",
+	"listenFor": "In the first movement all the instruments start together, on an upbeat.",
+	"editionNote": "The recorder plays on the flute samples and the continuo on the cello samples.",
+	"factSources": [
+		{
+			"fields": ["title", "collection", "key", "scoring"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 1047",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements", "editionNote"],
+			"source": "Mutopia Project record Mutopia-2009/06/13-1680 (title, instrumentation field and the staves of the score)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1680"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Brandenburg Concertos\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Brandenburg_Concertos"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2009/06/13-1680): which parts start and in which bar, and the upbeat, read from the ingested data on 2026-12-10",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1680"
+		}
+	]
+}

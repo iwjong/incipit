@@ -1,0 +1,36 @@
+{
+	"id": "bwv-0016",
+	"catalog": "BWV",
+	"number": "16",
+	"numberEdition": "BWV2a",
+	"title": "Herr Gott, dich loben wir",
+	"movements": ["Geliebter Jesu"],
+	"key": "",
+	"scoring": "Oboe da caccia, tenor and continuo",
+	"section": "Cantatas",
+	"whyItMatters": "The cantata is for New Year's Day and was first performed on 1 January 1726 in Leipzig. It opens with the first lines of Luther's German Te Deum. The app has its tenor aria, Geliebter Jesu. An oboe da caccia played the solo part in 1726; in later performances Bach gave it to a violetta, which can mean a viola.",
+	"listenFor": "The solo instrument and the bass start together. The voice enters in bar 17.",
+	"editionNote": "The app has one aria of this cantata. Its oboe da caccia part plays on the viola samples, which the edition allows, and the continuo on the cello samples.",
+	"factSources": [
+		{
+			"fields": ["title"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 16",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements", "scoring", "editionNote"],
+			"source": "Mutopia Project record Mutopia-2009/09/05-1695 (title, instrumentation field and the staves of the score)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1695"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Herr Gott, dich loben wir, BWV 16\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Herr_Gott,_dich_loben_wir,_BWV_16"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2009/09/05-1695): which parts start and in which bar, and the upbeat, read from the ingested data on 2026-12-10",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1695"
+		}
+	]
+}

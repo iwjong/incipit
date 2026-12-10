@@ -1,0 +1,36 @@
+{
+	"id": "bwv-1041",
+	"catalog": "BWV",
+	"number": "1041",
+	"numberEdition": "BWV2a",
+	"title": "Violin Concerto in A minor",
+	"movements": ["Allegro", "Andante", "Allegro assai"],
+	"key": "A minor",
+	"scoring": "",
+	"section": "Orchestral",
+	"whyItMatters": "This concerto shows the influence of Italian composers such as Vivaldi, whose music Bach studied from about 1714. When Bach wrote it is disputed, because the original score is lost; the only source in his hand is a set of parts copied in Leipzig about 1730. The concerto was first published in 1852. The Keyboard Concerto in G minor, BWV 1058, is an arrangement of it.",
+	"listenFor": "The first movement is in 2/4 and starts on an upbeat: the violin leaps up a fourth, from E to A.",
+	"editionNote": "The app plays the solo violin part alone, without the orchestra: the edition has only that part.",
+	"factSources": [
+		{
+			"fields": ["title", "key"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 1041",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements", "editionNote"],
+			"source": "Mutopia Project record Mutopia-2015/09/25-2051 (title Violin Concerto No. 1 - Violin Solo, instrument Violin, names of the three files). Added by the owner's decision of 2026-12-10.",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2051"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Violin Concerto in A minor (Bach)\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Violin_Concerto_in_A_minor_(Bach)"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2015/09/25-2051): meter, upbeat, the first notes and the note values of the parts, read from the ingested data on 2026-12-10",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2051"
+		}
+	]
+}

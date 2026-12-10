@@ -1,0 +1,36 @@
+{
+	"id": "bwv-1017",
+	"catalog": "BWV",
+	"number": "1017",
+	"numberEdition": "BWV2a",
+	"title": "Sonata for violin and harpsichord in C minor",
+	"collection": "Sonatas for violin and harpsichord",
+	"movements": ["First movement", "Second movement", "Third movement", "Fourth movement"],
+	"key": "C minor",
+	"scoring": "Violin and harpsichord",
+	"section": "Chamber music",
+	"whyItMatters": "The six sonatas for violin and harpsichord are in trio form: the violin and the right hand of the harpsichord play the two upper parts over a bass in the left hand. Bach wrote out the keyboard part almost in full, where other sonatas of his time left it to the player. He probably wrote most of the set in Köthen between 1720 and 1723.",
+	"listenFor": "The first movement is a siciliano in 6/8. Violin and harpsichord start together.",
+	"factSources": [
+		{
+			"fields": ["title", "collection", "key", "scoring"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 1017 and the group it stands in",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements"],
+			"source": "Mutopia Project record Mutopia-2010/01/09-1733 (title, instrumentation field and the staves of the score; movements named as the edition names them)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1733"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Six Sonatas for Violin and Harpsichord, BWV 1014–1019\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Six_Sonatas_for_Violin_and_Harpsichord,_BWV_1014%E2%80%931019"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2010/01/09-1733): which parts start and in which bar, upbeat and meter, read from the ingested data on 2026-12-10; the dance type from the Wikipedia article above",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1733"
+		}
+	]
+}

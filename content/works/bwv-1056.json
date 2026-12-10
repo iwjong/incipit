@@ -1,0 +1,36 @@
+{
+	"id": "bwv-1056",
+	"catalog": "BWV",
+	"number": "1056",
+	"numberEdition": "BWV2a",
+	"title": "Concerto for harpsichord and strings in F minor",
+	"movements": ["Arioso"],
+	"key": "",
+	"scoring": "Harpsichord and strings",
+	"section": "Orchestral",
+	"whyItMatters": "Bach's keyboard concertos are for harpsichord, strings and continuo. The slow movement of this one probably comes from a lost oboe concerto; Bach also used it to open the cantata Ich steh mit einem Fuß im Grabe, BWV 156. Its first two and a half bars closely resemble the start of a flute concerto by Telemann.",
+	"listenFor": "The cello has the melody from the first bar, over the piano.",
+	"editionNote": "The app has the slow movement in an arrangement for cello and piano by Sam Franko, known as Arioso. The edition is written in G major.",
+	"factSources": [
+		{
+			"fields": ["title", "scoring"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 1056",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements", "editionNote"],
+			"source": "Mutopia Project record Mutopia-2014/01/19-1902 (title, instrumentation and arranger fields, key in the LilyPond source file). Added by the owner's decision of 2026-12-10 although the edition is an arrangement.",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1902"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Keyboard concertos by Johann Sebastian Bach\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Keyboard_concertos_by_Johann_Sebastian_Bach"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2014/01/19-1902): which parts start and in which bar, meter and the notes of the first canon, read from the ingested data on 2026-12-10",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1902"
+		}
+	]
+}

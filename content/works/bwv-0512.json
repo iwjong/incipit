@@ -1,0 +1,35 @@
+{
+	"id": "bwv-0512",
+	"catalog": "BWV",
+	"number": "512",
+	"numberEdition": "BWV2a",
+	"title": "Gib dich zufrieden",
+	"movements": ["Chorale"],
+	"key": "",
+	"scoring": "",
+	"section": "Songs and arias",
+	"whyItMatters": "This chorale setting is in the second Notebook for Anna Magdalena Bach, the manuscript book of 1725 that Bach gave to his second wife. The notebook has three settings of the same hymn, Gib dich zufrieden und sei stille: BWV 510, 511 and 512.",
+	"listenFor": "There are two lines, a melody and a bass. They start together, on an upbeat.",
+	"factSources": [
+		{
+			"fields": ["title"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 512",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements"],
+			"source": "Mutopia Project record Mutopia-2007/07/24-1010 (title, instrumentation field and the staves of the score; movements named as the edition names them)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1010"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Notebook for Anna Magdalena Bach\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Notebook_for_Anna_Magdalena_Bach"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2007/07/24-1010): which parts start and in which bar, upbeat and meter, read from the ingested data on 2026-12-10",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1010"
+		}
+	]
+}

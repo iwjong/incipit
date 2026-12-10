@@ -1,0 +1,166 @@
+{
+	"id": "bwv-0454-song-m1",
+	"workId": "bwv-0454",
+	"movement": "Song",
+	"measures": [
+		1,
+		4
+	],
+	"role": "opening",
+	"difficulty": 1,
+	"tempoBpm": 70,
+	"timeSig": [
+		3,
+		4
+	],
+	"keyAtStart": "F major",
+	"durationSec": 10.29,
+	"instrument": "voice",
+	"voices": [
+		{
+			"name": "upper",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 69,
+					"v": 0.71
+				},
+				{
+					"t": 1,
+					"d": 1,
+					"midi": 65,
+					"v": 0.71
+				},
+				{
+					"t": 2,
+					"d": 1,
+					"midi": 67,
+					"v": 0.71
+				},
+				{
+					"t": 3,
+					"d": 1,
+					"midi": 69,
+					"v": 0.71
+				},
+				{
+					"t": 4,
+					"d": 1,
+					"midi": 71,
+					"v": 0.71
+				},
+				{
+					"t": 5,
+					"d": 1,
+					"midi": 72,
+					"v": 0.71
+				},
+				{
+					"t": 6,
+					"d": 2,
+					"midi": 72,
+					"v": 0.71
+				},
+				{
+					"t": 8,
+					"d": 1,
+					"midi": 71,
+					"v": 0.71
+				},
+				{
+					"t": 9,
+					"d": 3,
+					"midi": 72,
+					"v": 0.71
+				}
+			]
+		},
+		{
+			"name": "lower",
+			"instrument": "harpsichord",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 41,
+					"v": 0.71
+				},
+				{
+					"t": 1,
+					"d": 1,
+					"midi": 45,
+					"v": 0.71
+				},
+				{
+					"t": 2,
+					"d": 1,
+					"midi": 48,
+					"v": 0.71
+				},
+				{
+					"t": 3,
+					"d": 1,
+					"midi": 53,
+					"v": 0.71
+				},
+				{
+					"t": 4,
+					"d": 0.5,
+					"midi": 52,
+					"v": 0.71
+				},
+				{
+					"t": 4.5,
+					"d": 0.5,
+					"midi": 50,
+					"v": 0.71
+				},
+				{
+					"t": 5,
+					"d": 0.5,
+					"midi": 52,
+					"v": 0.71
+				},
+				{
+					"t": 5.5,
+					"d": 0.5,
+					"midi": 53,
+					"v": 0.71
+				},
+				{
+					"t": 6,
+					"d": 1,
+					"midi": 55,
+					"v": 0.71
+				},
+				{
+					"t": 7,
+					"d": 1,
+					"midi": 53,
+					"v": 0.71
+				},
+				{
+					"t": 8,
+					"d": 1,
+					"midi": 55,
+					"v": 0.71
+				},
+				{
+					"t": 9,
+					"d": 3,
+					"midi": 48,
+					"v": 0.71
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV454/bwv_454/bwv_454.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2106",
+		"license": "Public Domain",
+		"editor": "David McNamara"
+	},
+	"score": 5.22
+}

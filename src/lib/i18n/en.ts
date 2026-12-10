@@ -85,6 +85,11 @@ export const en = {
 	'instrument.violin': 'Violin',
 	'instrument.cello': 'Cello',
 	'instrument.flute': 'Flute',
+	'instrument.viola': 'Viola',
+	'instrument.oboe': 'Oboe',
+	'instrument.bassoon': 'Bassoon',
+	'instrument.trumpet': 'Trumpet',
+	'instrument.horn': 'Horn',
 	'instrument.voice': 'Voice part, played on organ as a substitute',
 
 	'audio.paused': 'Sound is paused.',

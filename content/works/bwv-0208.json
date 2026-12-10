@@ -1,0 +1,41 @@
+{
+	"id": "bwv-0208",
+	"catalog": "BWV",
+	"number": "208",
+	"numberEdition": "BWV2a",
+	"title": "Was mir behagt, ist nur die muntre Jagd",
+	"movements": ["Schafe können sicher weiden"],
+	"key": "",
+	"scoring": "Two flutes, soprano and continuo",
+	"section": "Cantatas",
+	"whyItMatters": "This aria, known in English as Sheep May Safely Graze, is the best-known part of the Hunting Cantata. Bach wrote the cantata in 1713 for the birthday of Duke Christian of Saxe-Weissenfels; it is his earliest surviving secular cantata. The aria is for soprano with two recorders and continuo, and it is often played at weddings.",
+	"listenFor": "The two flutes and the bass start together in 4/4. The voice enters in bar 5.",
+	"editionNote": "The app has one aria of this cantata. Its continuo line plays on the cello samples.",
+	"factSources": [
+		{
+			"fields": ["title"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 208",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements", "scoring", "editionNote"],
+			"source": "Mutopia Project record Mutopia-2011/10/25-1794 (title, instrumentation field and the staves of the score; movements named as the edition names them)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1794"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Was mir behagt, ist nur die muntre Jagd, BWV 208\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Was_mir_behagt,_ist_nur_die_muntre_Jagd,_BWV_208"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Sheep may safely graze\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Sheep_may_safely_graze"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2011/10/25-1794): which parts start and in which bar, upbeat and meter, read from the ingested data on 2026-12-10",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1794"
+		}
+	]
+}

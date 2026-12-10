@@ -1,0 +1,214 @@
+{
+	"id": "bwv-0515-aria-m1",
+	"workId": "bwv-0515",
+	"movement": "Aria",
+	"measures": [
+		1,
+		5
+	],
+	"role": "opening",
+	"difficulty": 1,
+	"tempoBpm": 105,
+	"timeSig": [
+		3,
+		4
+	],
+	"keyAtStart": "D minor",
+	"durationSec": 7.43,
+	"instrument": "voice",
+	"voices": [
+		{
+			"name": "one",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 62,
+					"v": 0.71
+				},
+				{
+					"t": 1,
+					"d": 1,
+					"midi": 62,
+					"v": 0.71
+				},
+				{
+					"t": 2,
+					"d": 1,
+					"midi": 62,
+					"v": 0.71
+				},
+				{
+					"t": 3,
+					"d": 1.5,
+					"midi": 67,
+					"v": 0.71
+				},
+				{
+					"t": 4.5,
+					"d": 0.25,
+					"midi": 69,
+					"v": 0.71
+				},
+				{
+					"t": 4.75,
+					"d": 0.25,
+					"midi": 70,
+					"v": 0.71
+				},
+				{
+					"t": 5,
+					"d": 1,
+					"midi": 69,
+					"v": 0.71
+				},
+				{
+					"t": 6,
+					"d": 1,
+					"midi": 67,
+					"v": 0.71
+				},
+				{
+					"t": 7,
+					"d": 0.5,
+					"midi": 65,
+					"v": 0.71
+				},
+				{
+					"t": 7.5,
+					"d": 0.5,
+					"midi": 64,
+					"v": 0.71
+				},
+				{
+					"t": 8,
+					"d": 1,
+					"midi": 69,
+					"v": 0.71
+				},
+				{
+					"t": 9,
+					"d": 1,
+					"midi": 65,
+					"v": 0.71
+				},
+				{
+					"t": 10,
+					"d": 0.5,
+					"midi": 64,
+					"v": 0.71
+				},
+				{
+					"t": 10.5,
+					"d": 0.5,
+					"midi": 65,
+					"v": 0.71
+				},
+				{
+					"t": 11,
+					"d": 1,
+					"midi": 62,
+					"v": 0.71
+				},
+				{
+					"t": 12,
+					"d": 1,
+					"midi": 65,
+					"v": 0.71
+				}
+			]
+		},
+		{
+			"name": "two",
+			"instrument": "harpsichord",
+			"notes": [
+				{
+					"t": 0,
+					"d": 1,
+					"midi": 50,
+					"v": 0.71
+				},
+				{
+					"t": 1,
+					"d": 1,
+					"midi": 62,
+					"v": 0.71
+				},
+				{
+					"t": 2,
+					"d": 1,
+					"midi": 60,
+					"v": 0.71
+				},
+				{
+					"t": 3,
+					"d": 1,
+					"midi": 58,
+					"v": 0.71
+				},
+				{
+					"t": 4,
+					"d": 1,
+					"midi": 52,
+					"v": 0.71
+				},
+				{
+					"t": 5,
+					"d": 1,
+					"midi": 53,
+					"v": 0.71
+				},
+				{
+					"t": 6,
+					"d": 1,
+					"midi": 55,
+					"v": 0.71
+				},
+				{
+					"t": 7,
+					"d": 1,
+					"midi": 57,
+					"v": 0.71
+				},
+				{
+					"t": 8,
+					"d": 1,
+					"midi": 45,
+					"v": 0.71
+				},
+				{
+					"t": 9,
+					"d": 1,
+					"midi": 50,
+					"v": 0.71
+				},
+				{
+					"t": 10,
+					"d": 1,
+					"midi": 45,
+					"v": 0.71
+				},
+				{
+					"t": 11,
+					"d": 1,
+					"midi": 41,
+					"v": 0.71
+				},
+				{
+					"t": 12,
+					"d": 1,
+					"midi": 38,
+					"v": 0.71
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV515/anna-magdalena-20a/anna-magdalena-20a.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=78",
+		"license": "Public Domain",
+		"editor": "Allen Garvin"
+	},
+	"score": 4.901
+}

@@ -1,0 +1,36 @@
+{
+	"id": "bwv-0232",
+	"catalog": "BWV",
+	"number": "232",
+	"numberEdition": "BWV2a",
+	"title": "Mass in B minor",
+	"movements": ["Aria"],
+	"key": "",
+	"scoring": "Bass voice, horn, two bassoons and continuo",
+	"section": "Masses and Magnificat",
+	"whyItMatters": "The Mass in B minor sets the whole text of the Mass. Bach completed it in 1749, the year before he died, and built much of it on earlier music of his own. The app has the bass aria Quoniam tu solus sanctus, which is in D major and has solo parts for a hunting horn and two bassoons.",
+	"listenFor": "The aria is in 3/4. Horn, bassoons and bass line start together; the voice enters in bar 13.",
+	"editionNote": "The app has one aria of the Mass. The aria is in D major. The continuo line plays on the cello samples.",
+	"factSources": [
+		{
+			"fields": ["title"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 232",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements", "scoring", "editionNote"],
+			"source": "Mutopia Project record Mutopia-2008/06/15-1462 (title, instrumentation field and the staves of the score)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1462"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Mass in B minor\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Mass_in_B_minor"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2008/06/15-1462): which parts start and in which bar, and the upbeat, read from the ingested data on 2026-12-10; the meter from the Wikipedia article above",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1462"
+		}
+	]
+}

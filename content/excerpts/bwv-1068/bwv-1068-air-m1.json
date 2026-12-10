@@ -1,0 +1,135 @@
+{
+	"id": "bwv-1068-air-m1",
+	"workId": "bwv-1068",
+	"movement": "Air",
+	"measures": [
+		1,
+		2
+	],
+	"role": "opening",
+	"difficulty": 1,
+	"tempoBpm": 30,
+	"timeSig": [
+		4,
+		4
+	],
+	"keyAtStart": "D major",
+	"durationSec": 10,
+	"instrument": "violin",
+	"voices": [
+		{
+			"name": "Part 0",
+			"notes": [
+				{
+					"t": 0,
+					"d": 4.5,
+					"midi": 78,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "Part 1",
+			"notes": [
+				{
+					"t": 0,
+					"d": 5,
+					"midi": 74,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "Part 2",
+			"instrument": "viola",
+			"notes": [
+				{
+					"t": 0,
+					"d": 2,
+					"midi": 69,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 2,
+					"midi": 71,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 1,
+					"midi": 59,
+					"v": 1
+				}
+			]
+		},
+		{
+			"name": "Part 3",
+			"instrument": "cello",
+			"notes": [
+				{
+					"t": 0,
+					"d": 0.5,
+					"midi": 50,
+					"v": 1
+				},
+				{
+					"t": 0.5,
+					"d": 0.5,
+					"midi": 62,
+					"v": 1
+				},
+				{
+					"t": 1,
+					"d": 0.5,
+					"midi": 61,
+					"v": 1
+				},
+				{
+					"t": 1.5,
+					"d": 0.5,
+					"midi": 49,
+					"v": 1
+				},
+				{
+					"t": 2,
+					"d": 0.5,
+					"midi": 47,
+					"v": 1
+				},
+				{
+					"t": 2.5,
+					"d": 0.5,
+					"midi": 59,
+					"v": 1
+				},
+				{
+					"t": 3,
+					"d": 0.5,
+					"midi": 57,
+					"v": 1
+				},
+				{
+					"t": 3.5,
+					"d": 0.5,
+					"midi": 45,
+					"v": 1
+				},
+				{
+					"t": 4,
+					"d": 0.5,
+					"midi": 43,
+					"v": 1
+				}
+			]
+		}
+	],
+	"source": {
+		"file": "mutopia/BachJS/BWV1068/bach-air/bach-air-mids.zip#bach-air-score.mid",
+		"origin": "Mutopia Project",
+		"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=242",
+		"license": "Creative Commons Attribution-ShareAlike 3.0",
+		"editor": "jeff covey"
+	},
+	"score": 3.687
+}

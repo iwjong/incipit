@@ -1,0 +1,35 @@
+{
+	"id": "bwv-0230",
+	"catalog": "BWV",
+	"number": "230",
+	"numberEdition": "BWV2a",
+	"title": "Lobet den Herrn, alle Heiden",
+	"movements": ["Lobet den Herrn, alle Heiden"],
+	"key": "",
+	"scoring": "Four voices (SATB) and continuo",
+	"section": "Motets",
+	"whyItMatters": "This motet sets the first two verses of Psalm 117. When it was written is not known, and some scholars doubt that Bach wrote it. It is the only one of the motets BWV 225 to 231 for four voices; most of the others are for double choir.",
+	"listenFor": "The voices enter one after another: the first alone, the second in bar 2, the third in bar 5 and the fourth in bar 6.",
+	"factSources": [
+		{
+			"fields": ["title"],
+			"source": "Wikipedia, Bach-Werke-Verzeichnis, list entry BWV 230",
+			"url": "https://en.wikipedia.org/wiki/Bach-Werke-Verzeichnis#List_of_compositions_by_BWV_number"
+		},
+		{
+			"fields": ["movements", "scoring"],
+			"source": "Mutopia Project record Mutopia-2009/03/09-1642 (title, instrumentation field and the staves of the score; movements named as the edition names them)",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1642"
+		},
+		{
+			"fields": ["whyItMatters"],
+			"source": "Wikipedia, \"Lobet den Herrn, alle Heiden, BWV 230\", read on 2026-12-10",
+			"url": "https://en.wikipedia.org/wiki/Lobet_den_Herrn,_alle_Heiden,_BWV_230"
+		},
+		{
+			"fields": ["listenFor"],
+			"source": "The notes of the edition the app plays (Mutopia Project record Mutopia-2009/03/09-1642): which parts start and in which bar, upbeat and meter, read from the ingested data on 2026-12-10",
+			"url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1642"
+		}
+	]
+}

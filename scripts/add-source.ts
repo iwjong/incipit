@@ -26,6 +26,8 @@ const { values, positionals } = parseArgs({
 		order: { type: 'string' },
 		instrument: { type: 'string' },
 		entry: { type: 'string' },
+		/** Repeatable: "Track name=instrument" for a track that is not the main instrument. */
+		track: { type: 'string', multiple: true },
 		id: { type: 'string' }
 	}
 });
@@ -36,6 +38,14 @@ if (!path || !values.work || !values.movement || !values.order || !values.instru
 	process.exit(2);
 }
 const instrument = InstrumentId.parse(values.instrument);
+const tracks = values.track?.length
+	? Object.fromEntries(
+			values.track.map((pair) => {
+				const at = pair.lastIndexOf('=');
+				return [pair.slice(0, at), InstrumentId.parse(pair.slice(at + 1))];
+			})
+		)
+	: undefined;
 const order = Number(values.order);
 const id = values.id ?? `${values.work}-${order}`;
 const base = `${MUTOPIA_FTP}${path}/`;
@@ -84,6 +94,7 @@ const source: Source = {
 	movement: values.movement,
 	order,
 	...(values.entry ? { entry: values.entry } : {}),
+	...(tracks ? { tracks } : {}),
 	instrument,
 	origin: 'Mutopia Project',
 	page: pieceInfoUrl(record.id) ?? base,

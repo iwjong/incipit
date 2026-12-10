@@ -20,7 +20,7 @@ test('the BWV tab lists every catalog section; a work opens from the Library', a
 test('the Library searches and filters by section and key', async ({ page }) => {
 	await page.goto('library');
 	const rows = page.locator('.works li');
-	await expect(rows).toHaveCount(190);
+	await expect(rows).toHaveCount(223);
 	await page.getByRole('searchbox').fill('bwv 1007');
 	await expect(rows).toHaveCount(1);
 	await expect(rows.first()).toContainText('Cello Suite No. 1');

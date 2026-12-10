@@ -1,6 +1,679 @@
 {
 	"sources": [
 		{
+			"id": "bwv-0016-5",
+			"workId": "bwv-0016",
+			"movement": "Geliebter Jesu",
+			"order": 5,
+			"entry": "score.mid",
+			"instrument": "voice",
+			"tracks": {
+				"Part 0": "viola",
+				"Part 3": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1695",
+			"pieceId": "Mutopia-2009/09/05-1695",
+			"license": "Creative Commons Attribution 3.0",
+			"editor": "Ben Stewart",
+			"edition": "Hauptmann, 1852. Bach Gesellschaft Volume 2.",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV16/Cantata_16_no_5/Cantata_16_no_5.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV16/Cantata_16_no_5/Cantata_16_no_5.rdf",
+					"role": "metadata",
+					"sha256": "d6bf37cc9dcf77ca1d024ef365e8da78052882eb0a4a4b4ed72b0e854d8756af"
+				},
+				{
+					"name": "mutopia/BachJS/BWV16/Cantata_16_no_5/Cantata_16_no_5-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV16/Cantata_16_no_5/Cantata_16_no_5-mids.zip",
+					"role": "archive",
+					"sha256": "2f30b123cbc6bf699a670fda6398d790a26090207b212a488cea717cb917cd4d"
+				},
+				{
+					"name": "mutopia/BachJS/BWV16/Cantata_16_no_5/Cantata_16_no_5-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV16/Cantata_16_no_5/Cantata_16_no_5-lys.zip",
+					"role": "archive",
+					"sha256": "0e62e811dde397362329f477161b2a6e3e172a70d3d255ff9f7a1931fb53cca3"
+				}
+			]
+		},
+		{
+			"id": "bwv-0036b-1",
+			"workId": "bwv-0036b",
+			"movement": "First movement",
+			"order": 1,
+			"entry": "bwv0036b_01.mid",
+			"instrument": "voice",
+			"tracks": {
+				"Part 0": "flute",
+				"Part 1": "oboe",
+				"Part 2": "violin",
+				"Part 3": "violin",
+				"Part 4": "viola",
+				"Part 9": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2145",
+			"pieceId": "Mutopia-2016/11/09-2145",
+			"license": "Creative Commons Attribution-ShareAlike 4.0",
+			"editor": "Tim Schellenberg",
+			"edition": "Breitkopf & Härtel, Leipzig, 1887; Tanubach",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV36b/bwv0036b/bwv0036b.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV36b/bwv0036b/bwv0036b.rdf",
+					"role": "metadata",
+					"sha256": "3d7419610e7290712cc372ebe4350c8a7c743501918004d2cb8bef2b13db8556"
+				},
+				{
+					"name": "mutopia/BachJS/BWV36b/bwv0036b/bwv0036b-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV36b/bwv0036b/bwv0036b-mids.zip",
+					"role": "archive",
+					"sha256": "daff24c2ee09af749e332eae9466e1b1167fd5b7c208dda608aa1b89f15aebc1"
+				},
+				{
+					"name": "mutopia/BachJS/BWV36b/bwv0036b/bwv0036b-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV36b/bwv0036b/bwv0036b-lys.zip",
+					"role": "archive",
+					"sha256": "a4a5746565fa9f3b13c8e1e53243033fe125e904ac9186276e9cc16dea3201c7"
+				}
+			]
+		},
+		{
+			"id": "bwv-0208-9",
+			"workId": "bwv-0208",
+			"movement": "Schafe können sicher weiden",
+			"order": 9,
+			"instrument": "voice",
+			"tracks": {
+				"Part 0": "flute",
+				"Part 1": "flute",
+				"Part 3": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1794",
+			"pieceId": "Mutopia-2011/10/25-1794",
+			"license": "Public Domain",
+			"editor": "Jeremy Visser",
+			"edition": "Breitkopf & Härtel, 1881",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV208/Sheep/Sheep.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV208/Sheep/Sheep.rdf",
+					"role": "metadata",
+					"sha256": "8503d99b0c61abc19c8a15616d01bbfe61cb167b79a49deae8d5172619faf2ef"
+				},
+				{
+					"name": "mutopia/BachJS/BWV208/Sheep/Sheep.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV208/Sheep/Sheep.mid",
+					"role": "midi",
+					"sha256": "671d16499293e7911cbd717d68fbcc09f122d1195fb2349924c7b9409c4eec1f"
+				},
+				{
+					"name": "mutopia/BachJS/BWV208/Sheep/Sheep.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV208/Sheep/Sheep.ly",
+					"role": "lilypond",
+					"sha256": "843683fc24f864dc36b05ce5f56280f906e5c29538f49f3b9eeb60a84a2b95b0"
+				}
+			]
+		},
+		{
+			"id": "bwv-0230-1",
+			"workId": "bwv-0230",
+			"movement": "Lobet den Herrn, alle Heiden",
+			"order": 1,
+			"instrument": "voice",
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1642",
+			"pieceId": "Mutopia-2009/03/09-1642",
+			"license": "Public Domain",
+			"editor": "Dieter Leber",
+			"edition": "Edition Peters, 4592",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV230/bach_BWV_230_Lobet_den_Herrn_alle_Heiden/bach_BWV_230_Lobet_den_Herrn_alle_Heiden.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV230/bach_BWV_230_Lobet_den_Herrn_alle_Heiden/bach_BWV_230_Lobet_den_Herrn_alle_Heiden.rdf",
+					"role": "metadata",
+					"sha256": "ad82d8c07e8a6779f0fbd56b7a0f7d40502d67d3b4abac408de549eb6a9ca970"
+				},
+				{
+					"name": "mutopia/BachJS/BWV230/bach_BWV_230_Lobet_den_Herrn_alle_Heiden/bach_BWV_230_Lobet_den_Herrn_alle_Heiden.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV230/bach_BWV_230_Lobet_den_Herrn_alle_Heiden/bach_BWV_230_Lobet_den_Herrn_alle_Heiden.mid",
+					"role": "midi",
+					"sha256": "1fc3761e6b8107aaa2f7675346c73b96d4f899bd459c41f8f0872da3245099f5"
+				},
+				{
+					"name": "mutopia/BachJS/BWV230/bach_BWV_230_Lobet_den_Herrn_alle_Heiden/bach_BWV_230_Lobet_den_Herrn_alle_Heiden.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV230/bach_BWV_230_Lobet_den_Herrn_alle_Heiden/bach_BWV_230_Lobet_den_Herrn_alle_Heiden.ly",
+					"role": "lilypond",
+					"sha256": "050cf190d6d8e93de89a336869ef59a8253f18c42ea2140f169cd6b9f2100d7b"
+				}
+			]
+		},
+		{
+			"id": "bwv-0232-1",
+			"workId": "bwv-0232",
+			"movement": "Aria",
+			"order": 1,
+			"instrument": "voice",
+			"tracks": {
+				"Part 1": "horn",
+				"Part 2": "bassoon",
+				"Part 3": "bassoon",
+				"Part 5": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1462",
+			"pieceId": "Mutopia-2008/06/15-1462",
+			"license": "Creative Commons Attribution-ShareAlike 3.0",
+			"editor": "Jay Anderson",
+			"edition": "BGA Band 6 pp.118-125, 1900",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV232/BachBMinorMass/BachBMinorMass.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV232/BachBMinorMass/BachBMinorMass.rdf",
+					"role": "metadata",
+					"sha256": "ef66e9e60f56e7980e888744dd19c9485740d93899d2458d33a5d4523482cb58"
+				},
+				{
+					"name": "mutopia/BachJS/BWV232/BachBMinorMass/BachBMinorMass.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV232/BachBMinorMass/BachBMinorMass.mid",
+					"role": "midi",
+					"sha256": "060dec8b7b2cd209d7715f320beb82782d998223d94dc2e6c4ac7ee72b4a80e4"
+				},
+				{
+					"name": "mutopia/BachJS/BWV232/BachBMinorMass/BachBMinorMass-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV232/BachBMinorMass/BachBMinorMass-lys.zip",
+					"role": "archive",
+					"sha256": "c840a3705d69b4b7bbed6de821c32cbaa8ba4b3f4c259326848a97c606194215"
+				}
+			]
+		},
+		{
+			"id": "bwv-0248-12",
+			"workId": "bwv-0248",
+			"movement": "Brich an, o schönes Morgenlicht",
+			"order": 12,
+			"instrument": "voice",
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1900",
+			"pieceId": "Mutopia-2016/04/22-1900",
+			"license": "Creative Commons Attribution-ShareAlike 4.0",
+			"editor": "Joram Berger",
+			"edition": "Breitkopf & Härtel, Leipzig, 1856",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV248/Bach_BrichAn/Bach_BrichAn.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV248/Bach_BrichAn/Bach_BrichAn.rdf",
+					"role": "metadata",
+					"sha256": "df68fbcb2992bf6ffb713c5c54eccb69c7244d406a09bfff645165ba75fd76a1"
+				},
+				{
+					"name": "mutopia/BachJS/BWV248/Bach_BrichAn/Bach_BrichAn.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV248/Bach_BrichAn/Bach_BrichAn.mid",
+					"role": "midi",
+					"sha256": "759990c26653309cb7e0bdd47b6b269af9a6f39ed1411c234092390fa6b2823f"
+				},
+				{
+					"name": "mutopia/BachJS/BWV248/Bach_BrichAn/Bach_BrichAn.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV248/Bach_BrichAn/Bach_BrichAn.ly",
+					"role": "lilypond",
+					"sha256": "a138e8cb5d276f24234635befc0a90c9ebdcb62a81fba4e37167938a2256cbac"
+				}
+			]
+		},
+		{
+			"id": "bwv-0259-1",
+			"workId": "bwv-0259",
+			"movement": "Chorale",
+			"order": 1,
+			"instrument": "voice",
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2126",
+			"pieceId": "Mutopia-2016/07/12-2126",
+			"license": "Creative Commons Attribution-ShareAlike 4.0",
+			"editor": "Tomasz Tokarski",
+			"edition": "Johann Philipp Kirnberger, Carl Philipp Emanuel Bach",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV259/bwv-259/bwv-259.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV259/bwv-259/bwv-259.rdf",
+					"role": "metadata",
+					"sha256": "eafa395d7f7ee54131bd18de091c2943f95fc6367d7c4b6588fadcf4a4d6f8b6"
+				},
+				{
+					"name": "mutopia/BachJS/BWV259/bwv-259/bwv-259.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV259/bwv-259/bwv-259.mid",
+					"role": "midi",
+					"sha256": "a8142c537000308336635400d130667eb79cfc2c70ce8d7432aa63a7f5f66294"
+				},
+				{
+					"name": "mutopia/BachJS/BWV259/bwv-259/bwv-259.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV259/bwv-259/bwv-259.ly",
+					"role": "lilypond",
+					"sha256": "4604574b8cc197b9f0018dabe6185eff935221a5ca814deef73d9d87617f184e"
+				}
+			]
+		},
+		{
+			"id": "bwv-0264-1",
+			"workId": "bwv-0264",
+			"movement": "Chorale",
+			"order": 1,
+			"instrument": "voice",
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1529",
+			"pieceId": "Mutopia-2016/05/18-1529",
+			"license": "Creative Commons Attribution-ShareAlike 4.0",
+			"editor": "Urs Metzger",
+			"edition": "Bach-Gesellschaft Ausgabe, Band 39, Breitkopf und Härtel, 1892 and Antonio Armendariz 2007",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV264/bwv-264/bwv-264.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV264/bwv-264/bwv-264.rdf",
+					"role": "metadata",
+					"sha256": "60399cf897573df8d90db4cde87cd73c57fe25ce92649a825d32b77f8726d833"
+				},
+				{
+					"name": "mutopia/BachJS/BWV264/bwv-264/bwv-264.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV264/bwv-264/bwv-264.mid",
+					"role": "midi",
+					"sha256": "06a68dd5a6d27aee1ca4b8488bf2cbbce984bd44155c88671b118a5d11de2754"
+				},
+				{
+					"name": "mutopia/BachJS/BWV264/bwv-264/bwv-264.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV264/bwv-264/bwv-264.ly",
+					"role": "lilypond",
+					"sha256": "87476929d94b0d22896d089e24d361ecebee0c496c1697fe8f814cce2ac921cd"
+				}
+			]
+		},
+		{
+			"id": "bwv-0269-1",
+			"workId": "bwv-0269",
+			"movement": "Chorale",
+			"order": 1,
+			"instrument": "voice",
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=378",
+			"pieceId": "Mutopia-2013/03/22-378",
+			"license": "Public Domain",
+			"editor": "Laurent Ducos",
+			"edition": "Editions de J.P Kimberger - C.P.E Bach",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV269/bwv_269/bwv_269.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV269/bwv_269/bwv_269.rdf",
+					"role": "metadata",
+					"sha256": "65ab8bb7a3e9352fd0e9bf8ebbae6f01be2431149ceda5da40e163b18fd944d6"
+				},
+				{
+					"name": "mutopia/BachJS/BWV269/bwv_269/bwv_269.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV269/bwv_269/bwv_269.mid",
+					"role": "midi",
+					"sha256": "783a5a944f28030876a84c753a47abeeff93c56adb6a3dd7c396d06e07184d10"
+				},
+				{
+					"name": "mutopia/BachJS/BWV269/bwv_269/bwv_269.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV269/bwv_269/bwv_269.ly",
+					"role": "lilypond",
+					"sha256": "0ea1f87843ff2da5b4bc31e0ba711a015256268ef722996dc0f08e05ab215028"
+				}
+			]
+		},
+		{
+			"id": "bwv-0277-1",
+			"workId": "bwv-0277",
+			"movement": "Chorale",
+			"order": 1,
+			"instrument": "voice",
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2006",
+			"pieceId": "Mutopia-2015/04/03-2006",
+			"license": "Creative Commons Attribution-ShareAlike 4.0",
+			"editor": "Tim Schellenberg",
+			"edition": "Breitkopf & Härtel, Leipzig, 1875",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV277/Bach_ChristLag/Bach_ChristLag.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV277/Bach_ChristLag/Bach_ChristLag.rdf",
+					"role": "metadata",
+					"sha256": "b94c8c0bd0cb5cf1c243045a887c17af44dea64826700bdc0d796d1f9785f295"
+				},
+				{
+					"name": "mutopia/BachJS/BWV277/Bach_ChristLag/Bach_ChristLag.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV277/Bach_ChristLag/Bach_ChristLag.mid",
+					"role": "midi",
+					"sha256": "a56c2fd1f2a4903a7abbdc3602249bcdb1ffbb73c392df175a4ae64fec3a9971"
+				},
+				{
+					"name": "mutopia/BachJS/BWV277/Bach_ChristLag/Bach_ChristLag.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV277/Bach_ChristLag/Bach_ChristLag.ly",
+					"role": "lilypond",
+					"sha256": "b0fee3ea8f4a1a0fc8b01da558484cd5d7bbf8b406d886c2ae6dd9d9cd169d78"
+				}
+			]
+		},
+		{
+			"id": "bwv-0347-1",
+			"workId": "bwv-0347",
+			"movement": "Chorale",
+			"order": 1,
+			"instrument": "voice",
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=379",
+			"pieceId": "Mutopia-2016/04/25-379",
+			"license": "Public Domain",
+			"editor": "Laurent Ducos",
+			"edition": "Editions de J.P Kimberger - C.P.E Bach",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV347/bwv347/bwv347.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV347/bwv347/bwv347.rdf",
+					"role": "metadata",
+					"sha256": "1d81bb5876adb065f66e0a52c13254506f2fa7050a1f85f3dc30d2ab0f0bc6db"
+				},
+				{
+					"name": "mutopia/BachJS/BWV347/bwv347/bwv347.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV347/bwv347/bwv347.mid",
+					"role": "midi",
+					"sha256": "0063beea94fbe0db31ce9dbee1a3a07c7e361322724b4190d80ff63ea817bb11"
+				},
+				{
+					"name": "mutopia/BachJS/BWV347/bwv347/bwv347.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV347/bwv347/bwv347.ly",
+					"role": "lilypond",
+					"sha256": "6d6f6fd1b18c1ca3425345168b2e244fe5403c6d14ed7e65ce3b0ee256c336a5"
+				}
+			]
+		},
+		{
+			"id": "bwv-0454-1",
+			"workId": "bwv-0454",
+			"movement": "Song",
+			"order": 1,
+			"instrument": "voice",
+			"tracks": {
+				"lower": "harpsichord"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2106",
+			"pieceId": "Mutopia-2016/04/09-2106",
+			"license": "Public Domain",
+			"editor": "David McNamara",
+			"edition": "Franz Wullner edition, 1893 (on IMSLP)",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV454/bwv_454/bwv_454.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV454/bwv_454/bwv_454.rdf",
+					"role": "metadata",
+					"sha256": "824cbfb45220378d3d490275d12f540b9630c4fd1483407b964d11fc8ce1d6b7"
+				},
+				{
+					"name": "mutopia/BachJS/BWV454/bwv_454/bwv_454.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV454/bwv_454/bwv_454.mid",
+					"role": "midi",
+					"sha256": "aa1eb3d5952403b37b5c5f2f441b040b73cbff0c3cd1069d1fb3ec88c4b81107"
+				},
+				{
+					"name": "mutopia/BachJS/BWV454/bwv_454/bwv_454.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV454/bwv_454/bwv_454.ly",
+					"role": "lilypond",
+					"sha256": "ea39ffd48894df53a64559de9c3a6aa9cf1fa7ae472e05e3428813c240406ee5"
+				}
+			]
+		},
+		{
+			"id": "bwv-0462-1",
+			"workId": "bwv-0462",
+			"movement": "Song",
+			"order": 1,
+			"instrument": "voice",
+			"tracks": {
+				"lower": "harpsichord"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2009",
+			"pieceId": "Mutopia-2016/02/17-2009",
+			"license": "Public Domain",
+			"editor": "David McNamara",
+			"edition": "Franz Wullner edition, 1893 (on IMSLP)",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV462/bwv_462/bwv_462.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV462/bwv_462/bwv_462.rdf",
+					"role": "metadata",
+					"sha256": "46b369f9b11c8f7d0706e5f503373bdfe8caa42b88d04ad3ad00d6ad0c6b218d"
+				},
+				{
+					"name": "mutopia/BachJS/BWV462/bwv_462/bwv_462.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV462/bwv_462/bwv_462.mid",
+					"role": "midi",
+					"sha256": "5c12f0a6f778a12dc06d7a37556eb8dea563f95a0d941a18163c4b41d088049b"
+				},
+				{
+					"name": "mutopia/BachJS/BWV462/bwv_462/bwv_462.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV462/bwv_462/bwv_462.ly",
+					"role": "lilypond",
+					"sha256": "fecf8113d5eb256e1773c16b265ac0544f55946b2bf87d108ccb02963258e87f"
+				}
+			]
+		},
+		{
+			"id": "bwv-0508-1",
+			"workId": "bwv-0508",
+			"movement": "Aria",
+			"order": 1,
+			"instrument": "trumpet",
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=257",
+			"pieceId": "Mutopia-2007/07/08-257",
+			"license": "Public Domain",
+			"editor": "Shamim Mohamed",
+			"edition": "Transcribed",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV508/BistDuBeiMir/BistDuBeiMir.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV508/BistDuBeiMir/BistDuBeiMir.rdf",
+					"role": "metadata",
+					"sha256": "60133584fc2a6998982c990388699dc75ae2433eeacc7b366520cbfb1b16de26"
+				},
+				{
+					"name": "mutopia/BachJS/BWV508/BistDuBeiMir/BistDuBeiMir.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV508/BistDuBeiMir/BistDuBeiMir.mid",
+					"role": "midi",
+					"sha256": "1d4da07da3e60855122b7b7bae24a045b19a7d70ce9f9511a55b847e6a68a701"
+				},
+				{
+					"name": "mutopia/BachJS/BWV508/BistDuBeiMir/BistDuBeiMir.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV508/BistDuBeiMir/BistDuBeiMir.ly",
+					"role": "lilypond",
+					"sha256": "895e8ccfbf6428afb9b8f700ca31e19e5a0db813eb85eda63a99321d6208357d"
+				}
+			]
+		},
+		{
+			"id": "bwv-0510-1",
+			"workId": "bwv-0510",
+			"movement": "Chorale",
+			"order": 1,
+			"instrument": "voice",
+			"tracks": {
+				"lower": "harpsichord"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1006",
+			"pieceId": "Mutopia-2007/07/22-1006",
+			"license": "Public Domain",
+			"editor": "Steven McDougall",
+			"edition": "Bach-Gesellschaft Ausgabe 1851-1899 Band 43 (1894)",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV510/BWV-510/BWV-510.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV510/BWV-510/BWV-510.rdf",
+					"role": "metadata",
+					"sha256": "0ba963bfe97707fd9ad5cd3ef23497c1d2a2d2f44d7e7118500a04464eafb106"
+				},
+				{
+					"name": "mutopia/BachJS/BWV510/BWV-510/BWV-510.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV510/BWV-510/BWV-510.mid",
+					"role": "midi",
+					"sha256": "e93083ac39271b0be37c7ee4c4885e7a9beb728a005e581d1a64139e157be500"
+				},
+				{
+					"name": "mutopia/BachJS/BWV510/BWV-510/BWV-510.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV510/BWV-510/BWV-510.ly",
+					"role": "lilypond",
+					"sha256": "3e0685079dbda2de8103c553988b456a5e78f6a0a95785642790d015af31fb17"
+				}
+			]
+		},
+		{
+			"id": "bwv-0511-1",
+			"workId": "bwv-0511",
+			"movement": "Chorale",
+			"order": 1,
+			"instrument": "voice",
+			"tracks": {
+				"lower": "harpsichord"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1009",
+			"pieceId": "Mutopia-2007/07/24-1009",
+			"license": "Public Domain",
+			"editor": "Steven McDougall",
+			"edition": "Bach-Gesellschaft Ausgabe 1851-1899 Band 43 (1894)",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV511/BWV-511/BWV-511.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV511/BWV-511/BWV-511.rdf",
+					"role": "metadata",
+					"sha256": "3e47563a3c4c8f6ce830872ebaf6b7494f0deb130aa4942f31b7f0c9d96e6de5"
+				},
+				{
+					"name": "mutopia/BachJS/BWV511/BWV-511/BWV-511.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV511/BWV-511/BWV-511.mid",
+					"role": "midi",
+					"sha256": "a7513a1e8d877766e56be2466019c29d14e3283acc5b899c5b3b48e756a93d7c"
+				},
+				{
+					"name": "mutopia/BachJS/BWV511/BWV-511/BWV-511.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV511/BWV-511/BWV-511.ly",
+					"role": "lilypond",
+					"sha256": "69bfe5f5e137d1c2e78135be66994c8175f42eb62b09c4245c2e1d3a67945001"
+				}
+			]
+		},
+		{
+			"id": "bwv-0512-1",
+			"workId": "bwv-0512",
+			"movement": "Chorale",
+			"order": 1,
+			"instrument": "voice",
+			"tracks": {
+				"lower": "harpsichord"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1010",
+			"pieceId": "Mutopia-2007/07/24-1010",
+			"license": "Public Domain",
+			"editor": "Steven McDougall",
+			"edition": "Bach-Gesellschaft Ausgabe 1851-1899 Band 43 (1894)",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV512/BWV-512/BWV-512.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV512/BWV-512/BWV-512.rdf",
+					"role": "metadata",
+					"sha256": "51c9164a0d1f8024387d4e6cd15d2d29de422f2597ad505c329a94e2e62fec38"
+				},
+				{
+					"name": "mutopia/BachJS/BWV512/BWV-512/BWV-512.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV512/BWV-512/BWV-512.mid",
+					"role": "midi",
+					"sha256": "5bca43e0037df5104a2f7b9498c8ff3bb694082febfd24c52d99913b5afbf762"
+				},
+				{
+					"name": "mutopia/BachJS/BWV512/BWV-512/BWV-512.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV512/BWV-512/BWV-512.ly",
+					"role": "lilypond",
+					"sha256": "a600a0eea7a53dc505a683f6fa85f5fe9e091288cd051258b53ef63aa51a6258"
+				}
+			]
+		},
+		{
+			"id": "bwv-0515-1",
+			"workId": "bwv-0515",
+			"movement": "Aria",
+			"order": 1,
+			"instrument": "voice",
+			"tracks": {
+				"two": "harpsichord"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=78",
+			"pieceId": "Mutopia-2013/01/22-78",
+			"license": "Public Domain",
+			"editor": "Allen Garvin",
+			"edition": "Bach-Gesellschaft",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV515/anna-magdalena-20a/anna-magdalena-20a.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV515/anna-magdalena-20a/anna-magdalena-20a.rdf",
+					"role": "metadata",
+					"sha256": "f3bf475c3212e18f4e5e7cb27756c824e611681b16abc1aed376247c0f889113"
+				},
+				{
+					"name": "mutopia/BachJS/BWV515/anna-magdalena-20a/anna-magdalena-20a.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV515/anna-magdalena-20a/anna-magdalena-20a.mid",
+					"role": "midi",
+					"sha256": "2c96998eabb6e77007ec4278cf4747f4dfa7df19436401eaedc8062c6164a04f"
+				},
+				{
+					"name": "mutopia/BachJS/BWV515/anna-magdalena-20a/anna-magdalena-20a.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV515/anna-magdalena-20a/anna-magdalena-20a.ly",
+					"role": "lilypond",
+					"sha256": "67c8372fd1c8a748f4ea4b9309298f35e1fdb6563bc5129cf462f2bfcd162db2"
+				}
+			]
+		},
+		{
+			"id": "bwv-0516-1",
+			"workId": "bwv-0516",
+			"movement": "Aria",
+			"order": 1,
+			"instrument": "voice",
+			"tracks": {
+				"lowerstaff": "harpsichord"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1622",
+			"pieceId": "Mutopia-2009/01/12-1622",
+			"license": "Public Domain",
+			"editor": "Steven McDougall",
+			"edition": "Bach-Gesellschaft Ausgabe 1851-1899 Band 43 (1894)",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV516/BWV-516/BWV-516.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV516/BWV-516/BWV-516.rdf",
+					"role": "metadata",
+					"sha256": "10d5b9fdf8f7cbde6584b1e9a59593265e8350c3c625b27cf6e9a3417cd4fda1"
+				},
+				{
+					"name": "mutopia/BachJS/BWV516/BWV-516/BWV-516.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV516/BWV-516/BWV-516.mid",
+					"role": "midi",
+					"sha256": "ca9a940503121e0037877a3f91be9a83fa6cbfdfb59005fdef40f5264ae4f6b0"
+				},
+				{
+					"name": "mutopia/BachJS/BWV516/BWV-516/BWV-516.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV516/BWV-516/BWV-516.ly",
+					"role": "lilypond",
+					"sha256": "6421d60646ae02fe79e4df5c825c75c6f5f1f3ceb659d16f4fca70f2954003dc"
+				}
+			]
+		},
+		{
 			"id": "bwv-0528-1",
 			"workId": "bwv-0528",
 			"movement": "Adagio",
@@ -10013,6 +10686,1120 @@
 			]
 		},
 		{
+			"id": "bwv-1017-1",
+			"workId": "bwv-1017",
+			"movement": "First movement",
+			"order": 1,
+			"entry": "bwv1017.mid",
+			"instrument": "harpsichord",
+			"tracks": {
+				"Violino.": "violin"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1733",
+			"pieceId": "Mutopia-2010/01/09-1733",
+			"license": "Public Domain",
+			"editor": "Ryan Prince",
+			"edition": "Leipzig: Breitkopf & Härtel, (1860). Plate B.W.IX",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1017/bwv1017/bwv1017.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1017/bwv1017/bwv1017.rdf",
+					"role": "metadata",
+					"sha256": "301116cea7d8018b8dfca3cabb48952b7f691352e47003a20ea4fb980f8fb7a6"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1017/bwv1017/bwv1017-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1017/bwv1017/bwv1017-mids.zip",
+					"role": "archive",
+					"sha256": "bc0dd477946083b4e62c1353d926750392559e2fc6c7b841457702f9d01a5bfb"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1017/bwv1017/bwv1017.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1017/bwv1017/bwv1017.ly",
+					"role": "lilypond",
+					"sha256": "fbe4f3123f35163cea1d6841c69317573eb30b6f13ca99b4cc2327e688dbf937"
+				}
+			]
+		},
+		{
+			"id": "bwv-1017-2",
+			"workId": "bwv-1017",
+			"movement": "Second movement",
+			"order": 2,
+			"entry": "bwv1017-1.mid",
+			"instrument": "harpsichord",
+			"tracks": {
+				"Part 0": "violin"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1733",
+			"pieceId": "Mutopia-2010/01/09-1733",
+			"license": "Public Domain",
+			"editor": "Ryan Prince",
+			"edition": "Leipzig: Breitkopf & Härtel, (1860). Plate B.W.IX",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1017/bwv1017/bwv1017.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1017/bwv1017/bwv1017.rdf",
+					"role": "metadata",
+					"sha256": "301116cea7d8018b8dfca3cabb48952b7f691352e47003a20ea4fb980f8fb7a6"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1017/bwv1017/bwv1017-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1017/bwv1017/bwv1017-mids.zip",
+					"role": "archive",
+					"sha256": "bc0dd477946083b4e62c1353d926750392559e2fc6c7b841457702f9d01a5bfb"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1017/bwv1017/bwv1017.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1017/bwv1017/bwv1017.ly",
+					"role": "lilypond",
+					"sha256": "fbe4f3123f35163cea1d6841c69317573eb30b6f13ca99b4cc2327e688dbf937"
+				}
+			]
+		},
+		{
+			"id": "bwv-1017-3",
+			"workId": "bwv-1017",
+			"movement": "Third movement",
+			"order": 3,
+			"entry": "bwv1017-2.mid",
+			"instrument": "harpsichord",
+			"tracks": {
+				"Part 0": "violin"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1733",
+			"pieceId": "Mutopia-2010/01/09-1733",
+			"license": "Public Domain",
+			"editor": "Ryan Prince",
+			"edition": "Leipzig: Breitkopf & Härtel, (1860). Plate B.W.IX",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1017/bwv1017/bwv1017.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1017/bwv1017/bwv1017.rdf",
+					"role": "metadata",
+					"sha256": "301116cea7d8018b8dfca3cabb48952b7f691352e47003a20ea4fb980f8fb7a6"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1017/bwv1017/bwv1017-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1017/bwv1017/bwv1017-mids.zip",
+					"role": "archive",
+					"sha256": "bc0dd477946083b4e62c1353d926750392559e2fc6c7b841457702f9d01a5bfb"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1017/bwv1017/bwv1017.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1017/bwv1017/bwv1017.ly",
+					"role": "lilypond",
+					"sha256": "fbe4f3123f35163cea1d6841c69317573eb30b6f13ca99b4cc2327e688dbf937"
+				}
+			]
+		},
+		{
+			"id": "bwv-1017-4",
+			"workId": "bwv-1017",
+			"movement": "Fourth movement",
+			"order": 4,
+			"entry": "bwv1017-3.mid",
+			"instrument": "harpsichord",
+			"tracks": {
+				"Part 0": "violin"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1733",
+			"pieceId": "Mutopia-2010/01/09-1733",
+			"license": "Public Domain",
+			"editor": "Ryan Prince",
+			"edition": "Leipzig: Breitkopf & Härtel, (1860). Plate B.W.IX",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1017/bwv1017/bwv1017.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1017/bwv1017/bwv1017.rdf",
+					"role": "metadata",
+					"sha256": "301116cea7d8018b8dfca3cabb48952b7f691352e47003a20ea4fb980f8fb7a6"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1017/bwv1017/bwv1017-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1017/bwv1017/bwv1017-mids.zip",
+					"role": "archive",
+					"sha256": "bc0dd477946083b4e62c1353d926750392559e2fc6c7b841457702f9d01a5bfb"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1017/bwv1017/bwv1017.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1017/bwv1017/bwv1017.ly",
+					"role": "lilypond",
+					"sha256": "fbe4f3123f35163cea1d6841c69317573eb30b6f13ca99b4cc2327e688dbf937"
+				}
+			]
+		},
+		{
+			"id": "bwv-1030-1",
+			"workId": "bwv-1030",
+			"movement": "Andante",
+			"order": 1,
+			"entry": "score.mid",
+			"instrument": "harpsichord",
+			"tracks": {
+				"flute": "flute"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=645",
+			"pieceId": "Mutopia-2005/12/28-645",
+			"license": "Public Domain",
+			"editor": "Urs Metzger",
+			"edition": "Autograph",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1030/bwv1030/bwv1030.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1030/bwv1030/bwv1030.rdf",
+					"role": "metadata",
+					"sha256": "aaaa7de3343f572189efd53057109d5ed2ed4c76dcd12788723127812c30c400"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1030/bwv1030/bwv1030-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1030/bwv1030/bwv1030-mids.zip",
+					"role": "archive",
+					"sha256": "ce8d6a999bb81f7d6eaf04bd1560c5480462a33d50713c6a5d1d5305a1cb5d83"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1030/bwv1030/bwv1030-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1030/bwv1030/bwv1030-lys.zip",
+					"role": "archive",
+					"sha256": "89ca303f225da4bbb9895a2ef588e58fb33a166068c97cdf6c76ecc148429636"
+				}
+			]
+		},
+		{
+			"id": "bwv-1030-2",
+			"workId": "bwv-1030",
+			"movement": "Largo e dolce",
+			"order": 2,
+			"entry": "score-1.mid",
+			"instrument": "harpsichord",
+			"tracks": {
+				"flute": "flute"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=645",
+			"pieceId": "Mutopia-2005/12/28-645",
+			"license": "Public Domain",
+			"editor": "Urs Metzger",
+			"edition": "Autograph",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1030/bwv1030/bwv1030.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1030/bwv1030/bwv1030.rdf",
+					"role": "metadata",
+					"sha256": "aaaa7de3343f572189efd53057109d5ed2ed4c76dcd12788723127812c30c400"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1030/bwv1030/bwv1030-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1030/bwv1030/bwv1030-mids.zip",
+					"role": "archive",
+					"sha256": "ce8d6a999bb81f7d6eaf04bd1560c5480462a33d50713c6a5d1d5305a1cb5d83"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1030/bwv1030/bwv1030-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1030/bwv1030/bwv1030-lys.zip",
+					"role": "archive",
+					"sha256": "89ca303f225da4bbb9895a2ef588e58fb33a166068c97cdf6c76ecc148429636"
+				}
+			]
+		},
+		{
+			"id": "bwv-1030-3",
+			"workId": "bwv-1030",
+			"movement": "Presto",
+			"order": 3,
+			"entry": "score-2.mid",
+			"instrument": "harpsichord",
+			"tracks": {
+				"flute": "flute"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=645",
+			"pieceId": "Mutopia-2005/12/28-645",
+			"license": "Public Domain",
+			"editor": "Urs Metzger",
+			"edition": "Autograph",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1030/bwv1030/bwv1030.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1030/bwv1030/bwv1030.rdf",
+					"role": "metadata",
+					"sha256": "aaaa7de3343f572189efd53057109d5ed2ed4c76dcd12788723127812c30c400"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1030/bwv1030/bwv1030-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1030/bwv1030/bwv1030-mids.zip",
+					"role": "archive",
+					"sha256": "ce8d6a999bb81f7d6eaf04bd1560c5480462a33d50713c6a5d1d5305a1cb5d83"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1030/bwv1030/bwv1030-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1030/bwv1030/bwv1030-lys.zip",
+					"role": "archive",
+					"sha256": "89ca303f225da4bbb9895a2ef588e58fb33a166068c97cdf6c76ecc148429636"
+				}
+			]
+		},
+		{
+			"id": "bwv-1031-2",
+			"workId": "bwv-1031",
+			"movement": "Siciliano",
+			"order": 2,
+			"instrument": "flute",
+			"tracks": {
+				"guitar": "harpsichord"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1535",
+			"pieceId": "Mutopia-2008/09/01-1535",
+			"license": "Public Domain",
+			"editor": "Mike Blackstock",
+			"edition": "New adaptation from Bach-Gesellschaft",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1031/bach_siciliano_bmv_1031/bach_siciliano_bmv_1031.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1031/bach_siciliano_bmv_1031/bach_siciliano_bmv_1031.rdf",
+					"role": "metadata",
+					"sha256": "8de1117478a0d2312cc0ecbfcf54e39fa3835f2b0339e97092edd0627e78a3c1"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1031/bach_siciliano_bmv_1031/bach_siciliano_bmv_1031.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1031/bach_siciliano_bmv_1031/bach_siciliano_bmv_1031.mid",
+					"role": "midi",
+					"sha256": "1aed9df8f83ee45d39337d6cce04f5bd7df6e07fa811a7e6fcfeef9a9df74961"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1031/bach_siciliano_bmv_1031/bach_siciliano_bmv_1031.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1031/bach_siciliano_bmv_1031/bach_siciliano_bmv_1031.ly",
+					"role": "lilypond",
+					"sha256": "2e97eb6714152c71faf40a0e41d4a2ee136e1b0d37412ae14ffcdbaa73b52c27"
+				}
+			]
+		},
+		{
+			"id": "bwv-1041-1",
+			"workId": "bwv-1041",
+			"movement": "Allegro",
+			"order": 1,
+			"entry": "bwv1041-1-allegro.mid",
+			"instrument": "violin",
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2051",
+			"pieceId": "Mutopia-2015/09/25-2051",
+			"license": "Creative Commons Attribution-ShareAlike 4.0",
+			"editor": "Federico Bruni and Javier Ruiz-Alma",
+			"edition": "Breitkopf and Härtel",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1041/bach-bwv1041-part-violin-solo/bach-bwv1041-part-violin-solo.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1041/bach-bwv1041-part-violin-solo/bach-bwv1041-part-violin-solo.rdf",
+					"role": "metadata",
+					"sha256": "3edbbf689550c02051f4d9de1900d3a45f8b8648a186d462a2ca27455c8d6eed"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1041/bach-bwv1041-part-violin-solo/bach-bwv1041-part-violin-solo-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1041/bach-bwv1041-part-violin-solo/bach-bwv1041-part-violin-solo-mids.zip",
+					"role": "archive",
+					"sha256": "7a82e24851500010edea96f3fe65500631c8604143493779cbeed68ada22ad10"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1041/bach-bwv1041-part-violin-solo/bach-bwv1041-part-violin-solo-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1041/bach-bwv1041-part-violin-solo/bach-bwv1041-part-violin-solo-lys.zip",
+					"role": "archive",
+					"sha256": "f2defe377eeca3ab16abaf83fde3f23b65acbfc2e88285c72fe3b184c44fd940"
+				}
+			]
+		},
+		{
+			"id": "bwv-1041-2",
+			"workId": "bwv-1041",
+			"movement": "Andante",
+			"order": 2,
+			"entry": "bwv1041-2-andante.mid",
+			"instrument": "violin",
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2051",
+			"pieceId": "Mutopia-2015/09/25-2051",
+			"license": "Creative Commons Attribution-ShareAlike 4.0",
+			"editor": "Federico Bruni and Javier Ruiz-Alma",
+			"edition": "Breitkopf and Härtel",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1041/bach-bwv1041-part-violin-solo/bach-bwv1041-part-violin-solo.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1041/bach-bwv1041-part-violin-solo/bach-bwv1041-part-violin-solo.rdf",
+					"role": "metadata",
+					"sha256": "3edbbf689550c02051f4d9de1900d3a45f8b8648a186d462a2ca27455c8d6eed"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1041/bach-bwv1041-part-violin-solo/bach-bwv1041-part-violin-solo-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1041/bach-bwv1041-part-violin-solo/bach-bwv1041-part-violin-solo-mids.zip",
+					"role": "archive",
+					"sha256": "7a82e24851500010edea96f3fe65500631c8604143493779cbeed68ada22ad10"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1041/bach-bwv1041-part-violin-solo/bach-bwv1041-part-violin-solo-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1041/bach-bwv1041-part-violin-solo/bach-bwv1041-part-violin-solo-lys.zip",
+					"role": "archive",
+					"sha256": "f2defe377eeca3ab16abaf83fde3f23b65acbfc2e88285c72fe3b184c44fd940"
+				}
+			]
+		},
+		{
+			"id": "bwv-1041-3",
+			"workId": "bwv-1041",
+			"movement": "Allegro assai",
+			"order": 3,
+			"entry": "bwv1041-3-allegro-assai.mid",
+			"instrument": "violin",
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2051",
+			"pieceId": "Mutopia-2015/09/25-2051",
+			"license": "Creative Commons Attribution-ShareAlike 4.0",
+			"editor": "Federico Bruni and Javier Ruiz-Alma",
+			"edition": "Breitkopf and Härtel",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1041/bach-bwv1041-part-violin-solo/bach-bwv1041-part-violin-solo.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1041/bach-bwv1041-part-violin-solo/bach-bwv1041-part-violin-solo.rdf",
+					"role": "metadata",
+					"sha256": "3edbbf689550c02051f4d9de1900d3a45f8b8648a186d462a2ca27455c8d6eed"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1041/bach-bwv1041-part-violin-solo/bach-bwv1041-part-violin-solo-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1041/bach-bwv1041-part-violin-solo/bach-bwv1041-part-violin-solo-mids.zip",
+					"role": "archive",
+					"sha256": "7a82e24851500010edea96f3fe65500631c8604143493779cbeed68ada22ad10"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1041/bach-bwv1041-part-violin-solo/bach-bwv1041-part-violin-solo-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1041/bach-bwv1041-part-violin-solo/bach-bwv1041-part-violin-solo-lys.zip",
+					"role": "archive",
+					"sha256": "f2defe377eeca3ab16abaf83fde3f23b65acbfc2e88285c72fe3b184c44fd940"
+				}
+			]
+		},
+		{
+			"id": "bwv-1042-1",
+			"workId": "bwv-1042",
+			"movement": "First movement",
+			"order": 1,
+			"entry": "score.mid",
+			"instrument": "violin",
+			"tracks": {
+				":Viola": "viola",
+				":Continuo": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=29",
+			"pieceId": "Mutopia-2013/01/06-29",
+			"license": "Public Domain",
+			"editor": "David Chan",
+			"edition": "Bach Gesellschaft zu Leipzig, 1874",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1042/concerto-in-e-major/concerto-in-e-major.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1042/concerto-in-e-major/concerto-in-e-major.rdf",
+					"role": "metadata",
+					"sha256": "81aee6398d5bbad8a3909fe10dbae82b823e76ee1d90f4f3c1ea9b60d379e066"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1042/concerto-in-e-major/concerto-in-e-major-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1042/concerto-in-e-major/concerto-in-e-major-mids.zip",
+					"role": "archive",
+					"sha256": "6c1d03d265be9470e2b778f776e104ee2a7e2a27fa1b19c04cc8fed40a64d072"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1042/concerto-in-e-major/concerto-in-e-major-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1042/concerto-in-e-major/concerto-in-e-major-lys.zip",
+					"role": "archive",
+					"sha256": "5b66684bd52eb545b98e0a0714886ac6a82cc68b6c2483d21d89c3944de361ec"
+				}
+			]
+		},
+		{
+			"id": "bwv-1042-2",
+			"workId": "bwv-1042",
+			"movement": "Second movement",
+			"order": 2,
+			"entry": "score-1.mid",
+			"instrument": "violin",
+			"tracks": {
+				":Viola": "viola",
+				":Continuo": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=29",
+			"pieceId": "Mutopia-2013/01/06-29",
+			"license": "Public Domain",
+			"editor": "David Chan",
+			"edition": "Bach Gesellschaft zu Leipzig, 1874",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1042/concerto-in-e-major/concerto-in-e-major.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1042/concerto-in-e-major/concerto-in-e-major.rdf",
+					"role": "metadata",
+					"sha256": "81aee6398d5bbad8a3909fe10dbae82b823e76ee1d90f4f3c1ea9b60d379e066"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1042/concerto-in-e-major/concerto-in-e-major-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1042/concerto-in-e-major/concerto-in-e-major-mids.zip",
+					"role": "archive",
+					"sha256": "6c1d03d265be9470e2b778f776e104ee2a7e2a27fa1b19c04cc8fed40a64d072"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1042/concerto-in-e-major/concerto-in-e-major-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1042/concerto-in-e-major/concerto-in-e-major-lys.zip",
+					"role": "archive",
+					"sha256": "5b66684bd52eb545b98e0a0714886ac6a82cc68b6c2483d21d89c3944de361ec"
+				}
+			]
+		},
+		{
+			"id": "bwv-1042-3",
+			"workId": "bwv-1042",
+			"movement": "Third movement",
+			"order": 3,
+			"entry": "score-2.mid",
+			"instrument": "violin",
+			"tracks": {
+				":Viola": "viola",
+				":Continuo": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=29",
+			"pieceId": "Mutopia-2013/01/06-29",
+			"license": "Public Domain",
+			"editor": "David Chan",
+			"edition": "Bach Gesellschaft zu Leipzig, 1874",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1042/concerto-in-e-major/concerto-in-e-major.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1042/concerto-in-e-major/concerto-in-e-major.rdf",
+					"role": "metadata",
+					"sha256": "81aee6398d5bbad8a3909fe10dbae82b823e76ee1d90f4f3c1ea9b60d379e066"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1042/concerto-in-e-major/concerto-in-e-major-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1042/concerto-in-e-major/concerto-in-e-major-mids.zip",
+					"role": "archive",
+					"sha256": "6c1d03d265be9470e2b778f776e104ee2a7e2a27fa1b19c04cc8fed40a64d072"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1042/concerto-in-e-major/concerto-in-e-major-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1042/concerto-in-e-major/concerto-in-e-major-lys.zip",
+					"role": "archive",
+					"sha256": "5b66684bd52eb545b98e0a0714886ac6a82cc68b6c2483d21d89c3944de361ec"
+				}
+			]
+		},
+		{
+			"id": "bwv-1043-1",
+			"workId": "bwv-1043",
+			"movement": "Vivace",
+			"order": 1,
+			"entry": "score.mid",
+			"instrument": "violin",
+			"tracks": {
+				":Viola": "viola",
+				":Continuo": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=3",
+			"pieceId": "Mutopia-2015/09/02-3",
+			"license": "Public Domain",
+			"editor": "David Chan",
+			"edition": "Bach Gesellschaft zu Leipzig, 1874",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1043/concerto-in-d-minor/concerto-in-d-minor.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1043/concerto-in-d-minor/concerto-in-d-minor.rdf",
+					"role": "metadata",
+					"sha256": "8a86c05feb3ffbbf2c5a3d81fa02e3819e3d361c95761fc9c621892b9eaf9087"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1043/concerto-in-d-minor/concerto-in-d-minor-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1043/concerto-in-d-minor/concerto-in-d-minor-mids.zip",
+					"role": "archive",
+					"sha256": "adc015985d5d4ad5ba4fd9e1582a0c423500c533195f0620c39db9d0b3e5ce07"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1043/concerto-in-d-minor/concerto-in-d-minor-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1043/concerto-in-d-minor/concerto-in-d-minor-lys.zip",
+					"role": "archive",
+					"sha256": "479aa1995fe3bc70f285cdb90987eb3c7246391ed6b846f7bae789e803af2d72"
+				}
+			]
+		},
+		{
+			"id": "bwv-1043-2",
+			"workId": "bwv-1043",
+			"movement": "Largo ma non tanto",
+			"order": 2,
+			"entry": "score-1.mid",
+			"instrument": "violin",
+			"tracks": {
+				":Viola": "viola",
+				":Continuo": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=3",
+			"pieceId": "Mutopia-2015/09/02-3",
+			"license": "Public Domain",
+			"editor": "David Chan",
+			"edition": "Bach Gesellschaft zu Leipzig, 1874",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1043/concerto-in-d-minor/concerto-in-d-minor.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1043/concerto-in-d-minor/concerto-in-d-minor.rdf",
+					"role": "metadata",
+					"sha256": "8a86c05feb3ffbbf2c5a3d81fa02e3819e3d361c95761fc9c621892b9eaf9087"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1043/concerto-in-d-minor/concerto-in-d-minor-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1043/concerto-in-d-minor/concerto-in-d-minor-mids.zip",
+					"role": "archive",
+					"sha256": "adc015985d5d4ad5ba4fd9e1582a0c423500c533195f0620c39db9d0b3e5ce07"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1043/concerto-in-d-minor/concerto-in-d-minor-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1043/concerto-in-d-minor/concerto-in-d-minor-lys.zip",
+					"role": "archive",
+					"sha256": "479aa1995fe3bc70f285cdb90987eb3c7246391ed6b846f7bae789e803af2d72"
+				}
+			]
+		},
+		{
+			"id": "bwv-1043-3",
+			"workId": "bwv-1043",
+			"movement": "Allegro",
+			"order": 3,
+			"entry": "score-2.mid",
+			"instrument": "violin",
+			"tracks": {
+				":Viola": "viola",
+				":Continuo": "cello",
+				"Part 5": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=3",
+			"pieceId": "Mutopia-2015/09/02-3",
+			"license": "Public Domain",
+			"editor": "David Chan",
+			"edition": "Bach Gesellschaft zu Leipzig, 1874",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1043/concerto-in-d-minor/concerto-in-d-minor.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1043/concerto-in-d-minor/concerto-in-d-minor.rdf",
+					"role": "metadata",
+					"sha256": "8a86c05feb3ffbbf2c5a3d81fa02e3819e3d361c95761fc9c621892b9eaf9087"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1043/concerto-in-d-minor/concerto-in-d-minor-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1043/concerto-in-d-minor/concerto-in-d-minor-mids.zip",
+					"role": "archive",
+					"sha256": "adc015985d5d4ad5ba4fd9e1582a0c423500c533195f0620c39db9d0b3e5ce07"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1043/concerto-in-d-minor/concerto-in-d-minor-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1043/concerto-in-d-minor/concerto-in-d-minor-lys.zip",
+					"role": "archive",
+					"sha256": "479aa1995fe3bc70f285cdb90987eb3c7246391ed6b846f7bae789e803af2d72"
+				}
+			]
+		},
+		{
+			"id": "bwv-1046-1",
+			"workId": "bwv-1046",
+			"movement": "Allegro",
+			"order": 1,
+			"entry": "score.mid",
+			"instrument": "violin",
+			"tracks": {
+				"Part 0": "horn",
+				"Part 1": "horn",
+				"Part 2": "oboe",
+				"Part 3": "oboe",
+				"Part 4": "oboe",
+				"Part 5": "bassoon",
+				"Part 9": "viola",
+				"Part 10": "cello",
+				"Part 11": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1136",
+			"pieceId": "Mutopia-2008/10/09-1136",
+			"license": "Creative Commons Attribution 3.0",
+			"editor": "Ben Stewart",
+			"edition": "Rust, 1871. Bach Gesellschaft Volume 19",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1046/Brandenburg1-1/Brandenburg1-1.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1046/Brandenburg1-1/Brandenburg1-1.rdf",
+					"role": "metadata",
+					"sha256": "48240769d04af3073e814e1a867dec1641cad9650fee0fac4e90230dac2ebbc1"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1046/Brandenburg1-1/Brandenburg1-1-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1046/Brandenburg1-1/Brandenburg1-1-mids.zip",
+					"role": "archive",
+					"sha256": "643d47ceaec49283cff2c01b54b9876d6a0fc8b8bf597f97df9ed2fc5adf68cd"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1046/Brandenburg1-1/Brandenburg1-1-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1046/Brandenburg1-1/Brandenburg1-1-lys.zip",
+					"role": "archive",
+					"sha256": "5bf756c917efcc2d02032698c031b91411f4ca460880b0560453103ff3853664"
+				}
+			]
+		},
+		{
+			"id": "bwv-1046-2",
+			"workId": "bwv-1046",
+			"movement": "Adagio",
+			"order": 2,
+			"entry": "score.mid",
+			"instrument": "violin",
+			"tracks": {
+				"Part 2": "oboe",
+				"Part 3": "oboe",
+				"Part 4": "oboe",
+				"Part 5": "bassoon",
+				"Part 9": "viola",
+				"Part 10": "cello",
+				"Part 11": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1577",
+			"pieceId": "Mutopia-2008/10/29-1577",
+			"license": "Creative Commons Attribution 3.0",
+			"editor": "Ben Stewart",
+			"edition": "Rust, 1871. Bach Gesellschaft Volume 19",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1046/Brandenburg1-2/Brandenburg1-2.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1046/Brandenburg1-2/Brandenburg1-2.rdf",
+					"role": "metadata",
+					"sha256": "7a1294f2a93d96e5c734d6efc4170e751360e066fe31117a465b55142792a28b"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1046/Brandenburg1-2/Brandenburg1-2-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1046/Brandenburg1-2/Brandenburg1-2-mids.zip",
+					"role": "archive",
+					"sha256": "50155b97aeeee89311795a77b8bce2d1c288e39bf34db2e9098d4a89ec398a0c"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1046/Brandenburg1-2/Brandenburg1-2-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1046/Brandenburg1-2/Brandenburg1-2-lys.zip",
+					"role": "archive",
+					"sha256": "e346ff5b14a0adfef7b2cbfda74d930a3ff677c7d21fc3193a243d6fd9be60db"
+				}
+			]
+		},
+		{
+			"id": "bwv-1047-1",
+			"workId": "bwv-1047",
+			"movement": "First movement",
+			"order": 1,
+			"entry": "score.mid",
+			"instrument": "violin",
+			"tracks": {
+				"Part 0": "trumpet",
+				"Part 1": "flute",
+				"Part 2": "oboe",
+				"Part 6": "viola",
+				"Part 7": "cello",
+				"Part 8": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1680",
+			"pieceId": "Mutopia-2009/06/13-1680",
+			"license": "Public Domain",
+			"editor": "Andy Vaught",
+			"edition": "Rust, 1871. Bach Gesellschaft Volume 19",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1047/brandenburg_2/brandenburg_2.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1047/brandenburg_2/brandenburg_2.rdf",
+					"role": "metadata",
+					"sha256": "b73951583b56a2a2125ee1dd98d2765d0210595a00441b5d67e2a8c7cb01ee7b"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1047/brandenburg_2/brandenburg_2-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1047/brandenburg_2/brandenburg_2-mids.zip",
+					"role": "archive",
+					"sha256": "87ea756dde28d81c1362d0d972e69c666e497a70f35750fe64c8781440868012"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1047/brandenburg_2/brandenburg_2-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1047/brandenburg_2/brandenburg_2-lys.zip",
+					"role": "archive",
+					"sha256": "196183c49ab01839c36792e27556566e4df472b6ee4d3f368fa535ee5d0bc662"
+				}
+			]
+		},
+		{
+			"id": "bwv-1047-2",
+			"workId": "bwv-1047",
+			"movement": "Second movement",
+			"order": 2,
+			"entry": "score-1.mid",
+			"instrument": "violin",
+			"tracks": {
+				"Part 0": "flute",
+				"Part 1": "oboe",
+				"Part 3": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1680",
+			"pieceId": "Mutopia-2009/06/13-1680",
+			"license": "Public Domain",
+			"editor": "Andy Vaught",
+			"edition": "Rust, 1871. Bach Gesellschaft Volume 19",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1047/brandenburg_2/brandenburg_2.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1047/brandenburg_2/brandenburg_2.rdf",
+					"role": "metadata",
+					"sha256": "b73951583b56a2a2125ee1dd98d2765d0210595a00441b5d67e2a8c7cb01ee7b"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1047/brandenburg_2/brandenburg_2-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1047/brandenburg_2/brandenburg_2-mids.zip",
+					"role": "archive",
+					"sha256": "87ea756dde28d81c1362d0d972e69c666e497a70f35750fe64c8781440868012"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1047/brandenburg_2/brandenburg_2-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1047/brandenburg_2/brandenburg_2-lys.zip",
+					"role": "archive",
+					"sha256": "196183c49ab01839c36792e27556566e4df472b6ee4d3f368fa535ee5d0bc662"
+				}
+			]
+		},
+		{
+			"id": "bwv-1047-3",
+			"workId": "bwv-1047",
+			"movement": "Third movement",
+			"order": 3,
+			"entry": "score-2.mid",
+			"instrument": "violin",
+			"tracks": {
+				"Part 0": "trumpet",
+				"Part 1": "flute",
+				"Part 2": "oboe",
+				"Part 6": "viola",
+				"Part 7": "cello",
+				"Part 8": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1680",
+			"pieceId": "Mutopia-2009/06/13-1680",
+			"license": "Public Domain",
+			"editor": "Andy Vaught",
+			"edition": "Rust, 1871. Bach Gesellschaft Volume 19",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1047/brandenburg_2/brandenburg_2.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1047/brandenburg_2/brandenburg_2.rdf",
+					"role": "metadata",
+					"sha256": "b73951583b56a2a2125ee1dd98d2765d0210595a00441b5d67e2a8c7cb01ee7b"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1047/brandenburg_2/brandenburg_2-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1047/brandenburg_2/brandenburg_2-mids.zip",
+					"role": "archive",
+					"sha256": "87ea756dde28d81c1362d0d972e69c666e497a70f35750fe64c8781440868012"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1047/brandenburg_2/brandenburg_2-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1047/brandenburg_2/brandenburg_2-lys.zip",
+					"role": "archive",
+					"sha256": "196183c49ab01839c36792e27556566e4df472b6ee4d3f368fa535ee5d0bc662"
+				}
+			]
+		},
+		{
+			"id": "bwv-1050-3",
+			"workId": "bwv-1050",
+			"movement": "Allegro (third movement)",
+			"order": 3,
+			"entry": "score.mid",
+			"instrument": "harpsichord",
+			"tracks": {
+				"Part 0": "flute",
+				"Part 1": "violin",
+				"Part 2": "violin",
+				"Part 3": "viola",
+				"Part 4": "cello",
+				"Part 5": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=548",
+			"pieceId": "Mutopia-2015/09/29-548",
+			"license": "Public Domain",
+			"editor": "Joshua Koo",
+			"edition": "Bach-Gesellschaft",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1050/brand5-3/brand5-3.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1050/brand5-3/brand5-3.rdf",
+					"role": "metadata",
+					"sha256": "78b8e5873cfd371bfe4a58e8dc08beae7e18fb16f823f93bdcfd355c75bfb624"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1050/brand5-3/brand5-3-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1050/brand5-3/brand5-3-mids.zip",
+					"role": "archive",
+					"sha256": "c58511d380295eccb820465cc3d64278f93e214920b1cde03ce074a55946fceb"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1050/brand5-3/brand5-3-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1050/brand5-3/brand5-3-lys.zip",
+					"role": "archive",
+					"sha256": "7112a5479b892f8f24a7b9ff3e66228a9633770cf58b5a9fb2c535140789ffc0"
+				}
+			]
+		},
+		{
+			"id": "bwv-1055-1",
+			"workId": "bwv-1055",
+			"movement": "Allegro",
+			"order": 1,
+			"entry": "bwv1055-mov1-allegro.mid",
+			"instrument": "harpsichord",
+			"tracks": {
+				"Staff_violinI": "violin",
+				"Staff_violinII": "violin",
+				"Staff_viola": "viola",
+				"Staff_continuo": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2050",
+			"pieceId": "Mutopia-2015/11/04-2050",
+			"license": "Creative Commons Attribution-ShareAlike 4.0",
+			"editor": "Javier Ruiz-Alma",
+			"edition": "Bach-Gesellschaft Ausgabe; Breitkopf and Härtel, 1869",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1055/bwv1055/bwv1055.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1055/bwv1055/bwv1055.rdf",
+					"role": "metadata",
+					"sha256": "a927efe103ac0131c0fcb76277a7d623920917565a64ed8b4364a61590ebc1f8"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1055/bwv1055/bwv1055-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1055/bwv1055/bwv1055-mids.zip",
+					"role": "archive",
+					"sha256": "a15395b9015e76c30f091ceabc221cf1812a6a6a7d52a4e65dba68ff70872d65"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1055/bwv1055/bwv1055-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1055/bwv1055/bwv1055-lys.zip",
+					"role": "archive",
+					"sha256": "1e1f861c4a4a946641bb89bbd5714a31aaf33788ff5f849bf4ea48563c0ae84b"
+				}
+			]
+		},
+		{
+			"id": "bwv-1055-2",
+			"workId": "bwv-1055",
+			"movement": "Larghetto",
+			"order": 2,
+			"entry": "bwv1055-mov2-larghetto.mid",
+			"instrument": "harpsichord",
+			"tracks": {
+				"Staff_violinI": "violin",
+				"Staff_violinII": "violin",
+				"Staff_viola": "viola",
+				"Staff_continuo": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2050",
+			"pieceId": "Mutopia-2015/11/04-2050",
+			"license": "Creative Commons Attribution-ShareAlike 4.0",
+			"editor": "Javier Ruiz-Alma",
+			"edition": "Bach-Gesellschaft Ausgabe; Breitkopf and Härtel, 1869",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1055/bwv1055/bwv1055.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1055/bwv1055/bwv1055.rdf",
+					"role": "metadata",
+					"sha256": "a927efe103ac0131c0fcb76277a7d623920917565a64ed8b4364a61590ebc1f8"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1055/bwv1055/bwv1055-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1055/bwv1055/bwv1055-mids.zip",
+					"role": "archive",
+					"sha256": "a15395b9015e76c30f091ceabc221cf1812a6a6a7d52a4e65dba68ff70872d65"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1055/bwv1055/bwv1055-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1055/bwv1055/bwv1055-lys.zip",
+					"role": "archive",
+					"sha256": "1e1f861c4a4a946641bb89bbd5714a31aaf33788ff5f849bf4ea48563c0ae84b"
+				}
+			]
+		},
+		{
+			"id": "bwv-1055-3",
+			"workId": "bwv-1055",
+			"movement": "Allegro ma non tanto",
+			"order": 3,
+			"entry": "bwv1055-mov3-allegro-manontanto.mid",
+			"instrument": "harpsichord",
+			"tracks": {
+				"Staff_violinI": "violin",
+				"Staff_violinII": "violin",
+				"Staff_viola": "viola",
+				"Staff_continuo": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2050",
+			"pieceId": "Mutopia-2015/11/04-2050",
+			"license": "Creative Commons Attribution-ShareAlike 4.0",
+			"editor": "Javier Ruiz-Alma",
+			"edition": "Bach-Gesellschaft Ausgabe; Breitkopf and Härtel, 1869",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1055/bwv1055/bwv1055.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1055/bwv1055/bwv1055.rdf",
+					"role": "metadata",
+					"sha256": "a927efe103ac0131c0fcb76277a7d623920917565a64ed8b4364a61590ebc1f8"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1055/bwv1055/bwv1055-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1055/bwv1055/bwv1055-mids.zip",
+					"role": "archive",
+					"sha256": "a15395b9015e76c30f091ceabc221cf1812a6a6a7d52a4e65dba68ff70872d65"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1055/bwv1055/bwv1055-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1055/bwv1055/bwv1055-lys.zip",
+					"role": "archive",
+					"sha256": "1e1f861c4a4a946641bb89bbd5714a31aaf33788ff5f849bf4ea48563c0ae84b"
+				}
+			]
+		},
+		{
+			"id": "bwv-1056-2",
+			"workId": "bwv-1056",
+			"movement": "Arioso",
+			"order": 2,
+			"instrument": "cello",
+			"tracks": {
+				"Part 1": "piano",
+				"Part 2": "piano"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1902",
+			"pieceId": "Mutopia-2014/01/19-1902",
+			"license": "Creative Commons Attribution 3.0",
+			"editor": "Hermógenes Hebert Pereira Oliveira",
+			"edition": "Schirmer, 1915",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1056/arioso/arioso.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1056/arioso/arioso.rdf",
+					"role": "metadata",
+					"sha256": "d8d2765bbf5bb03dda14b0d4f49743a9060fa6dbe6fa686a1132cd91a1b9cba4"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1056/arioso/arioso.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1056/arioso/arioso.mid",
+					"role": "midi",
+					"sha256": "78f9df64a96e99843d70306a660363542dc495189689f93044e94d296f296bb2"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1056/arioso/arioso.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1056/arioso/arioso.ly",
+					"role": "lilypond",
+					"sha256": "b0ad4a4d8f397fc39227b6fe1fb4b2bd1fb7d57f0e7af6728f59f2388c7423ef"
+				}
+			]
+		},
+		{
+			"id": "bwv-1056r-2",
+			"workId": "bwv-1056r",
+			"movement": "Largo",
+			"order": 2,
+			"entry": "BWV1056R-Schreck-conductor.mid",
+			"instrument": "violin",
+			"tracks": {
+				"Part 5": "viola",
+				"Part 6": "viola",
+				"Part 7": "cello",
+				"Part 8": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2116",
+			"pieceId": "Mutopia-2016/05/11-2116",
+			"license": "Public Domain",
+			"editor": "Júda Ronén",
+			"edition": "Schreck G., ca. 1904 (reconstruction); Leipzig: C.F. Peters, n.d. (ca. 1904), plate 8982; IMSLP #363999",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1056R/BWV1056R-Schreck/BWV1056R-Schreck.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1056R/BWV1056R-Schreck/BWV1056R-Schreck.rdf",
+					"role": "metadata",
+					"sha256": "8bbd2e636e700dbd4db1adce02c48be4a3703b7ae8e7950c0056e8946ff6fa7f"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1056R/BWV1056R-Schreck/BWV1056R-Schreck-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1056R/BWV1056R-Schreck/BWV1056R-Schreck-mids.zip",
+					"role": "archive",
+					"sha256": "4a183820275c2e3affba746a19c63e0857662a64ff2e8486992eabfa637d3b5b"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1056R/BWV1056R-Schreck/BWV1056R-Schreck-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1056R/BWV1056R-Schreck/BWV1056R-Schreck-lys.zip",
+					"role": "archive",
+					"sha256": "fb816185d4e6bea59f06c5deb02f150e25ac379d6bdbe7d6442544eb2cc6ddcc"
+				}
+			]
+		},
+		{
+			"id": "bwv-1068-2",
+			"workId": "bwv-1068",
+			"movement": "Air",
+			"order": 2,
+			"entry": "bach-air-score.mid",
+			"instrument": "violin",
+			"tracks": {
+				"Part 2": "viola",
+				"Part 3": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=242",
+			"pieceId": "Mutopia-2008/10/28-242",
+			"license": "Creative Commons Attribution-ShareAlike 3.0",
+			"editor": "jeff covey",
+			"edition": "Bach-Gesellschaft",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1068/bach-air/bach-air.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1068/bach-air/bach-air.rdf",
+					"role": "metadata",
+					"sha256": "53589cd556cc8348dcba555740ad94e3daa0f2682ac2885a2e0b2259bbd0c1e4"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1068/bach-air/bach-air-mids.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1068/bach-air/bach-air-mids.zip",
+					"role": "archive",
+					"sha256": "af2a0b1c1649cf212f7d358d48f0a591a48c4ac907aaa26773c422d039860bf2"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1068/bach-air/bach-air-lys.zip",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1068/bach-air/bach-air-lys.zip",
+					"role": "archive",
+					"sha256": "e54bfbf7c15cc1e101b3d4359ac8da2af728c7b38323fb083f93b0e3cb299388"
+				}
+			]
+		},
+		{
 			"id": "bwv-1079-1",
 			"workId": "bwv-1079",
 			"movement": "Ricercar a 3",
@@ -10603,6 +12390,521 @@
 					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusXIX/contrapunctusXIX.ly",
 					"role": "lilypond",
 					"sha256": "424cf61b68f673575b16e28ed4301f5cae54637dccbce695083b22a0f01a122c"
+				}
+			]
+		},
+		{
+			"id": "bwv-1087-1",
+			"workId": "bwv-1087",
+			"movement": "Canon 1",
+			"order": 1,
+			"instrument": "violin",
+			"tracks": {
+				"Part 0": "viola",
+				"Part 1": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1451",
+			"pieceId": "Mutopia-2008/06/11-1451",
+			"license": "Creative Commons Attribution-ShareAlike 3.0",
+			"editor": "Hajo Dezelski",
+			"edition": "Photocopy of Autograph",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-01/bwv-1087-01.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-01/bwv-1087-01.rdf",
+					"role": "metadata",
+					"sha256": "8aaffceccbfb882e74a1ec2a83527bd5a8cd96953204c78c780b8d1ed7adbb28"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-01/bwv-1087-01.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-01/bwv-1087-01.mid",
+					"role": "midi",
+					"sha256": "63d6da25a5f4cec907a89418522138a22f67292bbe9cae14629c8a9f2e67ffd1"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-01/bwv-1087-01.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-01/bwv-1087-01.ly",
+					"role": "lilypond",
+					"sha256": "21765a308b3a7ca18f9485ad2e322b16ce8d6e1f0155c1df0726a9799378a3cd"
+				}
+			]
+		},
+		{
+			"id": "bwv-1087-2",
+			"workId": "bwv-1087",
+			"movement": "Canon 2",
+			"order": 2,
+			"instrument": "violin",
+			"tracks": {
+				"Part 0": "viola",
+				"Part 1": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1452",
+			"pieceId": "Mutopia-2008/06/11-1452",
+			"license": "Creative Commons Attribution-ShareAlike 3.0",
+			"editor": "Hajo Dezelski",
+			"edition": "Photocopy of Autograph",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-02/bwv-1087-02.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-02/bwv-1087-02.rdf",
+					"role": "metadata",
+					"sha256": "f078f29e5bc998569aaf2520d32341a5631ae55f38e2217ffda95c7ce9226a74"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-02/bwv-1087-02.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-02/bwv-1087-02.mid",
+					"role": "midi",
+					"sha256": "503f2080914f43f946dcddb5f45724bb242d46976e50f262937383dffa9fd400"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-02/bwv-1087-02.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-02/bwv-1087-02.ly",
+					"role": "lilypond",
+					"sha256": "37f8c79d1ee773fda92603f49998f26a641c6e2bbb650517db09764b17b3f8f7"
+				}
+			]
+		},
+		{
+			"id": "bwv-1087-3",
+			"workId": "bwv-1087",
+			"movement": "Canon 3",
+			"order": 3,
+			"instrument": "violin",
+			"tracks": {
+				"Part 1": "viola"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1453",
+			"pieceId": "Mutopia-2008/06/11-1453",
+			"license": "Creative Commons Attribution-ShareAlike 3.0",
+			"editor": "Hajo Dezelski",
+			"edition": "Photocopy of Autograph",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-03/bwv-1087-03.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-03/bwv-1087-03.rdf",
+					"role": "metadata",
+					"sha256": "8726cffdfd15943a5da1163e7fb76aa2ae05470c3c799a50e2b1fb57f0db0e83"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-03/bwv-1087-03.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-03/bwv-1087-03.mid",
+					"role": "midi",
+					"sha256": "1c2a56e79932ed21f8b06926696125ed17745ba7da48f9b66765460dfdcc566c"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-03/bwv-1087-03.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-03/bwv-1087-03.ly",
+					"role": "lilypond",
+					"sha256": "c17c4691108f86ab0485b3facc598da03d07976ed42c9c0bf1bcb973c23dcf59"
+				}
+			]
+		},
+		{
+			"id": "bwv-1087-4",
+			"workId": "bwv-1087",
+			"movement": "Canon 4",
+			"order": 4,
+			"instrument": "violin",
+			"tracks": {
+				"Part 1": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1454",
+			"pieceId": "Mutopia-2008/06/11-1454",
+			"license": "Creative Commons Attribution-ShareAlike 3.0",
+			"editor": "Hajo Dezelski",
+			"edition": "Photocopy of Autograph",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-04/bwv-1087-04.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-04/bwv-1087-04.rdf",
+					"role": "metadata",
+					"sha256": "34bd870761a8283c18ff043ece44ca9e3074d05ce2548ad967d1c349117314e5"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-04/bwv-1087-04.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-04/bwv-1087-04.mid",
+					"role": "midi",
+					"sha256": "e33559f1083b80764417e2dfc543b61f0878ff4868f22b7a0de5cd0a20d40828"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-04/bwv-1087-04.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-04/bwv-1087-04.ly",
+					"role": "lilypond",
+					"sha256": "bb1e62070dccfff645e4a11690603af4e78de946c359ec8296893c04e6b4ba3a"
+				}
+			]
+		},
+		{
+			"id": "bwv-1087-5",
+			"workId": "bwv-1087",
+			"movement": "Canon 5",
+			"order": 5,
+			"instrument": "violin",
+			"tracks": {
+				"Part 2": "viola",
+				"Part 3": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1434",
+			"pieceId": "Mutopia-2008/06/01-1434",
+			"license": "Creative Commons Attribution-ShareAlike 3.0",
+			"editor": "Hajo Dezelski",
+			"edition": "Photocopy of Autograph",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-05/bwv-1087-05.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-05/bwv-1087-05.rdf",
+					"role": "metadata",
+					"sha256": "176f1483910910473c5a4e3337abc3fb21509a15f717f00f8fc930040ea21170"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-05/bwv-1087-05.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-05/bwv-1087-05.mid",
+					"role": "midi",
+					"sha256": "fede01ab1a2d0d0e99dad5aac8b945f36bfc0b42eb646cf7975a87c6694e9b97"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-05/bwv-1087-05.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-05/bwv-1087-05.ly",
+					"role": "lilypond",
+					"sha256": "9aef220d2a67e04f48323841cb7ba172f8e0691debac43968a6361b217b3497e"
+				}
+			]
+		},
+		{
+			"id": "bwv-1087-6",
+			"workId": "bwv-1087",
+			"movement": "Canon 6",
+			"order": 6,
+			"instrument": "violin",
+			"tracks": {
+				"Part 2": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1435",
+			"pieceId": "Mutopia-2008/06/01-1435",
+			"license": "Creative Commons Attribution-ShareAlike 3.0",
+			"editor": "Hajo Dezelski",
+			"edition": "Photocopy of Autograph",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-06/bwv-1087-06.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-06/bwv-1087-06.rdf",
+					"role": "metadata",
+					"sha256": "c4f90ae9f1db6fb822c8b014e98ca3411e5c0e1ff0f3199ccfa789fc923d8956"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-06/bwv-1087-06.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-06/bwv-1087-06.mid",
+					"role": "midi",
+					"sha256": "3e941a13ade90035894b62c8f81c1337813308e543bab8ae58bb466166b0ab07"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-06/bwv-1087-06.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-06/bwv-1087-06.ly",
+					"role": "lilypond",
+					"sha256": "759357842887f5b4835739e9a19208f547e36896acb11ec5864c7d6b6e5b1c04"
+				}
+			]
+		},
+		{
+			"id": "bwv-1087-7",
+			"workId": "bwv-1087",
+			"movement": "Canon 7",
+			"order": 7,
+			"instrument": "violin",
+			"tracks": {
+				"Part 0": "viola",
+				"Part 2": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1436",
+			"pieceId": "Mutopia-2008/06/01-1436",
+			"license": "Creative Commons Attribution-ShareAlike 3.0",
+			"editor": "Hajo Dezelski",
+			"edition": "Photocopy of Autograph",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-07/bwv-1087-07.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-07/bwv-1087-07.rdf",
+					"role": "metadata",
+					"sha256": "288c94abb1296fbeecf48536d7ef4ae069902a475c712b68937ce5ffbf3aa614"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-07/bwv-1087-07.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-07/bwv-1087-07.mid",
+					"role": "midi",
+					"sha256": "2653582aab91b5493c1cdaa2c347c9cd0e5c85d33afbe9be1694c1c8262cbd3d"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-07/bwv-1087-07.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-07/bwv-1087-07.ly",
+					"role": "lilypond",
+					"sha256": "8c5184d0a8f75ab0cef9b35728ada7d9c4205a21041db3b42a673c8d1d77c2fc"
+				}
+			]
+		},
+		{
+			"id": "bwv-1087-8",
+			"workId": "bwv-1087",
+			"movement": "Canon 8",
+			"order": 8,
+			"instrument": "violin",
+			"tracks": {
+				"Part 1": "viola",
+				"Part 2": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1440",
+			"pieceId": "Mutopia-2008/06/02-1440",
+			"license": "Creative Commons Attribution-ShareAlike 3.0",
+			"editor": "Hajo Dezelski",
+			"edition": "Photocopy of Autograph",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-08/bwv-1087-08.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-08/bwv-1087-08.rdf",
+					"role": "metadata",
+					"sha256": "d5975f28fb6a592862d67f24c878001f47f1ff7481fd5b9880c8723919218181"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-08/bwv-1087-08.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-08/bwv-1087-08.mid",
+					"role": "midi",
+					"sha256": "2440f198afe5f09940d9f84c3c87c3188cf1fbdc5958db946778e7f276dd2a9f"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-08/bwv-1087-08.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-08/bwv-1087-08.ly",
+					"role": "lilypond",
+					"sha256": "099e7d92c00d67e4d6a75f16d722ea98bd8c5639736f105bc358cafdbe7c427c"
+				}
+			]
+		},
+		{
+			"id": "bwv-1087-9",
+			"workId": "bwv-1087",
+			"movement": "Canon 9",
+			"order": 9,
+			"instrument": "violin",
+			"tracks": {
+				"Part 2": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1441",
+			"pieceId": "Mutopia-2008/06/02-1441",
+			"license": "Creative Commons Attribution-ShareAlike 3.0",
+			"editor": "Hajo Dezelski",
+			"edition": "Photocopy of Autograph",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-09/bwv-1087-09.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-09/bwv-1087-09.rdf",
+					"role": "metadata",
+					"sha256": "a01a119cd61cde08c358f79cffbffb93d73568f7a451fe2867c3a24ecf0cfeac"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-09/bwv-1087-09.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-09/bwv-1087-09.mid",
+					"role": "midi",
+					"sha256": "f6efcd4d3e51d1b4229c08f9069d40394873266d0990f8d8046d057611b3e79c"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-09/bwv-1087-09.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-09/bwv-1087-09.ly",
+					"role": "lilypond",
+					"sha256": "e34ffc9a34a1fbd0617d2c508ed4d7e10afd98862660623c49cf114262757128"
+				}
+			]
+		},
+		{
+			"id": "bwv-1087-10",
+			"workId": "bwv-1087",
+			"movement": "Canon 10",
+			"order": 10,
+			"instrument": "violin",
+			"tracks": {
+				"Part 2": "viola",
+				"Part 3": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1442",
+			"pieceId": "Mutopia-2008/06/02-1442",
+			"license": "Creative Commons Attribution-ShareAlike 3.0",
+			"editor": "Hajo Dezelski",
+			"edition": "Photocopy of Autograph",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-10/bwv-1087-10.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-10/bwv-1087-10.rdf",
+					"role": "metadata",
+					"sha256": "7a7881493f427f7ace47fb0901fee08e304191cef6b8d129926634076a34760a"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-10/bwv-1087-10.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-10/bwv-1087-10.mid",
+					"role": "midi",
+					"sha256": "9df6ec55ab2c5c32fcd06d99d81131b64e9bc639e1e463726f77df0cd9fa2d20"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-10/bwv-1087-10.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-10/bwv-1087-10.ly",
+					"role": "lilypond",
+					"sha256": "ec8d11094f3bfd42460758d7dd978c1046774daa9c5f9de2e72d45fc30c1c887"
+				}
+			]
+		},
+		{
+			"id": "bwv-1087-11",
+			"workId": "bwv-1087",
+			"movement": "Canon 11",
+			"order": 11,
+			"instrument": "violin",
+			"tracks": {
+				"Part 3": "viola",
+				"Part 4": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1443",
+			"pieceId": "Mutopia-2008/06/02-1443",
+			"license": "Creative Commons Attribution-ShareAlike 3.0",
+			"editor": "Hajo Dezelski",
+			"edition": "Photocopy of Autograph",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-11/bwv-1087-11.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-11/bwv-1087-11.rdf",
+					"role": "metadata",
+					"sha256": "54037df4e59ecf0597186725301e780aadaa1c1da6c4925338efdb2aed99369c"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-11/bwv-1087-11.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-11/bwv-1087-11.mid",
+					"role": "midi",
+					"sha256": "98a1bcc491cbe6d062504a9d95c877601d3b4dfc1430511a65e921c22d6bb17d"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-11/bwv-1087-11.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-11/bwv-1087-11.ly",
+					"role": "lilypond",
+					"sha256": "dd25964e4cfae504f5f915a4ba6e11dd8b500d6c6f92ce16d75ff8f18a19a1d6"
+				}
+			]
+		},
+		{
+			"id": "bwv-1087-12",
+			"workId": "bwv-1087",
+			"movement": "Canon 12",
+			"order": 12,
+			"instrument": "violin",
+			"tracks": {
+				"Part 2": "viola",
+				"Part 3": "cello",
+				"Part 4": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1444",
+			"pieceId": "Mutopia-2008/06/02-1444",
+			"license": "Creative Commons Attribution-ShareAlike 3.0",
+			"editor": "Hajo Dezelski",
+			"edition": "Photocopy of Autograph",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-12/bwv-1087-12.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-12/bwv-1087-12.rdf",
+					"role": "metadata",
+					"sha256": "90bd983c9f4dc347b71b32a4918026bd61fe74d4ee72483602c4c2f61ad16a82"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-12/bwv-1087-12.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-12/bwv-1087-12.mid",
+					"role": "midi",
+					"sha256": "627dbdcd5e06f298409a155aa16b6cbc2b99192be09f084894f16ae422db162a"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-12/bwv-1087-12.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-12/bwv-1087-12.ly",
+					"role": "lilypond",
+					"sha256": "c5bef8061420e4447a3d3c201850a224575eb632c7e43987ae5eea723dfd1dda"
+				}
+			]
+		},
+		{
+			"id": "bwv-1087-13",
+			"workId": "bwv-1087",
+			"movement": "Canon 13",
+			"order": 13,
+			"instrument": "violin",
+			"tracks": {
+				"Part 4": "viola",
+				"Part 5": "viola"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1445",
+			"pieceId": "Mutopia-2008/06/02-1445",
+			"license": "Creative Commons Attribution-ShareAlike 3.0",
+			"editor": "Hajo Dezelski",
+			"edition": "Photocopy of Autograph",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-13/bwv-1087-13.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-13/bwv-1087-13.rdf",
+					"role": "metadata",
+					"sha256": "4198fc0a8fed0f3b9d992ec9ad8622915f1984bc821df7a23df554935f2c3cc5"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-13/bwv-1087-13.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-13/bwv-1087-13.mid",
+					"role": "midi",
+					"sha256": "f20cd947020b23f991ca8f466f6c808434e426d85229eb409cfde4acadde359a"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-13/bwv-1087-13.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-13/bwv-1087-13.ly",
+					"role": "lilypond",
+					"sha256": "d76ebfee9ef1df2bcdc06e4e743dcfc596ec31b4c9322c8867e09805a358d998"
+				}
+			]
+		},
+		{
+			"id": "bwv-1087-14",
+			"workId": "bwv-1087",
+			"movement": "Canon 14",
+			"order": 14,
+			"instrument": "violin",
+			"tracks": {
+				"Part 2": "viola",
+				"Part 3": "cello"
+			},
+			"origin": "Mutopia Project",
+			"page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1447",
+			"pieceId": "Mutopia-2008/06/02-1447",
+			"license": "Creative Commons Attribution-ShareAlike 3.0",
+			"editor": "Hajo Dezelski",
+			"edition": "Photocopy of Autograph",
+			"files": [
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-14/bwv-1087-14.rdf",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-14/bwv-1087-14.rdf",
+					"role": "metadata",
+					"sha256": "9f0a7aabafdb3993b90ddf531033a1bbc4b9ab03ad6bc01189e1e4992a77a813"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-14/bwv-1087-14.mid",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-14/bwv-1087-14.mid",
+					"role": "midi",
+					"sha256": "10b682aff0472449b3dd233f3bca0d70ace146188815dfaa4a66116e8f5a19eb"
+				},
+				{
+					"name": "mutopia/BachJS/BWV1087/bwv-1087-14/bwv-1087-14.ly",
+					"url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1087/bwv-1087-14/bwv-1087-14.ly",
+					"role": "lilypond",
+					"sha256": "bb4c456423f57d6999b0dd17b92a3948e49e6fd59851223f6081835f4b842798"
 				}
 			]
 		},
