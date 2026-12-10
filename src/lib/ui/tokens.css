@@ -6,7 +6,7 @@
  *   --text    ink     black. All text, all icons, all control borders. There is no grey text.
  *   --accent  red     only the button that replaces or erases data. White text.
  *   --signal  white   sound that plays now (lit notes, level bars), the focus ring, and the
- *                     primary button under the pointer or the finger.
+ *                     primary button (paper again when hovered or pressed).
  *   Selected or pressed = ink and paper swapped. Dark mode = ink and paper swapped for the app.
  *
  * LINE: always 1 px.
@@ -350,10 +350,13 @@ strong {
 		color var(--dur-fast) linear;
 }
 
-/* The one action that moves you forward: paper like the page, taller, bold. It turns white
-   under the pointer or the finger. */
+/* The one action that moves you forward: white, taller, bold. It turns to paper under the
+   pointer or the finger. */
 .btn-primary {
 	min-height: var(--tap-primary);
+	border-color: #000000;
+	background: var(--signal);
+	color: #000000;
 	font-weight: var(--weight-bold);
 }
 
@@ -372,8 +375,9 @@ strong {
 }
 
 .btn-primary:active {
-	background: var(--signal);
-	color: #000000;
+	border-color: var(--text);
+	background: var(--bg);
+	color: var(--text);
 }
 
 .btn:disabled,
@@ -393,8 +397,9 @@ strong {
 	}
 
 	.btn-primary:hover:not(:disabled) {
-		background: var(--signal);
-		color: #000000;
+		border-color: var(--text);
+		background: var(--bg);
+		color: var(--text);
 	}
 }
 
