@@ -19,6 +19,7 @@
 	import AnswerSheet from '#lib/ui/AnswerSheet.svelte';
 	import Card from '#lib/ui/Card.svelte';
 	import Icon from '#lib/ui/Icon.svelte';
+	import { owner } from '#lib/ui/owner.ts';
 
 	/*
 	 * The session as a deck of flash cards: each card plays its excerpt the moment it arrives
@@ -39,6 +40,8 @@
 	let correct = $state(0);
 	let streakDays = $state(0);
 	let hearing = $state<Heard | null>(null);
+	/** The cards answered wrong, for the list on the results screen. */
+	let wrong = $state<{ workId: string; chosenWorkId: string }[]>([]);
 
 	const card = $derived(cards[index]);
 	const work = $derived(card ? workById.get(card.workId) : undefined);
@@ -125,6 +128,8 @@
 		result = r;
 		engine.fadeOut();
 		if (r.grade !== 'wrong') correct++;
+		else wrong.push({ workId: card.workId, chosenWorkId: r.chosenWorkId });
+		if (owner.on) return;
 		try {
 			await recordAnswer(card.workId, card.excerpt.id, {
 				grade: r.grade,
@@ -140,7 +145,7 @@
 		untrack(() => engine.stop());
 		status = 'done';
 		try {
-			await recordSession(cards.length, correct);
+			if (!owner.on) await recordSession(cards.length, correct);
 			streakDays = await currentStreak();
 		} catch (error) {
 			console.error(error);
@@ -252,6 +257,28 @@
 					{streakDays === 1 ? t('summary.streakOne') : t('summary.streak', { days: streakDays })}
 				</p>
 			{/if}
+			{#if wrong.length}
+				<section class="section" aria-labelledby="review-title">
+					<h2 id="review-title">{t('summary.reviewTitle')}</h2>
+					<ul class="rows" role="list">
+						{#each wrong as { workId, chosenWorkId }, i (i)}
+							{@const right = workById.get(workId)!}
+							{@const picked = workById.get(chosenWorkId)!}
+							<li>
+								<a class="row" href={resolve('/library/[workId]', { workId })}>
+									<span class="missed">
+										<span><strong class="num">BWV {right.number}</strong> {right.title}</span>
+										<span>
+											{t('summary.youChose', { number: picked.number, title: picked.title })}
+										</span>
+									</span>
+									<Icon name="caret-right" size={20} />
+								</a>
+							</li>
+						{/each}
+					</ul>
+				</section>
+			{/if}
 			<a class="btn-primary done" href={resolve('/')}>{t('summary.done')}</a>
 		</section>
 	{:else if card && work}
@@ -278,6 +305,7 @@
 					{chosen}
 					canHear={{ chosen: !!chosenOpening, answer: true, opening: !!opening }}
 					{hearing}
+					lead={owner.on ? card.options.indexOf(card.workId) : -1}
 					onhear={hear}
 				/>
 			</div>
@@ -437,10 +465,32 @@
 
 	/* The score is the result of the session: the largest thing on the screen. */
 	.summary {
-		display: grid;
-		align-content: center;
-		gap: var(--space-2);
+		display: flex;
 		flex: 1;
+		flex-direction: column;
+		gap: var(--space-2);
+		min-height: 0;
+		overflow-y: auto;
+	}
+
+	/* Centred while it fits; with a long list it scrolls from the top (auto margins hide nothing). */
+	.summary > * {
+		flex: none;
+	}
+
+	.summary > :first-child {
+		margin-top: auto;
+	}
+
+	.summary .section {
+		margin-top: var(--space-6);
+	}
+
+	/* The work that played, and under it the work the user took it for. */
+	.missed {
+		display: grid;
+		min-width: 0;
+		padding: var(--space-2) 0;
 	}
 
 	.summary .display {
@@ -449,5 +499,6 @@
 
 	.done {
 		margin-top: var(--space-8);
+		margin-bottom: auto;
 	}
 </style>

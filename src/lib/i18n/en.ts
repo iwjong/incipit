@@ -71,6 +71,8 @@ export const en = {
 	'summary.score': '{correct} of {total} works named',
 	'summary.streak': 'Streak: {days} days',
 	'summary.streakOne': 'Streak: 1 day',
+	'summary.reviewTitle': 'Works you got wrong',
+	'summary.youChose': 'You chose BWV {number} {title}',
 	'summary.done': 'Done',
 
 	'voice.group': 'Voices',

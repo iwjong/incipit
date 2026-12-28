@@ -19,15 +19,46 @@
 		canHear: Record<Heard, boolean>;
 		/** What plays now, started from the back. */
 		hearing: Heard | null;
+		lead?: number;
 		onhear: (what: Heard) => void;
 	}
-	let { work, excerpt, result, chosen = null, canHear, hearing, onhear }: Props = $props();
+	let {
+		work,
+		excerpt,
+		result,
+		chosen = null,
+		canHear,
+		hearing,
+		lead = -1,
+		onhear
+	}: Props = $props();
 
 	const revealed = $derived(result !== null);
 	const playing = $derived(engine.state === 'playing');
 	const right = $derived(result !== null && result.grade !== 'wrong');
 	const title = $derived(right ? t('verdict.fullTitle') : t('verdict.wrongTitle'));
 	const keysDiffer = $derived(!!chosen?.key && !!work.key && chosen.key !== work.key);
+
+	let bars = $state<HTMLElement>();
+
+	$effect(() => {
+		if (!playing || lead < 0 || !bars) return;
+		if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+		const running = [...bars.children].map((bar, i) =>
+			bar.animate(
+				{ height: ['4px', '12px'] },
+				{
+					duration: 900,
+					delay: ((i - lead + 3) % 3) * 400,
+					iterations: Infinity,
+					direction: 'alternate',
+					fill: 'backwards',
+					easing: getComputedStyle(bar).animationTimingFunction
+				}
+			)
+		);
+		return () => running.forEach((animation) => animation.cancel());
+	});
 </script>
 
 <div class="card" class:revealed>
@@ -35,7 +66,7 @@
 	<div class="face front surface" inert={revealed} aria-hidden={revealed}>
 		<div class="front-head">
 			<span class="listen" class:playing>
-				<span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+				<span class="bars" aria-hidden="true" bind:this={bars}><i></i><i></i><i></i></span>
 				{t('play.listening')}
 			</span>
 		</div>

@@ -90,6 +90,9 @@ test('a session plays each card on arrival and moves on by swipe', async ({ page
 
 	await expect(page.getByRole('heading', { name: 'Session complete' })).toBeVisible();
 	await expect(page.getByText(/of 3 works named/)).toBeVisible();
+	// Every card answered wrong is one row of the list under the score.
+	const named = Number((await page.getByText(/of 3 works named/).textContent())!.match(/\d+/)![0]);
+	await expect(page.locator('.summary .row')).toHaveCount(3 - named);
 	await expect(page.getByText('Streak: 1 day')).toBeVisible();
 	await page.getByRole('link', { name: 'Done' }).click();
 

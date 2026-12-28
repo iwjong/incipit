@@ -3,7 +3,8 @@ import { expect, test } from '@playwright/test';
 test('Today shows one primary action and the tab bar', async ({ page }) => {
 	await page.goto('./');
 	await expect(page.getByRole('heading', { level: 1, name: 'Incipit' })).toBeVisible();
-	await expect(page.getByRole('link', { name: /Start session/ })).toBeVisible();
+	// In view on a phone without a scroll.
+	await expect(page.getByRole('link', { name: /Start session/ })).toBeInViewport({ ratio: 1 });
 	const nav = page.getByRole('navigation', { name: 'Main' });
 	await expect(nav.getByRole('link')).toHaveCount(3);
 	await expect(nav.getByRole('link', { name: 'Today' })).toHaveAttribute('aria-current', 'page');

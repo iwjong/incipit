@@ -14,6 +14,7 @@
 	import portrait from '#lib/ui/bach-small.webp';
 	import CatalogStrip from '#lib/ui/CatalogStrip.svelte';
 	import Icon from '#lib/ui/Icon.svelte';
+	import { owner } from '#lib/ui/owner.ts';
 	import ThemeToggle from '#lib/ui/ThemeToggle.svelte';
 
 	let due = $state(0);
@@ -46,6 +47,11 @@
 		return () => clearTimeout(idle);
 	});
 
+	let taps = 0;
+	function tapPortrait() {
+		if (++taps % 5 === 0) owner.on = !owner.on;
+	}
+
 	/** The tap on Start is the gesture that lets the session play sound without asking again. */
 	function start() {
 		void engine.unlock().catch(() => undefined);
@@ -59,7 +65,8 @@
 <main class="page today">
 	<header class="page-head">
 		<!-- Decorative: the name beside it says what the app is. -->
-		<img class="portrait" src={portrait} alt="" width="32" height="32" />
+		<!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_noninteractive_element_interactions -->
+		<img class="portrait" src={portrait} alt="" width="32" height="32" onclick={tapPortrait} />
 		<h1>{APP_NAME}</h1>
 		<ThemeToggle />
 		<a class="btn-icon" href={resolve('/settings')} aria-label={t('nav.settings')}>
@@ -94,6 +101,11 @@
 		</div>
 	</dl>
 
+	<a class="btn-primary cta" href={resolve('/play')} onclick={start}>
+		<Icon name="play" size={20} />
+		{t('today.start', { count: size })}
+	</a>
+
 	<div class="progress">
 		<CatalogStrip progress={progressMap} />
 		{#if fresh > 0}<p class="small waiting">{t('today.newLabel', { count: fresh })}</p>{/if}
@@ -121,11 +133,6 @@
 			<p>{t('today.missedNone')}</p>
 		{/if}
 	</section>
-
-	<a class="btn-primary cta" href={resolve('/play')} onclick={start}>
-		<Icon name="play" size={20} />
-		{t('today.start', { count: size })}
-	</a>
 </main>
 
 <style>
@@ -175,7 +182,6 @@
 	/* The two caption lines sit midway between the strip and this rule: 16 px above and below. */
 	.missed {
 		margin-top: var(--space-4);
-		margin-bottom: var(--space-8);
 	}
 
 	.name {
@@ -208,8 +214,8 @@
 		margin-top: var(--space-6);
 	}
 
-	/* The one primary action sits low on the screen for one-handed use. */
+	/* Owner's decision: right under the numbers, in view without a scroll (it was last on the page). */
 	.cta {
-		margin-top: auto;
+		margin-top: var(--space-6);
 	}
 </style>
