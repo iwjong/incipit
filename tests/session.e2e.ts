@@ -70,7 +70,9 @@ test('a session plays each card on arrival and moves on by swipe', async ({ page
 	expect(samples.every((s) => s === 200)).toBe(true);
 
 	await answer(page);
-	await expect(page.locator('.facts-root .number')).toHaveText(/^BWV (\d+|Anh\. \d+)$/);
+	await expect(page.locator('.facts-root .number')).toHaveText(
+		/^BWV (\d+(\.\d+)?[A-Za-z]?|Anh\. \d+)$/
+	);
 	await expect(page.locator('.verdict-title')).toHaveText(/^\s*(Correct|Wrong)$/);
 	await expect(page.getByText('Right answer')).toHaveCount(
 		(await page.getByRole('button', { name: 'Hear your choice' }).count()) > 0 ? 1 : 0

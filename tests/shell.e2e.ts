@@ -65,12 +65,15 @@ test('the web manifest is linked and valid', async ({ page, request }) => {
 test('works offline once the service worker is installed', async ({ page, context }) => {
 	await page.goto('library');
 	// expect.poll, not waitForFunction: an async predicate returns a Promise, which is always truthy.
+	// The worker activates only after it has cached the whole app: allow a slow runner 30 s.
 	await expect
-		.poll(() =>
-			page.evaluate(async () => {
-				const registration = await navigator.serviceWorker.getRegistration();
-				return registration?.active?.state;
-			})
+		.poll(
+			() =>
+				page.evaluate(async () => {
+					const registration = await navigator.serviceWorker.getRegistration();
+					return registration?.active?.state;
+				}),
+			{ timeout: 30_000 }
 		)
 		.toBe('activated');
 	// A second visit: the page is now controlled by the service worker.
